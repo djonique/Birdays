@@ -179,7 +179,7 @@ dependencies {
     implementation 'androidx.preference:preference:1.2.1'
 
     // Ads
-    implementation 'com.yandex.android:mobileads:8.6.0'
+    implementation 'com.yandex.android:mobileads:8.7.0'
 
     // Google Sign-In & Drive API & Play Review
     implementation 'com.google.android.gms:play-services-auth:21.2.0'

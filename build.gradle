@@ -21,8 +21,7 @@ allprojects {
     repositories {
         google()
         mavenCentral()
-        // Yandex Mobile Ads artifacts (documented setup). mobileads itself is also on Maven
-        // Central, but mediation and future artifacts live in this repository only.
+        // Yandex Mobile Ads artifacts
         maven {
             url = uri("https://ads.maven.yandex.net/")
             content {
