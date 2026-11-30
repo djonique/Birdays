@@ -209,6 +209,7 @@ public class SettingsActivity extends AppCompatActivity {
         // Denied. After the second denial Android stops showing the system dialog, so a repeated
         // tap on the preference would otherwise silently do nothing; the user is offered the app
         // settings instead, which are the only remaining way to grant the permission.
+        preferences.edit().putBoolean(Constants.CONTACTS_PERMISSION_DENIED, true).apply();
         showContactsPermissionDialog();
     }
 

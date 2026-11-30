@@ -218,16 +218,7 @@ public class MonthFragmentAdapter extends RecyclerView.Adapter<RecyclerView.View
                 }
             });
 
-            cardViewHolder.btnChat.setOnClickListener(v -> {
-                try {
-                    String cleanNumber = phoneNumber.replaceAll("[^0-9+]", "");
-                    Intent intent = new Intent(Intent.ACTION_SENDTO)
-                            .setData(Uri.parse(Constants.SMSTO + (cleanNumber.isEmpty() ? phoneNumber : cleanNumber)));
-                    context.startActivity(Intent.createChooser(intent, null));
-                } catch (ActivityNotFoundException e) {
-                    Toast.makeText(context, R.string.activity_not_found_error, Toast.LENGTH_SHORT).show();
-                }
-            });
+            cardViewHolder.btnChat.setOnClickListener(v -> Utils.sendMessage(context, phoneNumber));
         } else {
             disableButton(cardViewHolder.btnCall);
             disableButton(cardViewHolder.btnChat);

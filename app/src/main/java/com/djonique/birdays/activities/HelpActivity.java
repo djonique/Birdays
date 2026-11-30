@@ -6,7 +6,6 @@
 
 package com.djonique.birdays.activities;
 
-import android.app.AlarmManager;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
 import android.net.Uri;
@@ -72,27 +71,21 @@ public class HelpActivity extends AppCompatActivity {
      *
      * <p>SCHEDULE_EXACT_ALARM requires a Play Policy declaration. When the user denies it,
      * {@code AlarmHelper} keeps using the documented {@code setAndAllowWhileIdle} fallback, so
-     * reminders still arrive — just not to the exact minute. The row is only offered here, never
-     * as a startup dialog, and it is hidden once the access is granted.</p>
+     * reminders still arrive — just not to the exact minute. The button is offered here so the user
+     * can open system settings to manage exact-alarm access at any time on Android 12+.</p>
      */
     private void setupExactAlarmButton() {
         AppCompatButton btnExactAlarm = findViewById(R.id.button_help_exact_alarm);
         if (btnExactAlarm == null) return;
 
-        if (!needsExactAlarmPermission()) {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) {
             btnExactAlarm.setVisibility(View.GONE);
             return;
         }
 
+        btnExactAlarm.setVisibility(View.VISIBLE);
         btnExactAlarm.setText(R.string.help_exact_alarm);
         btnExactAlarm.setOnClickListener(v -> requestExactAlarmPermission());
-    }
-
-    private boolean needsExactAlarmPermission() {
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.S) return false;
-
-        AlarmManager alarmManager = (AlarmManager) getSystemService(ALARM_SERVICE);
-        return alarmManager != null && !alarmManager.canScheduleExactAlarms();
     }
 
     private void requestExactAlarmPermission() {

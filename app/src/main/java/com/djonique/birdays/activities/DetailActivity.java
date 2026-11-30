@@ -452,16 +452,7 @@ public class DetailActivity extends AppCompatActivity {
     }
 
     private void sendMessage() {
-        if (phoneNumber == null || phoneNumber.isEmpty()) return;
-        try {
-            String cleanNumber = phoneNumber.replaceAll("[^0-9+]", "");
-            Intent intent = new Intent(Intent.ACTION_SENDTO)
-                    .putExtra(Constants.ADDRESS, phoneNumber)
-                    .setData(Uri.parse(Constants.SMSTO + (cleanNumber.isEmpty() ? phoneNumber : cleanNumber)));
-            startActivity(Intent.createChooser(intent, null));
-        } catch (ActivityNotFoundException e) {
-            Toast.makeText(this, R.string.activity_not_found_error, Toast.LENGTH_SHORT).show();
-        }
+        Utils.sendMessage(this, phoneNumber);
     }
 
     private void sendEmail() {

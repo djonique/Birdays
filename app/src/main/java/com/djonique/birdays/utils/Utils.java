@@ -703,4 +703,34 @@ public class Utils {
             }
         }
     }
+
+    /**
+     * Opens an app chooser allowing the user to send a message via SMS or messengers
+     * (Telegram, WhatsApp, Viber, Signal, etc.) to the specified phone number.
+     */
+    public static void sendMessage(Context context, String phoneNumber) {
+        if (context == null || phoneNumber == null || phoneNumber.isEmpty()) return;
+        try {
+            String cleanNumber = phoneNumber.replaceAll("[^0-9+]", "");
+            if (cleanNumber.isEmpty()) {
+                cleanNumber = phoneNumber;
+            }
+
+            Intent sendIntent = new Intent(Intent.ACTION_SEND);
+            sendIntent.setType("text/plain");
+            sendIntent.putExtra("address", cleanNumber);
+            sendIntent.putExtra(Constants.ADDRESS, cleanNumber);
+            sendIntent.putExtra(Intent.EXTRA_PHONE_NUMBER, cleanNumber);
+
+            Intent smsIntent = new Intent(Intent.ACTION_SENDTO,
+                    Uri.parse(Constants.SMSTO + cleanNumber));
+
+            Intent chooserIntent = Intent.createChooser(sendIntent, null);
+            chooserIntent.putExtra(Intent.EXTRA_INITIAL_INTENTS, new Intent[]{smsIntent});
+
+            context.startActivity(chooserIntent);
+        } catch (ActivityNotFoundException e) {
+            Toast.makeText(context, R.string.activity_not_found_error, Toast.LENGTH_SHORT).show();
+        }
+    }
 }

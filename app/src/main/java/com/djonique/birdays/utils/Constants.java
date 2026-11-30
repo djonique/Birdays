@@ -11,6 +11,7 @@ public interface Constants {
     // Preferences
     String CONTACTS_UPLOADED = "CONTACTS_UPLOADED";
     String WRONG_CONTACTS_FORMAT = "WRONG_CONTACTS_FORMAT";
+    String CONTACTS_PERMISSION_DENIED = "CONTACTS_PERMISSION_DENIED";
 
     // Permission requests
     int READ_CONTACTS_PERMISSION_CODE = 1;

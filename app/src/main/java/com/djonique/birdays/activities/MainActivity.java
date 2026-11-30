@@ -209,7 +209,8 @@ public class MainActivity extends AppCompatActivity implements
         if (!preferences.getBoolean(Constants.CONTACTS_UPLOADED, false)) {
             if (PermissionManager.readingContactsPermissionGranted(this)) {
                 importContacts();
-            } else if (!contactsPermissionRequestPending) {
+            } else if (!contactsPermissionRequestPending
+                    && !preferences.getBoolean(Constants.CONTACTS_PERMISSION_DENIED, false)) {
                 contactsPermissionRequestPending = true;
                 PermissionManager.requestReadingContactsPermission(this);
             }
@@ -364,6 +365,7 @@ public class MainActivity extends AppCompatActivity implements
                     importContacts();
                 }
             } else {
+                preferences.edit().putBoolean(Constants.CONTACTS_PERMISSION_DENIED, true).apply();
                 Snackbar.make(container, R.string.permission_required,
                                 Snackbar.LENGTH_LONG)
                         .setAction(R.string.snackbar_allow_text, v -> openApplicationSettings())
