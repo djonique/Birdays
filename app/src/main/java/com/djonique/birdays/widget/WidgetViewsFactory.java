@@ -38,13 +38,13 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
     @Override
     public void onCreate() {
         dbHelper = DbHelper.getInstance(context);
-        widgetList = new ArrayList<>();
+        synchronized (this) {
+            widgetList = new ArrayList<>();
+        }
     }
 
     @Override
     public void onDataSetChanged() {
-        widgetList.clear();
-
         List<Person> persons = dbHelper.query().getPersons();
         Collections.sort(persons);
 
@@ -62,11 +62,16 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
             }
         }
 
+        List<Person> newList = new ArrayList<>(persons.size());
         for (int i = position; i < persons.size(); i++) {
-            widgetList.add(persons.get(i));
+            newList.add(persons.get(i));
         }
         for (int i = 0; i < position; i++) {
-            widgetList.add(persons.get(i));
+            newList.add(persons.get(i));
+        }
+
+        synchronized (this) {
+            widgetList = newList;
         }
     }
 
@@ -76,11 +81,16 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
             dbHelper.close();
             dbHelper = null;
         }
+        synchronized (this) {
+            widgetList.clear();
+        }
     }
 
     @Override
     public int getCount() {
-        return widgetList.size();
+        synchronized (this) {
+            return widgetList.size();
+        }
     }
 
     @Override
@@ -88,11 +98,15 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
         RemoteViews view = new RemoteViews(context.getPackageName(),
                 R.layout.widget_list_view_layout);
 
-        if (i < 0 || i >= widgetList.size()) return view;
+        Person person;
+        synchronized (this) {
+            if (i < 0 || i >= widgetList.size()) return view;
+            person = widgetList.get(i);
+        }
 
-        String name = widgetList.get(i).getName();
-        long date = widgetList.get(i).getDate();
-        boolean yearUnknown = widgetList.get(i).isYearUnknown();
+        String name = person.getName();
+        long date = person.getDate();
+        boolean yearUnknown = person.isYearUnknown();
 
         if (!yearUnknown) {
             String displayedAge = PreferenceManager.getDefaultSharedPreferences(context)
@@ -115,7 +129,7 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
         }
 
         Intent clickIntent = new Intent();
-        clickIntent.putExtra(Constants.TIME_STAMP, widgetList.get(i).getTimeStamp());
+        clickIntent.putExtra(Constants.TIME_STAMP, person.getTimeStamp());
         view.setOnClickFillInIntent(R.id.relativelayout_widget, clickIntent);
 
         return view;
@@ -139,10 +153,12 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
 
     @Override
     public long getItemId(int position) {
-        if (position < 0 || position >= widgetList.size()) {
-            return position;
+        synchronized (this) {
+            if (position < 0 || position >= widgetList.size()) {
+                return position;
+            }
+            return widgetList.get(position).getTimeStamp();
         }
-        return widgetList.get(position).getTimeStamp();
     }
 
     @Override
