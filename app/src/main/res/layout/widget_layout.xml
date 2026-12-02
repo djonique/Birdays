@@ -7,7 +7,7 @@
 -->
 
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_background"
@@ -25,7 +25,8 @@
             android:layout_centerVertical="true"
             android:contentDescription="@string/app_name"
             android:src="@drawable/ic_notification"
-            app:tint="@color/widget_header_color" />
+            android:tint="@color/widget_header_color"
+            tools:ignore="UseAppTint" />
 
         <TextView
             style="@style/WidgetHeaderTextView"
