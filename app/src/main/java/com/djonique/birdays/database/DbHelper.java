@@ -36,7 +36,7 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     static final String SELECTION_TIME_STAMP = COLUMN_TIME_STAMP + " = ?";
 
     private static final String DB_NAME = "my_db";
-    private static final int DATABASE_VERSION = 2;
+    private static final int DATABASE_VERSION = 3;
     private static final String INDEX_TIME_STAMP = "idx_persons_time_stamp";
     private static final String DB_PERSONS_CREATE = "CREATE TABLE " + DB_PERSONS + " ("
             + BaseColumns._ID + " INTEGER PRIMARY KEY AUTOINCREMENT, "
@@ -144,6 +144,47 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
         }
     }
 
+    /**
+     * Version 2 -> 3 migration.
+     * Normalizes all existing person dates to 12:00:00 local time (midday) so that dates created
+     * near midnight in older app versions stop shifting across timezone or DST changes.
+     */
+    static void normalizeAllPersonDates(SQLiteDatabase db) {
+        db.beginTransaction();
+        try {
+            try (Cursor cursor = db.query(DB_PERSONS, new String[]{BaseColumns._ID, COLUMN_DATE},
+                    null, null, null, null, null)) {
+                java.util.Calendar cal = java.util.Calendar.getInstance();
+                while (cursor.moveToNext()) {
+                    long id = cursor.getLong(0);
+                    long oldDate = cursor.getLong(1);
+
+                    cal.setTimeInMillis(oldDate);
+                    int year = cal.get(java.util.Calendar.YEAR);
+                    int month = cal.get(java.util.Calendar.MONTH);
+                    int day = cal.get(java.util.Calendar.DAY_OF_MONTH);
+
+                    cal.set(java.util.Calendar.YEAR, year);
+                    cal.set(java.util.Calendar.MONTH, month);
+                    cal.set(java.util.Calendar.DAY_OF_MONTH, day);
+                    Utils.setMidday(cal);
+
+                    long normalizedDate = cal.getTimeInMillis();
+                    if (normalizedDate != oldDate) {
+                        ContentValues cv = new ContentValues();
+                        cv.put(COLUMN_DATE, normalizedDate);
+                        db.update(DB_PERSONS, cv, BaseColumns._ID + " = ?",
+                                new String[]{String.valueOf(id)});
+                    }
+                }
+            }
+            db.setTransactionSuccessful();
+        } catch (Exception ignored) {
+        } finally {
+            db.endTransaction();
+        }
+    }
+
     @Override
     public void onCreate(SQLiteDatabase db) {
         db.execSQL(DB_PERSONS_CREATE);
@@ -169,6 +210,9 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
         if (oldVersion < 2) {
             migrateToV2(db, context);
         }
+        if (oldVersion < 3) {
+            normalizeAllPersonDates(db);
+        }
     }
 
     public synchronized DbQueryManager query() {
@@ -181,7 +225,7 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     public void addRecord(Person person) {
         ContentValues cv = new ContentValues();
         cv.put(COLUMN_NAME, person.getName());
-        cv.put(COLUMN_DATE, person.getDate());
+        cv.put(COLUMN_DATE, Utils.normalizeToMidday(person.getDate()));
         cv.put(COLUMN_IS_YEAR_KNOWN, Utils.boolToInt(person.isYearUnknown()));
         cv.put(COLUMN_PHONE_NUMBER, person.getPhoneNumber());
         cv.put(COLUMN_EMAIL, person.getEmail());
@@ -192,7 +236,7 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     public void updateRecord(Person person) {
         ContentValues cv = new ContentValues();
         cv.put(COLUMN_NAME, person.getName());
-        cv.put(COLUMN_DATE, person.getDate());
+        cv.put(COLUMN_DATE, Utils.normalizeToMidday(person.getDate()));
         cv.put(COLUMN_IS_YEAR_KNOWN, Utils.boolToInt(person.isYearUnknown()));
         cv.put(COLUMN_PHONE_NUMBER, person.getPhoneNumber());
         cv.put(COLUMN_EMAIL, person.getEmail());

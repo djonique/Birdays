@@ -247,6 +247,14 @@ public class Utils {
         }
     }
 
+    public static long normalizeToMidday(long dateMillis) {
+        if (dateMillis <= 0) return dateMillis;
+        Calendar calendar = Calendar.getInstance();
+        calendar.setTimeInMillis(dateMillis);
+        setMidday(calendar);
+        return calendar.getTimeInMillis();
+    }
+
     public static boolean isRightDate(Calendar calendar) {
         if (calendar == null) return false;
         Calendar today = Calendar.getInstance();

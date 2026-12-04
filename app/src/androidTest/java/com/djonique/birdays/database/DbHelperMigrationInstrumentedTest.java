@@ -44,6 +44,35 @@ public class DbHelperMigrationInstrumentedTest {
 
     private Context context;
 
+    private static void insert(SQLiteDatabase db, String name, long timeStamp) {
+        ContentValues cv = new ContentValues();
+        cv.put("name", name);
+        cv.put("date", 631152000000L);
+        cv.put("is_year_known", 1);
+        cv.put("phone", "");
+        cv.put("email", "");
+        cv.put("time_stamp", timeStamp);
+        db.insertOrThrow("persons", null, cv);
+    }
+
+    private static List<Long> readTimeStamps(SQLiteDatabase db) {
+        List<Long> result = new ArrayList<>();
+        try (Cursor cursor = db.query("persons", new String[]{"time_stamp"},
+                null, null, null, null, "_id ASC")) {
+            while (cursor.moveToNext()) {
+                result.add(cursor.getLong(0));
+            }
+        }
+        return result;
+    }
+
+    private static boolean indexExists(SQLiteDatabase db) {
+        try (Cursor cursor = db.query("sqlite_master", new String[]{"name"},
+                "type = ? AND name = ?", new String[]{"index", "idx_persons_time_stamp"}, null, null, null)) {
+            return cursor.moveToFirst();
+        }
+    }
+
     @Before
     public void setUp() {
         context = InstrumentationRegistry.getInstrumentation().getTargetContext();
@@ -90,32 +119,42 @@ public class DbHelperMigrationInstrumentedTest {
         }
     }
 
-    private static void insert(SQLiteDatabase db, String name, long timeStamp) {
-        ContentValues cv = new ContentValues();
-        cv.put("name", name);
-        cv.put("date", 631152000000L);
-        cv.put("is_year_known", 1);
-        cv.put("phone", "");
-        cv.put("email", "");
-        cv.put("time_stamp", timeStamp);
-        db.insertOrThrow("persons", null, cv);
-    }
+    @Test
+    public void normalizeAllPersonDates_convertsUnnormalizedDatesToMidday() {
+        File dbFile = context.getDatabasePath(TEST_DB_NAME);
 
-    private static List<Long> readTimeStamps(SQLiteDatabase db) {
-        List<Long> result = new ArrayList<>();
-        try (Cursor cursor = db.query("persons", new String[]{"time_stamp"},
-                null, null, null, null, "_id ASC")) {
-            while (cursor.moveToNext()) {
-                result.add(cursor.getLong(0));
+        try (SQLiteDatabase db = SQLiteDatabase.openOrCreateDatabase(dbFile, null)) {
+            db.execSQL("CREATE TABLE persons (_id INTEGER PRIMARY KEY AUTOINCREMENT, "
+                    + "name TEXT, date INTEGER, is_year_known INTEGER, phone TEXT, email TEXT, "
+                    + "time_stamp INTEGER)");
+
+            // Create a calendar at 00:05 AM (night) for May 15, 1990
+            java.util.Calendar unnormalized = java.util.Calendar.getInstance();
+            unnormalized.set(1990, java.util.Calendar.MAY, 15, 0, 5, 0);
+
+            ContentValues cv = new ContentValues();
+            cv.put("name", "Midnight Person");
+            cv.put("date", unnormalized.getTimeInMillis());
+            cv.put("is_year_known", 1);
+            cv.put("phone", "");
+            cv.put("email", "");
+            cv.put("time_stamp", 5000L);
+            db.insertOrThrow("persons", null, cv);
+
+            DbHelper.normalizeAllPersonDates(db);
+
+            try (Cursor cursor = db.query("persons", new String[]{"date"}, null, null, null, null, null)) {
+                assertTrue(cursor.moveToFirst());
+                long updatedDate = cursor.getLong(0);
+
+                java.util.Calendar expected = java.util.Calendar.getInstance();
+                expected.setTimeInMillis(updatedDate);
+                assertEquals(1990, expected.get(java.util.Calendar.YEAR));
+                assertEquals(java.util.Calendar.MAY, expected.get(java.util.Calendar.MONTH));
+                assertEquals(15, expected.get(java.util.Calendar.DAY_OF_MONTH));
+                assertEquals(12, expected.get(java.util.Calendar.HOUR_OF_DAY));
+                assertEquals(0, expected.get(java.util.Calendar.MINUTE));
             }
-        }
-        return result;
-    }
-
-    private static boolean indexExists(SQLiteDatabase db) {
-        try (Cursor cursor = db.query("sqlite_master", new String[]{"name"},
-                "type = ? AND name = ?", new String[]{"index", "idx_persons_time_stamp"}, null, null, null)) {
-            return cursor.moveToFirst();
         }
     }
 }
