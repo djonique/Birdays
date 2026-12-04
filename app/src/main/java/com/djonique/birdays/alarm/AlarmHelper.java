@@ -31,24 +31,41 @@ public class AlarmHelper {
     private static final long DAY_MILLIS = 24L * 60 * 60 * 1000;
     private final Context context;
     private final AlarmManager alarmManager;
-    private final SharedPreferences preferences;
-    private long additionalNotificationOffset;
+    private final boolean notificationsEnabled;
+    private final long additionalNotificationOffset;
+    private final int[] notificationTime;
+    private Boolean canScheduleExactCache;
 
     public AlarmHelper(Context context) {
         this.context = context;
         alarmManager = ((AlarmManager)
                 context.getApplicationContext().getSystemService(Context.ALARM_SERVICE));
-        preferences = BirdaysPreferencesManager.getDefaultSharedPreferences(context);
+        SharedPreferences preferences = BirdaysPreferencesManager.getDefaultSharedPreferences(context);
+        notificationsEnabled = preferences.getBoolean(Constants.NOTIFICATIONS_KEY, true);
+        long offset = 0;
+        try {
+            offset = Long.parseLong(preferences.getString(Constants.ADDITIONAL_NOTIFICATION_KEY, "0"));
+        } catch (Exception ignored) {
+        }
+        additionalNotificationOffset = offset;
+        notificationTime = Utils.parseNotificationTime(Utils.getNotificationTime(preferences));
+    }
+
+    private boolean canScheduleExactAlarms() {
+        if (canScheduleExactCache == null) {
+            canScheduleExactCache = Build.VERSION.SDK_INT < Build.VERSION_CODES.S
+                    || (alarmManager != null && alarmManager.canScheduleExactAlarms());
+        }
+        return canScheduleExactCache;
     }
 
     public void setAlarms(Person person) {
         // Scheduling while notifications are off would keep the app waking the device (and
         // waking it exactly, when the permission is granted) for a reminder that is discarded
         // on arrival. AlarmSetter and the settings toggle therefore stop at this gate too.
-        if (!preferences.getBoolean(Constants.NOTIFICATIONS_KEY, true)) return;
+        if (!notificationsEnabled) return;
         try {
             setAlarm(person);
-            additionalNotificationOffset = Long.parseLong(preferences.getString(Constants.ADDITIONAL_NOTIFICATION_KEY, "0"));
             if (additionalNotificationOffset != 0) {
                 setAdditionalAlarm(person);
             } else {
@@ -84,8 +101,6 @@ public class AlarmHelper {
     }
 
     private void setAdditionalAlarm(Person person) {
-        additionalNotificationOffset = Long.parseLong(preferences.getString(Constants.ADDITIONAL_NOTIFICATION_KEY, "0"));
-
         Intent intent = new Intent(context, AlarmReceiver.class);
         intent.setAction(Constants.ACTION_ADDITIONAL_ALARM);
         intent.putExtra(Constants.NAME, person.getName());
@@ -110,14 +125,10 @@ public class AlarmHelper {
         if (alarmManager == null) return;
 
         try {
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                if (alarmManager.canScheduleExactAlarms()) {
-                    alarmManager.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pendingIntent);
-                } else {
-                    alarmManager.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pendingIntent);
-                }
-            } else {
+            if (canScheduleExactAlarms()) {
                 alarmManager.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pendingIntent);
+            } else {
+                alarmManager.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, triggerAtMillis, pendingIntent);
             }
         } catch (Exception e) {
             Log.w(TAG, "Exact alarm failed, falling back to inexact alarm", e);
@@ -179,18 +190,17 @@ public class AlarmHelper {
      * reminder belongs to.</p>
      */
     private long setupCalendarYear(Person person, long offset) {
-        int[] time = Utils.parseNotificationTime(Utils.getNotificationTime(preferences));
         int offsetDays = (int) Math.round((double) offset / DAY_MILLIS);
 
         Calendar now = Calendar.getInstance();
         int year = now.get(Calendar.YEAR);
 
-        Calendar calendar = birthdayReminder(person, year, offsetDays, time[0], time[1]);
+        Calendar calendar = birthdayReminder(person, year, offsetDays, notificationTime[0], notificationTime[1]);
         if (!calendar.after(now)) {
             // This year's reminder has already passed, so the next one belongs to next year's
             // birthday. Rebuilding from the stored date (instead of adding a year to the already
             // shifted reminder) keeps the day offset correct around a leap day.
-            calendar = birthdayReminder(person, year + 1, offsetDays, time[0], time[1]);
+            calendar = birthdayReminder(person, year + 1, offsetDays, notificationTime[0], notificationTime[1]);
             while (!calendar.after(now)) {
                 calendar.add(Calendar.YEAR, 1);
             }

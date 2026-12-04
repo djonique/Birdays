@@ -19,7 +19,6 @@ import android.net.Uri;
 import android.provider.Settings;
 
 import androidx.core.app.NotificationCompat;
-import androidx.core.app.TaskStackBuilder;
 import androidx.core.content.ContextCompat;
 
 import com.djonique.birdays.R;
@@ -66,9 +65,8 @@ public class AlarmReceiver extends BroadcastReceiver {
 
         int flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
 
-        PendingIntent pendingIntent = TaskStackBuilder.create(context)
-                .addNextIntentWithParentStack(getResultIntent(context, timeStamp))
-                .getPendingIntent(Long.hashCode(timeStamp), flags);
+        PendingIntent pendingIntent = PendingIntent.getActivity(context,
+                Long.hashCode(timeStamp), getResultIntent(context, timeStamp), flags);
 
         NotificationCompat.Builder builder = buildNotification(context, name, when);
 
