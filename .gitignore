@@ -13,5 +13,6 @@ Google Play App Signing
 google-services.json
 FUTURE_OPTIMIZATIONS.md
 INTERSTITIAL_AD.md
+MIGRATION.md
 .agents/
 skills-lock.json
