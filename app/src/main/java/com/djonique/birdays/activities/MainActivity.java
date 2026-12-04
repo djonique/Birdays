@@ -44,7 +44,6 @@ import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.snackbar.Snackbar;
 import com.google.android.material.tabs.TabLayout;
 import com.google.android.material.tabs.TabLayoutMediator;
-import com.google.firebase.analytics.FirebaseAnalytics;
 
 public class MainActivity extends AppCompatActivity implements
         AllFragment.DeletingPersonListener {
@@ -94,8 +93,6 @@ public class MainActivity extends AppCompatActivity implements
 
         Utils.applySystemBarsInsets(container, appBarLayout, fab, findViewById(R.id.container_pager));
         ReviewHelper.trackLaunch(this);
-
-        FirebaseAnalytics.getInstance(this);
 
         preferences = BirdaysPreferencesManager.getDefaultSharedPreferences(this);
         boolean adEnabled = preferences.getBoolean(getString(R.string.show_ads_key), true);

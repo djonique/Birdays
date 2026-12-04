@@ -59,6 +59,12 @@
         android:theme="@style/BirdaysTheme"
         tools:ignore="GoogleAppIndexingWarning">
 
+        <!-- Disable automatic main-thread Firebase initialization to prevent disk I/O ANRs -->
+        <provider
+            android:name="com.google.firebase.provider.FirebaseInitProvider"
+            android:authorities="${applicationId}.firebaseinitprovider"
+            tools:node="remove" />
+
         <!-- Firebase Cloud Messaging icon -->
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_icon"

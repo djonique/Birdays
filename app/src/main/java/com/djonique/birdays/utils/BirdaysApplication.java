@@ -11,6 +11,8 @@ import android.content.pm.ApplicationInfo;
 import android.util.Log;
 
 import com.djonique.birdays.repository.BirdaysRepository;
+import com.google.firebase.FirebaseApp;
+import com.google.firebase.analytics.FirebaseAnalytics;
 import com.yandex.mobile.ads.common.YandexAds;
 
 public class BirdaysApplication extends Application {
@@ -34,6 +36,11 @@ public class BirdaysApplication extends Application {
     @Override
     public void onCreate() {
         super.onCreate();
+        new NamedDaemonThreadFactory("birdays-init").newThread(() -> {
+            FirebaseApp.initializeApp(this);
+            FirebaseAnalytics.getInstance(this);
+        }).start();
+
         boolean debuggable = (getApplicationInfo().flags & ApplicationInfo.FLAG_DEBUGGABLE) != 0;
         // Debug builds get the SDK logs and the on-ad integration indicator; release builds stay
         // quiet and rely on the app's own "BirdaysAds" failure logs.
