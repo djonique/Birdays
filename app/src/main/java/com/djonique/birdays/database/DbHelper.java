@@ -60,6 +60,11 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     private final Context context;
     private DbQueryManager dbQueryManager;
 
+    public DbHelper(Context context) {
+        super(context, DB_NAME, null, DATABASE_VERSION);
+        this.context = context.getApplicationContext();
+    }
+
     public static DbHelper getInstance(Context context) {
         DbHelper local = instance;
         if (local == null) {
@@ -72,11 +77,6 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
             }
         }
         return local;
-    }
-
-    public DbHelper(Context context) {
-        super(context, DB_NAME, null, DATABASE_VERSION);
-        this.context = context.getApplicationContext();
     }
 
     /**
@@ -159,6 +159,12 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     }
 
     @Override
+    public void onOpen(SQLiteDatabase db) {
+        super.onOpen(db);
+        DbFamous.updateFamousDbIfNeeded(context, db);
+    }
+
+    @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         if (oldVersion < 2) {
             migrateToV2(db, context);
@@ -208,8 +214,8 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
 
     @Override
     public synchronized void close() {
-        dbQueryManager = null;
         if (this != instance) {
+            dbQueryManager = null;
             super.close();
         }
     }

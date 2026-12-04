@@ -45,6 +45,9 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
 
     @Override
     public void onDataSetChanged() {
+        if (dbHelper == null) {
+            dbHelper = DbHelper.getInstance(context);
+        }
         List<Person> persons = dbHelper.query().getPersons();
         Collections.sort(persons);
 
