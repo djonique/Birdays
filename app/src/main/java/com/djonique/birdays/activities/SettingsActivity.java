@@ -41,6 +41,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.djonique.birdays.R;
 import com.djonique.birdays.ad.RewardedVideo;
 import com.djonique.birdays.alarm.AlarmHelper;
+import com.djonique.birdays.alarm.AlarmSetter;
 import com.djonique.birdays.backup.BackupMetadata;
 import com.djonique.birdays.backup.ExportHelper;
 import com.djonique.birdays.backup.GoogleDriveBackupManager;
@@ -960,15 +961,7 @@ public class SettingsActivity extends AppCompatActivity {
             //noinspection resource
             ExecutorService executor = Executors.newSingleThreadExecutor();
             try {
-                executor.execute(() -> {
-                    final AlarmHelper alarmHelper = new AlarmHelper(appContext);
-                    try (DbHelper dbHelper = DbHelper.getInstance(appContext)) {
-                        for (Person person : dbHelper.query().getPersons()) {
-                            alarmHelper.removeAlarms(person.getTimeStamp());
-                            alarmHelper.setAlarms(person);
-                        }
-                    }
-                });
+                executor.execute(() -> AlarmSetter.rescheduleAll(appContext));
             } finally {
                 executor.shutdown();
             }

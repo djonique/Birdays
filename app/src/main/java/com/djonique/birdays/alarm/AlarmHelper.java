@@ -51,6 +51,8 @@ public class AlarmHelper {
             additionalNotificationOffset = Long.parseLong(preferences.getString(Constants.ADDITIONAL_NOTIFICATION_KEY, "0"));
             if (additionalNotificationOffset != 0) {
                 setAdditionalAlarm(person);
+            } else {
+                removeAdditionalAlarm(person.getTimeStamp());
             }
         } catch (SecurityException e) {
             // Callers on a background thread pass an application context and cannot show a
@@ -141,10 +143,7 @@ public class AlarmHelper {
 
     public void removeAlarms(long timeStamp) {
         removeAlarm(timeStamp);
-        additionalNotificationOffset = Long.parseLong(preferences.getString(Constants.ADDITIONAL_NOTIFICATION_KEY, "0"));
-        if (additionalNotificationOffset != 0) {
-            removeAdditionalAlarm(timeStamp);
-        }
+        removeAdditionalAlarm(timeStamp);
     }
 
     private void removeAlarm(long timeStamp) {
@@ -152,7 +151,7 @@ public class AlarmHelper {
 
         int flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
 
-        PendingIntent pendingIntent = PendingIntent.getBroadcast(context, Long.hashCode(timeStamp), intent, flags);
+        PendingIntent pendingIntent = PendingIntent.getBroadcast(context.getApplicationContext(), Long.hashCode(timeStamp), intent, flags);
 
         if (alarmManager != null) alarmManager.cancel(pendingIntent);
     }
@@ -165,7 +164,7 @@ public class AlarmHelper {
 
         int flags = PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE;
 
-        PendingIntent pendingIntent = PendingIntent.getBroadcast(context, requestCode, intent, flags);
+        PendingIntent pendingIntent = PendingIntent.getBroadcast(context.getApplicationContext(), requestCode, intent, flags);
 
         if (alarmManager != null) alarmManager.cancel(pendingIntent);
     }

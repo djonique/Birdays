@@ -7,6 +7,8 @@ import android.content.Intent;
 
 import com.djonique.birdays.database.DbHelper;
 import com.djonique.birdays.models.Person;
+import com.djonique.birdays.utils.BirdaysPreferencesManager;
+import com.djonique.birdays.utils.Constants;
 import com.djonique.birdays.utils.NamedDaemonThreadFactory;
 
 import java.util.List;
@@ -48,17 +50,19 @@ public class AlarmSetter extends BroadcastReceiver {
     }
 
     /**
-     * Cancels and re-creates the alarms of every person. Cancelling first is required because the
-     * old PendingIntent is found by request code, not by trigger time: {@code setAlarms} would
-     * otherwise update the existing alarm with the same identity.
+     * Re-creates the alarms of every person. Calling {@code setAlarms} updates the existing
+     * PendingIntent with the same identity without requiring redundant IPC cancellation calls.
      */
     public static void rescheduleAll(Context context) {
+        if (!BirdaysPreferencesManager.getDefaultSharedPreferences(context)
+                .getBoolean(Constants.NOTIFICATIONS_KEY, true)) {
+            return;
+        }
         try (DbHelper dbHelper = DbHelper.getInstance(context)) {
             AlarmHelper alarmHelper = new AlarmHelper(context);
             List<Person> persons = dbHelper.query().getPersons();
             for (Person person : persons) {
                 try {
-                    alarmHelper.removeAlarms(person.getTimeStamp());
                     alarmHelper.setAlarms(person);
                 } catch (SecurityException ignored) {
                     // Exact alarms are unavailable and the inexact fallback is blocked too; the
