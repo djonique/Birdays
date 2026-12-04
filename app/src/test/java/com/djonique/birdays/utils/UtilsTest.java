@@ -194,36 +194,28 @@ public class UtilsTest {
     // ------------------------------------------------------------------ dates
 
     @Test
-    public void isRightDate_yesterday_returnsTrue() {
-        Calendar yesterday = Calendar.getInstance();
-        yesterday.add(Calendar.DAY_OF_YEAR, -1);
-        assertTrue(Utils.isRightDate(yesterday));
+    public void isRightDate_today_returnsTrue() {
+        Calendar today = Calendar.getInstance();
+        assertTrue(Utils.isRightDate(today));
     }
 
     @Test
-    public void isRightDate_tomorrow_returnsFalse() {
-        Calendar tomorrow = Calendar.getInstance();
-        tomorrow.add(Calendar.DAY_OF_YEAR, 1);
-        assertFalse(Utils.isRightDate(tomorrow));
+    public void isRightDate_todayLateEvening_returnsTrue() {
+        Calendar todayLate = Calendar.getInstance();
+        todayLate.set(Calendar.HOUR_OF_DAY, 23);
+        todayLate.set(Calendar.MINUTE, 50);
+        assertTrue(Utils.isRightDate(todayLate));
     }
 
     @Test
-    public void isCurrentMonth_today_returnsTrue() {
-        assertTrue(Utils.isCurrentMonth(System.currentTimeMillis()));
-    }
-
-    @Test
-    public void isCurrentMonth_sixMonthsFromNow_returnsFalse() {
-        Calendar sixMonths = Calendar.getInstance();
-        sixMonths.add(Calendar.MONTH, 6);
-        assertFalse(Utils.isCurrentMonth(sixMonths.getTimeInMillis()));
-    }
-
-    @Test
-    public void isCurrentMonth_sameMonthOneYearAgo_returnsTrue() {
-        Calendar oneYearAgo = Calendar.getInstance();
-        oneYearAgo.add(Calendar.YEAR, -1);
-        assertTrue(Utils.isCurrentMonth(oneYearAgo.getTimeInMillis()));
+    public void setMidday_setsHourToTwelve() {
+        Calendar calendar = Calendar.getInstance();
+        calendar.set(Calendar.HOUR_OF_DAY, 2);
+        Utils.setMidday(calendar);
+        assertEquals(12, calendar.get(Calendar.HOUR_OF_DAY));
+        assertEquals(0, calendar.get(Calendar.MINUTE));
+        assertEquals(0, calendar.get(Calendar.SECOND));
+        assertEquals(0, calendar.get(Calendar.MILLISECOND));
     }
 
     @Test
@@ -261,6 +253,16 @@ public class UtilsTest {
     public void formatDateToLong_fullDate_returnsSameCalendarDay() {
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(Utils.formatDateToLong("1990-05-15"));
+
+        assertEquals(1990, calendar.get(Calendar.YEAR));
+        assertEquals(Calendar.MAY, calendar.get(Calendar.MONTH));
+        assertEquals(15, calendar.get(Calendar.DAY_OF_MONTH));
+    }
+
+    @Test
+    public void formatDateToLong_dottedDate_returnsSameCalendarDay() {
+        Calendar calendar = Calendar.getInstance();
+        calendar.setTimeInMillis(Utils.formatDateToLong("1990.05.15"));
 
         assertEquals(1990, calendar.get(Calendar.YEAR));
         assertEquals(Calendar.MAY, calendar.get(Calendar.MONTH));

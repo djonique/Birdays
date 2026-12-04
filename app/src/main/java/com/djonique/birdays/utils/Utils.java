@@ -90,12 +90,14 @@ public class Utils {
     public static int getMonth(long date) {
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(date);
+        setMidday(calendar);
         return calendar.get(Calendar.MONTH);
     }
 
     public static int getDay(long date) {
         Calendar calendar = Calendar.getInstance();
         calendar.setTimeInMillis(date);
+        setMidday(calendar);
         return calendar.get(Calendar.DAY_OF_MONTH);
     }
 
@@ -236,8 +238,23 @@ public class Utils {
         return editText == null || TextUtils.isEmpty(editText.getText().toString());
     }
 
+    public static void setMidday(Calendar calendar) {
+        if (calendar != null) {
+            calendar.set(Calendar.HOUR_OF_DAY, 12);
+            calendar.set(Calendar.MINUTE, 0);
+            calendar.set(Calendar.SECOND, 0);
+            calendar.set(Calendar.MILLISECOND, 0);
+        }
+    }
+
     public static boolean isRightDate(Calendar calendar) {
-        return Calendar.getInstance().getTimeInMillis() >= calendar.getTimeInMillis();
+        if (calendar == null) return false;
+        Calendar today = Calendar.getInstance();
+        today.set(Calendar.HOUR_OF_DAY, 23);
+        today.set(Calendar.MINUTE, 59);
+        today.set(Calendar.SECOND, 59);
+        today.set(Calendar.MILLISECOND, 999);
+        return today.getTimeInMillis() >= calendar.getTimeInMillis();
     }
 
     public static boolean isCurrentMonth(long date) {
@@ -312,19 +329,40 @@ public class Utils {
     }
 
     static long formatDateToLong(String dateString) {
+        if (dateString == null) {
+            throw new NumberFormatException("Date string is null");
+        }
         Calendar calendar = Calendar.getInstance();
-        calendar.setTimeInMillis(0);
-        String[] dateArray = dateString.split("-");
+        calendar.clear();
+        setMidday(calendar);
 
-        if (dateArray[0].isEmpty()) {
+        String normalized = dateString.trim().replace('.', '-');
+        String[] dateArray = normalized.split("-");
+
+        if (dateArray.length >= 4 && dateArray[0].isEmpty() && dateArray[1].isEmpty()) {
+            // Format: --MM-DD
             calendar.set(Calendar.MONTH, Integer.parseInt(dateArray[2]) - 1);
             calendar.set(Calendar.DAY_OF_MONTH, Integer.parseInt(dateArray[3]));
-        } else if (Integer.parseInt(dateArray[2]) < 32) {
-            calendar.set(Calendar.YEAR, Integer.parseInt(dateArray[0]));
-            calendar.set(Calendar.MONTH, Integer.parseInt(dateArray[1]) - 1);
-            calendar.set(Calendar.DAY_OF_MONTH, Integer.parseInt(dateArray[2]));
+            return calendar.getTimeInMillis();
+        } else if (dateArray.length >= 3 && !dateArray[0].isEmpty()) {
+            if (Integer.parseInt(dateArray[2]) < 32) {
+                // Format: YYYY-MM-DD
+                calendar.set(Calendar.YEAR, Integer.parseInt(dateArray[0]));
+                calendar.set(Calendar.MONTH, Integer.parseInt(dateArray[1]) - 1);
+                calendar.set(Calendar.DAY_OF_MONTH, Integer.parseInt(dateArray[2]));
+                return calendar.getTimeInMillis();
+            }
+        } else if (dateArray.length == 1 && dateArray[0].length() == 8) {
+            // Format: YYYYMMDD
+            int year = Integer.parseInt(dateArray[0].substring(0, 4));
+            int month = Integer.parseInt(dateArray[0].substring(4, 6)) - 1;
+            int day = Integer.parseInt(dateArray[0].substring(6, 8));
+            calendar.set(Calendar.YEAR, year);
+            calendar.set(Calendar.MONTH, month);
+            calendar.set(Calendar.DAY_OF_MONTH, day);
+            return calendar.getTimeInMillis();
         }
-        return calendar.getTimeInMillis();
+        throw new NumberFormatException("Unrecognized date format: " + dateString);
     }
 
     static boolean isYearUnknown(String dateString) {

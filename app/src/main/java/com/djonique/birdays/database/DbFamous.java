@@ -16,20 +16,41 @@ import android.database.sqlite.SQLiteDatabase;
 
 import com.djonique.birdays.R;
 import com.djonique.birdays.models.Person;
-import com.djonique.birdays.utils.Utils;
 
 class DbFamous {
 
     private static void addFamous(SQLiteDatabase db, Person person) {
         ContentValues cv = new ContentValues();
         cv.put(COLUMN_NAME, person.getName());
-        if (Utils.getTimeOffset() <= 0) {
-            // 43200000 is twelve hour offset
-            cv.put(COLUMN_DATE, person.getDate() + 43200000);
-        } else {
-            cv.put(COLUMN_DATE, person.getDate());
-        }
+        // 43200000 is 12-hour offset: stores 12:00:00 UTC midday for all famous birthdays
+        cv.put(COLUMN_DATE, person.getDate() + 43200000L);
         db.insert(DB_FAMOUS, null, cv);
+    }
+
+    static void updateFamousDbIfNeeded(Context context, SQLiteDatabase db) {
+        try (android.database.Cursor cursor = db.query(DB_FAMOUS, new String[]{COLUMN_DATE},
+                null, null, null, null, android.provider.BaseColumns._ID + " ASC", "1")) {
+            if (cursor.moveToFirst()) {
+                long firstDate = cursor.getLong(0);
+                if (firstDate == -16440364800000L) {
+                    // Refresh famous table to 12:00:00 UTC for existing users
+                    db.beginTransaction();
+                    try {
+                        db.execSQL("DROP TABLE IF EXISTS " + DB_FAMOUS);
+                        db.execSQL("CREATE TABLE " + DB_FAMOUS + " ("
+                                + android.provider.BaseColumns._ID + " INTEGER PRIMARY KEY AUTOINCREMENT, "
+                                + COLUMN_NAME + " TEXT, "
+                                + COLUMN_DATE + " INTEGER"
+                                + ");");
+                        createFamousDb(context, db);
+                        db.setTransactionSuccessful();
+                    } finally {
+                        db.endTransaction();
+                    }
+                }
+            }
+        } catch (Exception ignored) {
+        }
     }
 
     static void createFamousDb(Context context, SQLiteDatabase db) {

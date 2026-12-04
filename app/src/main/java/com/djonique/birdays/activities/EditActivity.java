@@ -83,7 +83,8 @@ public class EditActivity extends AppCompatActivity {
             long savedDate = savedInstanceState.getLong(STATE_DATE, 0L);
             if (savedDate > 0L) {
                 calendar.setTimeInMillis(savedDate);
-                date = savedDate;
+                Utils.setMidday(calendar);
+                date = calendar.getTimeInMillis();
             }
         }
 
@@ -110,6 +111,7 @@ public class EditActivity extends AppCompatActivity {
                         if (!formLoaded) {
                             yearUnknown = person.isYearUnknown();
                             calendar.setTimeInMillis(person.getDate());
+                            Utils.setMidday(calendar);
                             setupUI();
                         }
                     }
@@ -258,6 +260,7 @@ public class EditActivity extends AppCompatActivity {
         calendar.set(Calendar.YEAR, year);
         calendar.set(Calendar.MONTH, month);
         calendar.set(Calendar.DAY_OF_MONTH, dayOfMonth);
+        Utils.setMidday(calendar);
         date = calendar.getTimeInMillis();
         if (!checkBox.isChecked()) {
             etDate.setText(Utils.getDate(date));

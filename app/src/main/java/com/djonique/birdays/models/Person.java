@@ -118,12 +118,14 @@ public class Person implements Item, Comparable<Person> {
     public int getMonth() {
         Calendar calendar = CALENDAR.get();
         calendar.setTimeInMillis(this.date);
+        com.djonique.birdays.utils.Utils.setMidday(calendar);
         return calendar.get(Calendar.MONTH);
     }
 
     public int getDay() {
         Calendar calendar = CALENDAR.get();
         calendar.setTimeInMillis(this.date);
+        com.djonique.birdays.utils.Utils.setMidday(calendar);
         return calendar.get(Calendar.DAY_OF_MONTH);
     }
 

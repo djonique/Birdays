@@ -99,6 +99,7 @@ public class NewPersonActivity extends AppCompatActivity {
                 calendar.setTimeInMillis(savedDate);
             }
         }
+        Utils.setMidday(calendar);
 
         findViewById(R.id.button_add_from_contacts).setOnClickListener(v -> addFromContacts());
 
@@ -254,6 +255,7 @@ public class NewPersonActivity extends AppCompatActivity {
         calendar.set(Calendar.YEAR, year);
         calendar.set(Calendar.MONTH, month);
         calendar.set(Calendar.DAY_OF_MONTH, dayOfMonth);
+        Utils.setMidday(calendar);
         if (checkBox.isChecked()) {
             etDate.setText(Utils.getDateWithoutYear(calendar.getTimeInMillis()));
         } else {
