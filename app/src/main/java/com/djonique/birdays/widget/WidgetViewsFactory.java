@@ -28,7 +28,6 @@ import java.util.List;
 public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory {
 
     private final Context context;
-    private DbHelper dbHelper;
     private List<Person> widgetList;
 
     WidgetViewsFactory(Context context) {
@@ -37,7 +36,6 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
 
     @Override
     public void onCreate() {
-        dbHelper = DbHelper.getInstance(context);
         synchronized (this) {
             widgetList = new ArrayList<>();
         }
@@ -45,9 +43,7 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
 
     @Override
     public void onDataSetChanged() {
-        if (dbHelper == null) {
-            dbHelper = DbHelper.getInstance(context);
-        }
+        DbHelper dbHelper = DbHelper.getInstance(context);
         List<Person> persons = dbHelper.query().getPersons();
         Collections.sort(persons);
 
@@ -80,10 +76,6 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
 
     @Override
     public void onDestroy() {
-        if (dbHelper != null) {
-            dbHelper.close();
-            dbHelper = null;
-        }
         synchronized (this) {
             widgetList.clear();
         }
