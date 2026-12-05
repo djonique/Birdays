@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="80" viewBox="0 0 270 80">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A0A0A"/>
+      <stop offset="100%" stop-color="#000000"/>
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A6BFF"/>
+      <stop offset="100%" stop-color="#004BD6"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer border & background -->
+  <rect x="2" y="2" width="266" height="76" rx="13" fill="url(#bgGrad)" stroke="#A6A6A6" stroke-width="1"/>
+
+  <!-- RuStore Logo Icon -->
+  <g transform="translate(18, 16)">
+    <rect width="48" height="48" rx="12" fill="url(#logoGrad)"/>
+    <!-- RuStore 4-tile geometric icon -->
+    <rect x="11" y="11" width="11" height="11" rx="3" fill="#FFFFFF"/>
+    <rect x="25" y="11" width="12" height="11" rx="3" fill="#FFFFFF"/>
+    <rect x="11" y="25" width="11" height="12" rx="3" fill="#FFFFFF"/>
+    <rect x="25" y="25" width="12" height="12" rx="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Text -->
+  <text x="78" y="34" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="0.8">ДОСТУПНО В</text>
+  <text x="78" y="57" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0.2">RuStore</text>
+</svg>
