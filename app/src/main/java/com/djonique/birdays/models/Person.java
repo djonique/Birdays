@@ -25,7 +25,12 @@ public class Person implements Item, Comparable<Person> {
      * reused by every caller; a per-thread instance keeps the allocation cost low without
      * sharing state between the main thread and background work.
      */
-    private static final ThreadLocal<Calendar> CALENDAR = ThreadLocal.withInitial(Calendar::getInstance);
+    private static final ThreadLocal<Calendar> CALENDAR = new ThreadLocal<Calendar>() {
+        @Override
+        protected Calendar initialValue() {
+            return Calendar.getInstance();
+        }
+    };
     private String name, phoneNumber, email;
     private long date, timeStamp;
     private boolean yearUnknown;
@@ -117,6 +122,10 @@ public class Person implements Item, Comparable<Person> {
 
     public int getMonth() {
         Calendar calendar = CALENDAR.get();
+        if (calendar == null) {
+            calendar = Calendar.getInstance();
+            CALENDAR.set(calendar);
+        }
         calendar.setTimeInMillis(this.date);
         com.djonique.birdays.utils.Utils.setMidday(calendar);
         return calendar.get(Calendar.MONTH);
@@ -124,6 +133,10 @@ public class Person implements Item, Comparable<Person> {
 
     public int getDay() {
         Calendar calendar = CALENDAR.get();
+        if (calendar == null) {
+            calendar = Calendar.getInstance();
+            CALENDAR.set(calendar);
+        }
         calendar.setTimeInMillis(this.date);
         com.djonique.birdays.utils.Utils.setMidday(calendar);
         return calendar.get(Calendar.DAY_OF_MONTH);

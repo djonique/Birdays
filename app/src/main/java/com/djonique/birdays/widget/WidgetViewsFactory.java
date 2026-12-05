@@ -45,6 +45,9 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
     public void onDataSetChanged() {
         DbHelper dbHelper = DbHelper.getInstance(context);
         List<Person> persons = dbHelper.query().getPersons();
+        if (persons == null) {
+            persons = new ArrayList<>();
+        }
         Collections.sort(persons);
 
         Calendar today = Calendar.getInstance();
