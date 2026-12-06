@@ -315,6 +315,30 @@ public class UtilsTest {
     }
 
     @Test
+    public void isPersonAlreadyInDb_sameNameSameDateDifferentTimeOfDay_returnsTrue() {
+        Calendar night = Calendar.getInstance();
+        night.set(1990, Calendar.MAY, 15, 0, 5, 0);
+
+        Calendar noon = Calendar.getInstance();
+        noon.set(1990, Calendar.MAY, 15, 12, 0, 0);
+
+        Person candidate = new Person("Alice", noon.getTimeInMillis());
+        List<Person> db = Collections.singletonList(
+                new Person("Alice", night.getTimeInMillis()));
+
+        assertTrue(Utils.isPersonAlreadyInDb(candidate, db));
+    }
+
+    @Test
+    public void isPersonAlreadyInDb_sameNameYearUnknown_returnsTrue() {
+        Person candidate = new Person("Bob", dateOf(2000, Calendar.MAY, 15), true, "", "");
+        List<Person> db = Collections.singletonList(
+                new Person("Bob", dateOf(1970, Calendar.MAY, 15), true, "", ""));
+
+        assertTrue(Utils.isPersonAlreadyInDb(candidate, db));
+    }
+
+    @Test
     public void isPersonAlreadyInDb_sameNameDifferentDate_returnsFalse() {
         Person candidate = new Person("Alice", dateOf(1990, Calendar.MAY, 15));
         List<Person> db = Collections.singletonList(

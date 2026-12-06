@@ -378,17 +378,39 @@ public class Utils {
         return dateArray[0].isEmpty();
     }
 
+    public static int getYear(long date) {
+        Calendar calendar = Calendar.getInstance();
+        calendar.setTimeInMillis(date);
+        return calendar.get(Calendar.YEAR);
+    }
+
     @SuppressWarnings("BooleanMethodIsAlwaysInverted")
     public static boolean isPersonAlreadyInDb(Person person, List<Person> list) {
-        if (person.getName() == null) {
+        if (person == null || person.getName() == null || list == null) {
             return false;
         }
+        String name = person.getName().trim();
+        int month = person.getMonth();
+        int day = person.getDay();
+        boolean yearUnknown = person.isYearUnknown();
+        int year = getYear(person.getDate());
+
         for (Person dbPerson : list) {
-            // Person.equals() is identity by timestamp; contact deduplication is by display
-            // name AND birthday, so two different people sharing a name are both imported.
-            if (person.getName().equalsIgnoreCase(dbPerson.getName())
-                    && person.getDate() == dbPerson.getDate()) {
-                return true;
+            if (dbPerson == null || dbPerson.getName() == null) continue;
+
+            if (name.equalsIgnoreCase(dbPerson.getName().trim())
+                    && month == dbPerson.getMonth()
+                    && day == dbPerson.getDay()) {
+
+                // If year is known for both, compare years as well.
+                if (!yearUnknown && !dbPerson.isYearUnknown()) {
+                    if (year == getYear(dbPerson.getDate())) {
+                        return true;
+                    }
+                } else {
+                    // One or both have unknown year: same name, month, and day is a match.
+                    return true;
+                }
             }
         }
         return false;

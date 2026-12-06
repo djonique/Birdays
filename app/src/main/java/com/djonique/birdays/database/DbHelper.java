@@ -208,9 +208,11 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
         if (oldVersion < 2) {
+            // v2.0.5
             migrateToV2(db, context);
         }
         if (oldVersion < 3) {
+            // v2.0.8
             normalizeAllPersonDates(db);
         }
     }
