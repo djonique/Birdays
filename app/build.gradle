@@ -92,8 +92,8 @@ android {
         applicationId = "com.djonique.birdays"
         minSdk = 26
         targetSdk = 36
-        versionCode 28
-        versionName "2.0.8"
+        versionCode 29
+        versionName "2.0.9"
         vectorDrawables.useSupportLibrary = true
         resValue "string", "version_name", versionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -172,7 +172,7 @@ dependencies {
 
     // AndroidX
     implementation 'androidx.appcompat:appcompat:1.8.0'
-    implementation 'com.google.android.material:material:1.14.0'
+    implementation 'com.google.android.material:material:1.12.0'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
     implementation 'androidx.cardview:cardview:1.0.0'
     implementation 'androidx.vectordrawable:vectordrawable:1.2.0'

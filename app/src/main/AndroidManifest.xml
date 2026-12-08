@@ -57,7 +57,7 @@
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:theme="@style/BirdaysTheme"
-        tools:ignore="GoogleAppIndexingWarning">
+        tools:targetApi="33">
 
         <!-- Disable automatic main-thread Firebase initialization to prevent disk I/O ANRs -->
         <provider

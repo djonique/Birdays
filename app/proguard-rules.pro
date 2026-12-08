@@ -42,9 +42,3 @@
 
 # Yandex Mobile Ads SDK: built-in consumer rules in com.yandex.android:mobileads AAR
 # handle internal and mediation requirements automatically.
-
-# Google Material Components: preserve class names and method signatures to prevent
-# NoSuchMethodError when test crawlers (e.g. Play Store Pre-launch Report crawler)
-# or dynamic inflation clash with obfuscated Material class/method signatures.
--keep class com.google.android.material.** { *; }
--dontwarn com.google.android.material.**
