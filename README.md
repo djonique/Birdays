@@ -5,8 +5,8 @@
 
 *Simple, elegant birthday tracking app with a home screen widget and famous people's birthdays.*
 
-<a href="https://play.google.com/store/apps/details?id=com.djonique.birdays"><img alt="Get it on Google Play" src="docs/google-play-badge.svg" height="48" align="middle"></a>
-<a href="https://www.rustore.ru/catalog/app/com.djonique.birdays"><img alt="Get it on RuStore" src="docs/rustore-badge.svg" height="48" align="middle"></a>
+<a href="https://play.google.com/store/apps/details?id=com.djonique.birdays"><img alt="Get it on Google Play" src="docs/google-play-badge.svg" height="72" align="middle"></a>
+<a href="https://www.rustore.ru/catalog/app/com.djonique.birdays"><img alt="Get it on RuStore" src="docs/rustore-badge.svg" height="72" align="middle"></a>
 
 ---
 
