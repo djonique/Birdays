@@ -91,12 +91,6 @@
     <string name="aquarius">Vízöntő</string>
     <string name="pisces">Halak</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Akkumulátor-optimalizálás kikapcsolása a Birdayshez</string>
-    <string name="optimization_description">Az emlékeztetők megbízható működéséhez nyissa meg a Beállításokat, és engedélyezze a korlátozás nélküli háttérműködést</string>
-    <string name="do_not_show_again">Ne jelenjen meg többet</string>
-    <string name="disable_button">Kikapcsolás</string>
-
     <!-- Notifications -->
     <string name="notifications">Értesítések</string>
     <string name="allow_notification">Értesítések küldése a közelgő születésnapokról</string>

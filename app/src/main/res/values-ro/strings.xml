@@ -91,12 +91,6 @@
     <string name="aquarius">Vărsător</string>
     <string name="pisces">Pești</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Dezactivează optimizarea bateriei pentru Birdays</string>
-    <string name="optimization_description">Deschide Setări și permite rularea în fundal fără restricții pentru notificări sigure</string>
-    <string name="do_not_show_again">Nu mai arăta</string>
-    <string name="disable_button">Dezactivează</string>
-
     <!-- Notifications -->
     <string name="notifications">Notificări</string>
     <string name="allow_notification">Trimite notificări despre zilele de naștere apropiate</string>

@@ -91,12 +91,6 @@
     <string name="aquarius">Vannmannen</string>
     <string name="pisces">Fiskene</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Slå av batterioptimalisering for Birdays</string>
-    <string name="optimization_description">Åpne Innstillinger og tillat bakgrunnsaktivitet uten begrensninger for pålitelige varsler</string>
-    <string name="do_not_show_again">Ikke vis igjen</string>
-    <string name="disable_button">Slå av</string>
-
     <!-- Notifications -->
     <string name="notifications">Varsler</string>
     <string name="allow_notification">Send varsler om kommende bursdager</string>

@@ -91,12 +91,6 @@
     <string name="aquarius">Verseau</string>
     <string name="pisces">Poissons</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Désactiver l\'optimisation de la batterie pour Birdays</string>
-    <string name="optimization_description">Pour que les rappels arrivent bien à l\'heure, ouvrez les Paramètres et autorisez l\'exécution en arrière-plan sans restriction</string>
-    <string name="do_not_show_again">Ne plus afficher</string>
-    <string name="disable_button">Désactiver</string>
-
     <!-- Notifications -->
     <string name="notifications">Notifications</string>
     <string name="allow_notification">Recevoir des notifications pour les prochains anniversaires</string>

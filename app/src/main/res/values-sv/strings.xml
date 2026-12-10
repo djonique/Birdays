@@ -91,12 +91,6 @@
     <string name="aquarius">Vattumannen</string>
     <string name="pisces">Fiskarna</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Stäng av batterioptimering för Birdays</string>
-    <string name="optimization_description">Öppna Inställningar och tillåt obegränsad bakgrundsaktivitet så att aviseringar fungerar pålitligt</string>
-    <string name="do_not_show_again">Visa inte igen</string>
-    <string name="disable_button">Stäng av</string>
-
     <!-- Notifications -->
     <string name="notifications">Aviseringar</string>
     <string name="allow_notification">Skicka aviseringar om kommande födelsedagar</string>

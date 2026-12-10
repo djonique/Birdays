@@ -91,12 +91,6 @@
     <string name="aquarius">Суқұйғыш</string>
     <string name="pisces">Балықтар</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Birdays үшін батарея оңтайландыруын өшіру</string>
-    <string name="optimization_description">Еске салғыштар уақытылы келуі үшін параметрлерді ашып, қолданбаның фондық жұмысына шектеуді алып тастаңыз</string>
-    <string name="do_not_show_again">Қайта көрсетпеу</string>
-    <string name="disable_button">Өшіру</string>
-
     <!-- Notifications -->
     <string name="notifications">Хабарландырулар</string>
     <string name="allow_notification">Алдағы туған күндер туралы хабарландыру жіберу</string>

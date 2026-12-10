@@ -91,12 +91,6 @@
     <string name="aquarius">Wassermann</string>
     <string name="pisces">Fische</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Akkuoptimierung für die App deaktivieren</string>
-    <string name="optimization_description">Damit die App zuverlässig funktioniert, öffne die Einstellungen und erlaube Birdays, ohne Einschränkungen im Hintergrund zu laufen</string>
-    <string name="do_not_show_again">Nicht mehr anzeigen</string>
-    <string name="disable_button">Deaktivieren</string>
-
     <!-- Notifications -->
     <string name="notifications">Benachrichtigungen</string>
     <string name="allow_notification">Benachrichtigungen über anstehende Geburtstage erlauben</string>

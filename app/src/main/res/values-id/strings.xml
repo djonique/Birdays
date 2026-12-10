@@ -91,12 +91,6 @@
     <string name="aquarius">Aquarius</string>
     <string name="pisces">Pisces</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Nonaktifkan optimasi baterai untuk Birdays</string>
-    <string name="optimization_description">Agar pengingat berjalan lancar, buka Setelan dan izinkan aplikasi berjalan di latar belakang tanpa batasan</string>
-    <string name="do_not_show_again">Jangan tampilkan lagi</string>
-    <string name="disable_button">Nonaktifkan</string>
-
     <!-- Notifications -->
     <string name="notifications">Notifikasi</string>
     <string name="allow_notification">Kirim notifikasi untuk ulang tahun yang akan datang</string>

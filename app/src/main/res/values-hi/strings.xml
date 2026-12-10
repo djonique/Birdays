@@ -1,0 +1,2869 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Copyright 2017-2026 Evgenii Timofeev
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+
+<resources>
+    <string name="build_version">वर्जन</string>
+
+    <!-- MainActivity -->
+    <string name="loading_contacts">संपर्क लोड हो रहे हैं…</string>
+    <string name="contacts_uploaded">संपर्क आयात हो गए</string>
+    <string name="loading_contacts_error">अमान्य तिथि प्रारूप के कारण संपर्क आयात नहीं किए जा सके</string>
+    <string name="permission_required">जन्मदिन आयात करने के लिए संपर्कों की अनुमति आवश्यक है</string>
+    <string name="snackbar_allow_text">अनुमति दें</string>
+    <string name="all">सभी</string>
+    <string name="famous">प्रसिद्ध हस्तियां</string>
+    <string name="age">आयु:\u0020</string>
+    <string name="happy_birthday">जन्मदिन की शुभकामनाएँ!</string>
+    <string name="web_search_error">खोज खोल नहीं सके। कृपया वेब ब्राउज़र इंस्टॉल करें।</string>
+    <string name="delete_record_confirm">%1$s को हटाएं?</string>
+    <string name="record_deleted">हटा दिया गया</string>
+    <string name="undo">पूर्वावस्था में लाएं</string>
+    <string name="add_record">जन्मदिन जोड़ें</string>
+
+    <string-array name="months">
+        <item>जनवरी</item>
+        <item>फ़रवरी</item>
+        <item>मार्च</item>
+        <item>अप्रैल</item>
+        <item>मई</item>
+        <item>जून</item>
+        <item>जुलाई</item>
+        <item>अगस्त</item>
+        <item>सितंबर</item>
+        <item>अक्टूबर</item>
+        <item>नवंबर</item>
+        <item>दिसंबर</item>
+    </string-array>
+
+    <!-- Menu -->
+    <string name="action_settings">सेटिंग्स</string>
+    <string name="action_delete">हटाएं</string>
+
+    <!-- NewPersonActivity -->
+    <string name="new_record">नया जन्मदिन</string>
+    <string name="add_from_contacts">संपर्कों से जोड़ें</string>
+    <string name="activity_not_found_error">आपके डिवाइस पर यह क्रिया पूरी नहीं की जा सकी</string>
+    <string name="name">नाम</string>
+    <string name="error_hint">नाम दर्ज करें</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="pick_date">तिथि चुनें</string>
+    <string name="wrong_date">अमान्य तिथि</string>
+    <string name="year_unknown">वर्ष अज्ञात</string>
+    <string name="cancel_button">रद्द करें</string>
+
+    <!-- DetailActivity -->
+    <string name="birthday">जन्मदिन</string>
+    <string name="days_left">अगले जन्मदिन में बचे दिन</string>
+    <string name="today">आज</string>
+    <string name="days_since_birth">जन्म के बाद से बीते दिन</string>
+    <string name="zodiac_sign">राशि</string>
+    <string name="season_picture">मौसम थीम</string>
+    <string name="calendar">कैलेंडर</string>
+    <string name="call">कॉल करें</string>
+    <string name="chat">संदेश भेजें</string>
+    <string name="born_on_this_day">आज ही के दिन जन्मे</string>
+
+    <!-- EditActivity -->
+    <string name="editing_label">संपादन</string>
+    <string name="record_edited">सहेज दिया गया</string>
+    <string name="edit_record">जन्मदिन में बदलाव करें</string>
+
+    <!-- Alarm -->
+    <string name="security_exception">SecurityException: सैमसंग डिवाइस नोटिफिकेशन की सीमा 500 तक सीमित करते हैं</string>
+    <string name="channel_name">जन्मदिन</string>
+
+    <!-- Zodiac signs -->
+    <string name="aries">मेष</string>
+    <string name="taurus">वृषभ</string>
+    <string name="gemini">मिथुन</string>
+    <string name="cancer">कर्क</string>
+    <string name="leo">सिंह</string>
+    <string name="virgo">कन्या</string>
+    <string name="libra">तुला</string>
+    <string name="scorpio">वृश्चिक</string>
+    <string name="sagittarius">धनु</string>
+    <string name="capricorn">मकर</string>
+    <string name="aquarius">कुंभ</string>
+    <string name="pisces">मीन</string>
+
+    <!-- Notifications -->
+    <string name="notifications">नोटिफिकेशन</string>
+    <string name="allow_notification">आगामी जन्मदिन के नोटिफिकेशन प्राप्त करें</string>
+    <string name="notifications_time">नोटिफिकेशन का समय</string>
+    <string name="additional_notification">अग्रिम रिमाइंडर</string>
+
+    <string-array name="additional_notification_entries">
+        <item>कभी नहीं</item>
+        <item>1 दिन पहले</item>
+        <item>2 दिन पहले</item>
+        <item>3 दिन पहले</item>
+        <item>1 सप्ताह पहले</item>
+        <item>2 सप्ताह पहले</item>
+    </string-array>
+
+    <string-array name="additional_notification_delay">
+        <item>आज</item>
+        <item>कल</item>
+        <item>2 दिनों में</item>
+        <item>3 दिनों में</item>
+        <item>1 सप्ताह में</item>
+        <item>2 सप्ताह में</item>
+    </string-array>
+
+    <string name="notification_tone">नोटिफिकेशन साउंड</string>
+    <string name="ringtone_summary">कोई टोन चुनें या अपने डिवाइस का डिफ़ॉल्ट टोन उपयोग करें</string>
+    <string name="silent">साइलेंट</string>
+    <string name="help">सहायता</string>
+    <string name="tap_here">यदि आपको नोटिफिकेशन नहीं मिल रहे हैं तो यहां टैप करें</string>
+
+    <!-- General -->
+    <string name="general">सामान्य</string>
+    <string name="night_mode">डार्क थीम</string>
+    <string name="start_page">मुख्य टैब</string>
+
+    <string-array name="start_page_entries">
+        <item>वर्तमान महीना</item>
+        <item>सभी</item>
+        <item>प्रसिद्ध हस्तियां</item>
+    </string-array>
+
+    <string name="displayed_age">उम्र प्रदर्शन</string>
+
+    <string-array name="displayed_age_entries">
+        <item>वर्तमान उम्र</item>
+        <item>आने वाली उम्र</item>
+    </string-array>
+
+    <string name="displayed_age_changes">इस बदलाव को लागू करने के लिए ऐप को रीस्टार्ट करें</string>
+    <string name="restart_now">अभी रीस्टार्ट करें</string>
+    <string name="later">बाद में</string>
+    <string name="rate_app">Birdays को रेटिंग दें</string>
+    <string name="share_app">Birdays शेयर करें</string>
+    <string name="share_text">अपने दोस्तों या परिवार के सदस्यों का जन्मदिन फिर कभी न भूलें। Birdays आपको समय से पहले याद दिलाता है ताकि आप हमेशा तैयार रहें!\n</string>
+
+    <!-- Synchronization and backup -->
+    <string name="sync_and_backup">बैकअप और सिंक</string>
+    <string name="contacts_import_title">संपर्कों से आयात करें</string>
+    <string name="contacts_import_summary">डिवाइस संपर्कों से जन्मदिन आयात करें (ISO 8601)</string>
+    <string name="google_drive_backup">Google Drive पर बैकअप लें</string>
+    <string name="google_drive_backup_summary">अपनी जन्मदिन सूची Google Drive पर सहेजें</string>
+    <string name="google_drive_backup_progress">Google Drive पर बैकअप लिया जा रहा है…</string>
+    <string name="backup_complete">बैकअप पूरा हुआ</string>
+    <string name="google_drive_restore">Google Drive से रीस्टोर करें</string>
+    <string name="google_drive_restore_summary">Google Drive बैकअप से अपनी जन्मदिन सूची रीस्टोर करें</string>
+    <string name="google_drive_restore_progress">Google Drive से रीस्टोर किया जा रहा है…</string>
+    <string name="recover_records_error">जन्मदिन रीस्टोर नहीं किए जा सके</string>
+    <string name="records_recovered">जन्मदिन रीस्टोर हो गए</string>
+    <string name="restore_confirm_title">बैकअप रीस्टोर करें?</string>
+    <string name="restore_confirm_message">%1$s से जन्मदिन (%2$s प्रविष्टियां) रीस्टोर करें?</string>
+    <string name="restore_button">रीस्टोर करें</string>
+    <string name="restore_unknown">अज्ञात</string>
+    <string name="upload_error">अपलोड विफल: %s</string>
+    <string name="backup_error">बैकअप विफल: %s</string>
+    <string name="auth_error">साइन-इन त्रुटि: %s</string>
+    <string name="authorization_failed_error">साइन-इन विफल: %s</string>
+    <string name="download_error">डाउनलोड विफल: %s</string>
+    <string name="file_not_found">बैकअप फ़ाइल नहीं मिली</string>
+    <string name="search_error">खोज विफल: %s</string>
+
+    <!-- Advertising -->
+    <string name="advertising">विज्ञापन</string>
+    <string name="about_ad_title">मुझे विज्ञापन क्यों दिख रहे हैं?</string>
+    <string name="about_ad_summary">सभी विज्ञापन आय ऐप के निरंतर विकास में लगाई जाती है</string>
+    <string name="show_ads">विज्ञापन देखें</string>
+    <string name="show_ads_summary">विज्ञापन हटाने के लिए एक छोटा वीडियो देखें</string>
+    <string name="ad_watch_full_video_to_disable">विज्ञापन हटाने के लिए पूरा वीडियो देखें</string>
+    <string name="ad_disabled_success">विज्ञापन बंद कर दिए गए</string>
+
+    <!-- Support project -->
+    <string name="support_project_category">ऐप का समर्थन करें</string>
+    <string name="donate_title">डेवलपर को टिप दें</string>
+    <string name="donate_summary">भविष्य के अपडेट का समर्थन करने के लिए एक बार टिप दें</string>
+    <string name="watch_video_title">वीडियो विज्ञापन देखें</string>
+    <string name="ad_rewarded_summary">एक छोटा विज्ञापन देखकर ऐप का मुफ़्त में समर्थन करें</string>
+    <string name="ad_rewarded_unavailable">वीडियो अभी उपलब्ध नहीं है, कृपया बाद में प्रयास करें</string>
+
+    <!-- About -->
+    <string name="about">ऐप के बारे में</string>
+    <string name="licenses">लाइसेंस</string>
+    <string name="software_licenses">ओपन-सोर्स लाइसेंस</string>
+    <string name="third_party_sdks">थर्ड-पार्टी SDKs</string>
+    <string name="menu_github">सोर्स कोड देखें</string>
+    <string name="privacy_policy">गोपनीयता नीति</string>
+
+    <!-- HelpActivity -->
+    <string name="help_header">रिमाइंडर काम नहीं कर रहे हैं?</string>
+    <string name="help_description">Android की पावर-सेविंग सुविधाएं ऐप को बैकग्राउंड में चलने या बूट होने पर शुरू होने से रोक सकती हैं। नोटिफिकेशन ठीक करने के लिए ये उपाय आजमाएं:</string>
+    <string name="help_explanation_1">1. सुनिश्चित करें कि Birdays के लिए नोटिफिकेशन चालू हैं (सेटिंग्स &gt; Birdays &gt; नोटिफिकेशन)।</string>
+    <string name="help_delay_text">कुछ डिवाइसों पर नोटिफिकेशन आने में देरी हो सकती है।</string>
+    <string name="help_exact_alarm">सटीक अलार्म की अनुमति दें</string>
+    <string name="help_explanation_2">2. Birdays के लिए बैटरी प्रतिबंध हटाएं (सेटिंग्स &gt; Birdays &gt; बैटरी)।</string>
+    <string name="help_settings">सेटिंग्स खोलें</string>
+    <string name="help_explanation_3">3. यदि आप बैकग्राउंड गतिविधि को रोकने वाले टास्क किलर, क्लीनर ऐप या बैटरी ऑप्टिमाइज़र (जैसे बैटरी सेवर या क्लीन मास्टर) का उपयोग करते हैं, तो Birdays को अपवाद सूची (Allowlist) में जोड़ें।</string>
+    <string name="help_email_description">कोई सवाल या प्रतिक्रिया है? birdaysapp@gmail.com पर संपर्क करें</string>
+    <string name="send_email">ईमेल भेजें</string>
+
+    <!-- Famous persons -->
+    <!-- 1 january -->
+    <string name="medici">लोरेनत्सो मेदिचि</string>
+    <string name="giordano_bruno">दज़ोरदानो बरुनो</string>
+    <string name="frazer">दज़ेयमस दज़ोरदज़ फ़रेज़ेर</string>
+    <string name="coubertin">पьेर दे कुबेरतेन</string>
+    <string name="william_fox">उिलь्याम फ़ोकस</string>
+    <!-- 2 january -->
+    <string name="piero_di_cosimo">पьेरो दि कोज़िमो</string>
+    <string name="vasily_perov">वासिलिय पेरोव</string>
+    <string name="balakirev">मिलिय बालाकिरेव</string>
+    <string name="tippett">मायकल तिपपेतत</string>
+    <string name="isaac_asimov">आयज़ेक आज़िमोव</string>
+    <!-- 3 january -->
+    <string name="louis_poinsot">लुि पुानसो</string>
+    <string name="dabbadie">आनतुान तोमसोन द\'आबबादि</string>
+    <string name="fletcher">दज़ोन गुलद फ़लेतचेर</string>
+    <string name="tolkien">दज़ोन रोनालьद रुेल तोलकिन</string>
+    <string name="moore">गोरदोन मुर</string>
+    <string name="mel_gibson">मेल गिबसोन</string>
+    <string name="schumacher">मिहाेलь शुमाहेर</string>
+    <!-- 4 january -->
+    <string name="isaac_newton">इसााक नь्यूतोन</string>
+    <string name="pergolesi">दज़ोवाननि बाततिसता पेरगोलेज़ि</string>
+    <string name="jacob_grimm">याकोब गरिमम</string>
+    <string name="braille">लुि बरायलь</string>
+    <string name="tsereteli">ज़ुराब त्सेरेतेलि</string>
+    <string name="josephson">बरायान देविद दज़ोज़ेफ़सोन</string>
+    <!-- 5 january -->
+    <string name="eucken">रुदोलьफ़ करिसतोफ़ एयकेन</string>
+    <string name="gillette">किनग केमप ज़िललेतत</string>
+    <string name="erlanger">दज़ोज़ेफ़ एरलानगेर</string>
+    <string name="umberto_eco">उमबेरतो एको</string>
+    <string name="manson">मेरिलिन मेनसोन</string>
+    <string name="bradley_cooper">बरेदलि कुपेर</string>
+    <!-- 6 january -->
+    <string name="darc">ज़ानना द\'आरक</string>
+    <string name="jakob_bernoulli">याकोब बेरनुललि</string>
+    <string name="montgolfier">ज़ाक-एतьेनन मोनगोलьफ़ьे</string>
+    <string name="schliemann">गेनरिह शलिमान</string>
+    <string name="scriabin">आलेकसानदर सकर्याबिन</string>
+    <string name="celentano">आदरिानो चेलेनतानो</string>
+    <string name="atkinson">रोुेन आतकिनसोन</string>
+    <string name="redmayne">एददि रेदमेयन</string>
+    <!-- 7 january -->
+    <string name="pope_gregory">गरिगोरिय XIII</string>
+    <string name="fleming">सेनदफ़ोरद फ़लेमिनग</string>
+    <string name="eliezer">एलिेज़ेर बेन-येहुदा</string>
+    <string name="borel">एमिलь बोरेलь</string>
+    <string name="nicolas_cage">निकोलास केयदज़</string>
+    <!-- 8 january -->
+    <string name="sirani">एलिज़ाबेतता सिरानि</string>
+    <string name="nijinska">बरोनिसलावा निज़िनस्काया</string>
+    <string name="presley">एलविस परेसलि</string>
+    <string name="hawking">सतिवेन होकिनग</string>
+    <string name="david_bowie">देविद बोुि</string>
+    <!-- 9 january -->
+    <string name="simon_vouet">सिमोन वुे</string>
+    <string name="wrangel">फ़ेरदिनानद वरानगेलь</string>
+    <string name="watson">दज़ोन बरोदेस उोतसोन</string>
+    <string name="capek">कारेल चापेक</string>
+    <string name="beauvoir">सिमोना दे बोवुार</string>
+    <!-- 10 january -->
+    <string name="birkbeck">दज़ोरदज़ बिरकबेक</string>
+    <string name="tolstoy">आलेकसेय तोलसतोय</string>
+    <string name="bertoni">फ़लामिनिो बेरतोनि</string>
+    <string name="wilson">रोबेरत वुदरो विलьसोन</string>
+    <string name="knuth">दोनालьद एरविन कनुत</string>
+    <!-- 11 january -->
+    <string name="parmigianino">फ़रानचेसको पारमिदज़ानिनो</string>
+    <string name="guidobaldo">गविदोबालьदो देलь मोनते</string>
+    <string name="stensen">निलьस सतेनसेन</string>
+    <string name="hofmann">आलьबेरत होफ़मानन</string>
+    <string name="mendoza">एदुारदो मेनदोसा</string>
+    <!-- 12 january -->
+    <string name="helmont">यान बापतिसता वैन गेलьमोनत</string>
+    <string name="perrault">शारलь पेररो</string>
+    <string name="jack_london">दज़ेक लोनदोन</string>
+    <string name="kurchatov">इगोरь कुरचातोव</string>
+    <string name="korolev">सेरगेय कोरोल्योव</string>
+    <string name="maharishi">माहारिशि माहेश योगि</string>
+    <string name="murakami">हारुकि मुराकामि</string>
+    <!-- 13 january -->
+    <string name="beketov">निकोलाय बेकेतोव</string>
+    <string name="wien">विलьगेलьम विन</string>
+    <string name="soutine">हािम सुतिन</string>
+    <string name="lifshitz">इलь्या लिफ़शित्स</string>
+    <string name="feyerabend">पोल कारल फ़ेयेराबेनद</string>
+    <!-- 14 january -->
+    <string name="semyonov">प्योतर सेम्योनोव-त्यान-शानस्की</string>
+    <string name="morisot">बेरता मोरिज़ो</string>
+    <string name="schweitzer">आलьबेरत शवेयत्सेर</string>
+    <string name="mishima">यूकिो मिसिमा</string>
+    <string name="kharlamov">वालेरिय हारलामोव</string>
+    <!-- 15 january -->
+    <string name="moliere">मोलिएर</string>
+    <string name="griboyedov">आलेकसानदर गरिबोेदोव</string>
+    <string name="virtanen">आरततुरि इलमारि विरतानेन</string>
+    <string name="teller">एदवारद तेललेर</string>
+    <string name="luther_king">मार्टिन लूथर किंग</string>
+    <!-- 16 january -->
+    <string name="schoner">इोगानन श्योनेर</string>
+    <string name="piccinni">निककोलो पिचचिननि</string>
+    <string name="alfieri">विततोरिो आलьफ़ьेरि</string>
+    <string name="veresaev">विकेनतिय  वेरेसाेव</string>
+    <string name="roy_jones">रोय दज़ोनस</string>
+    <!-- 17 january -->
+    <string name="franklin">बेंजामिन फ्रैंकलिन</string>
+    <string name="zhukovsky">निकोलाय ज़ुकोवस्की</string>
+    <string name="stanislavski">कोनसतानतिन सतानिसलावस्की</string>
+    <string name="al_capone">आलь कापोने</string>
+    <string name="muhammad_ali">मोहाममेद आलि</string>
+    <string name="jim_carrey">दज़िम केररि</string>
+    <!-- 18 january -->
+    <string name="montesquieu">शारलь दे मोनतेसकь्यो</string>
+    <string name="cesar_cui">त्सेज़ारь क्यूि</string>
+    <string name="ehrenfest">पाुलь एरेनफ़ेसत</string>
+    <string name="milne">आलान आलेकसानदर मिलन</string>
+    <string name="kitano">ताकेशि कितानो</string>
+    <string name="costner">केविन कोसतनेर</string>
+    <string name="guardiola">होसेप गवारदिोला</string>
+    <!-- 19 january -->
+    <string name="cagnacci">गविदो कानь्याचचि</string>
+    <string name="comte">ओग्यूसत कोनत</string>
+    <string name="edgar_poe">एदगार आललान पो</string>
+    <string name="kapteyn">याकोबुस कोरनेलिुस कापतेयन</string>
+    <string name="serov">वालेनतिन सेरोव</string>
+    <string name="kantorovich">लेोनिद कानतोरोविच</string>
+    <!-- 20 january -->
+    <string name="gessi">फ़रानचेसको दज़ेससि</string>
+    <string name="ampere">आनदरे-मारि आमपेर</string>
+    <string name="chausson">एरनेसत शोससोन</string>
+    <string name="onassis">आरिसतोतेलь ओनाससिस</string>
+    <string name="fellini">फ़ेदेरिको फ़ेललिनि</string>
+    <!-- 21 january -->
+    <string name="browning">दज़ोन मोज़ेस बराुनिनग</string>
+    <string name="florensky">पावेल फ़लोरेनस्की</string>
+    <string name="dior">करिसतिान दिोर</string>
+    <string name="benny_hill">बेननि हिलल</string>
+    <string name="domingo">पलासिदो दोमिनगो</string>
+    <!-- 22 january -->
+    <string name="bacon">फ़रेनसिस बेकोन</string>
+    <string name="byron">दज़ोरदज़ गोरदोन बायरोन</string>
+    <string name="scoville">उिलबुर सकोविलल</string>
+    <string name="picabia">फ़रानसिस पिकाबिा</string>
+    <string name="landau">लेव लानदाु</string>
+    <!-- 23 january -->
+    <string name="stendhal">सतेनदालь</string>
+    <string name="manet">एदुारद माने</string>
+    <string name="abbe">एरनसत आबबे</string>
+    <string name="hilbert">दाविद गिलьबेरत</string>
+    <string name="yukawa">हिदेकि यूकावा</string>
+    <string name="hauer">रुतगेर हाुेर</string>
+    <!-- 24 january -->
+    <string name="congreve">उिलь्याम कोनगरिव</string>
+    <string name="beaumarchais">पьेर दे बोमारशे</string>
+    <string name="hoffmann">एरनसत तेोदोर आमादेय गोफ़मान</string>
+    <string name="surikov">वासिलिय सुरिकोव</string>
+    <string name="shechtman">दान शेहतमान</string>
+    <string name="kinski">नासतासь्या किनसकि</string>
+    <!-- 25 january -->
+    <string name="lagrange">ज़ोज़ेफ़ लुि लागरानज़</string>
+    <string name="burns">रोबेरत ब्योरनस</string>
+    <string name="shishkin">इवान शिशकिन</string>
+    <string name="maugham">उिलь्याम सोमेरसेत मोेम</string>
+    <string name="woolf">विरदज़िनि्या वुलफ़</string>
+    <string name="prigogine">इलь्या परिगोज़िन</string>
+    <string name="eusebio">एयसेबिो</string>
+    <!-- 26 january -->
+    <string name="morita">आकिो मोरिता</string>
+    <string name="newman">पोल नь्यूमान</string>
+    <string name="davis">आनदज़ेला देविस</string>
+    <string name="gretzky">उेयन गरेतत्सकि</string>
+    <string name="mourinho">ज़ोज़े मोुरिनь्यू</string>
+    <!-- 27 january -->
+    <string name="neumann">इोगानन बालьताज़ार नेयमान</string>
+    <string name="mozart">वोलьफ़गानग आमादेय मोत्सारत</string>
+    <string name="schelling">फ़रिदरिह शेललिनग</string>
+    <string name="saltykov_shchedrin">मिहािल सालतिकोव-श्चेदरिन</string>
+    <string name="carroll">लь्यूिस केररोलल</string>
+    <string name="bjorndalen">उले-एयनार बь्योरनदालेन</string>
+    <!-- 28 january -->
+    <string name="borelli">दज़ोवाननि आलьफ़ोनसो बोरेललि</string>
+    <string name="heweliusz">यान गेवेलिय</string>
+    <string name="baskerville">दज़ोन बासकेरविलल</string>
+    <string name="rubinstein">आरतुर रुबिनशतेयन</string>
+    <string name="buffon">दज़ानलुिदज़ि बुफ़फ़ोन</string>
+    <!-- 29 january -->
+    <string name="swedenborg">एममानुिल सवेदेनबोरग</string>
+    <string name="mohs">फ़रिदरिह मोोस</string>
+    <string name="auber">दानिेलь ओबेर</string>
+    <string name="shibasaburo">कितासातो सिबासाबुरो</string>
+    <string name="chekhov">आनतोन चेहोव</string>
+    <string name="rolland">रोमेन रोललान</string>
+    <!-- 30 january -->
+    <string name="watt">दज़ेयमस उातत</string>
+    <string name="chamisso">आदेलьबेरत फॉन शामिससो</string>
+    <string name="kotelnikov">गलेब कोतेलьनिकोव</string>
+    <string name="gaidai">लेोनिद गायदाय</string>
+    <string name="engelbart">दुगलास एनगेलьबारत</string>
+    <string name="brown">रुत बराुन</string>
+    <!-- 31 january -->
+    <string name="schubert">फ़रानत्स शुबेरत</string>
+    <string name="richards">तेोदोर उिलь्याम रिचारदस</string>
+    <string name="langmuir">इरविनग लेनगम्यूर</string>
+    <string name="vanga">वानगा</string>
+    <string name="timberlake">दज़ासतिन तिमबेरलेयक</string>
+    <!-- 1 february -->
+    <string name="bekhterev">वलादिमिर बेहतेरेव</string>
+    <string name="john_ford">जॉन फोर्ड</string>
+    <string name="gable">कलारक गेयबल</string>
+    <string name="segre">एमिलिो दज़िनो सेगरे</string>
+    <string name="brandon_lee">बरेनदोन लि</string>
+    <!-- 2 february -->
+    <string name="bourdon">सेबासतь्यान बुरदोन</string>
+    <string name="boussingault">ज़ान बातिसत बुससेनगो</string>
+    <string name="forel">फ़रानसुा-आलьफ़ोनस फ़ोरेलь</string>
+    <string name="chkalov">वालेरिय चकालोव</string>
+    <string name="haasse">हेलला हााससे</string>
+    <string name="holland">दज़ोन गेनरि होललानद</string>
+    <!-- 3 february -->
+    <string name="mendelssohn">फ़ेलिकस मेनदेलьसोन</string>
+    <string name="trubner">गेनरिह विलьगेलьम तर्यूबनेर</string>
+    <string name="fomin">इवान फ़ोमिन</string>
+    <string name="stein">गेरतरुदा सतायन</string>
+    <string name="joachim_low">योाहिम ल्योव</string>
+    <!-- 4 february -->
+    <string name="bottger">इोगानन फ़रिदरिह ब्योततगेर</string>
+    <string name="nemcova">बोज़ेना नेमत्सोवा</string>
+    <string name="prandtl">ल्यूदविग परानदतलь</string>
+    <string name="maillard">लुि कामिलь माय्यार</string>
+    <string name="tombaugh">कलायद उिलь्याम तोमबो</string>
+    <!-- 5 february -->
+    <string name="runeberg">योहान ल्यूदविग रुनेबेरग</string>
+    <string name="maxim">हायरेम सतिवेनस माकसिम</string>
+    <string name="dunlop">दज़ोन बोयद दानलोप</string>
+    <string name="teike">कारल तेयके</string>
+    <string name="citroen">आनदरे ग्यूसताव सितरोेन</string>
+    <string name="voisin">गाबरिेलь वुाज़ेन</string>
+    <string name="cristiano_ronaldo">करिशतिानु रोनालदु</string>
+    <string name="neymar">नेमार</string>
+    <!-- 6 february -->
+    <string name="heinecken">करिसतिान गेनरिह हेयनेकेन</string>
+    <string name="zelinsky">निकोलाय ज़ेलिनस्की</string>
+    <string name="bragg">पोल बरेगग</string>
+    <string name="truffaut">फ़रानसुा रोलान तर्यूफ़फ़ो</string>
+    <string name="bob_marley">बोब मारलि</string>
+    <!-- 7 february -->
+    <string name="dickens">चारलьज़ दिककेनस</string>
+    <string name="alfred_adler">आलьफ़रेद आदलेर</string>
+    <string name="sinclair_lewis">सिनकलेर लь्यूिस</string>
+    <string name="chizhevsky">आलेकसानदर चिज़ेवस्की</string>
+    <string name="euler">उलьफ़ फॉन एयलेर</string>
+    <string name="desmond_doss">देसमोनद दोसस</string>
+    <string name="kutcher">एशतोन कुतचेर</string>
+    <!-- 8 february -->
+    <string name="bernoulli">दानििल बेरनुललि</string>
+    <string name="courtois">बेरनार कुरतुा</string>
+    <string name="jules_verne">ज़्यूलь वेरन</string>
+    <string name="mendeleev">दमितरिय मेनदेलेेव</string>
+    <string name="carlson">चेसतेर कारलसोन</string>
+    <string name="williams">दज़ोन उिलь्यामस</string>
+    <!-- 9 february -->
+    <string name="navai">आलिशेर नावोि</string>
+    <string name="vasily_zhukovsky">वासिलिय ज़ुकोवस्की</string>
+    <string name="maybach">विलьगेलьम मायबाह</string>
+    <string name="soseki">नात्सुमे सोसेकि</string>
+    <string name="berg">आलьबान बेरग</string>
+    <string name="valier">माकस वालьे</string>
+    <string name="monod">ज़ाक ल्यूसьेन मोनो</string>
+    <!-- 10 february -->
+    <string name="molter">इोगानन मेलьहिोर मोलьतेर</string>
+    <string name="lamb">चारलьज़ लेम</string>
+    <string name="navier">आनरि नावьे</string>
+    <string name="pasternak">बोरिस पासतेरनाक</string>
+    <string name="brecht">बेरतोलьत बरेहत</string>
+    <!-- 11 february -->
+    <string name="talbot">उिलь्याम गेनरि फ़ोकस तालьबोत</string>
+    <string name="edison">तोमास एदिसोन</string>
+    <string name="henry">बь्यूला लुिज़ा गेनरि</string>
+    <string name="sheldon">सिदनि शेलदोन</string>
+    <string name="nielsen">लेसलि निलьसेन</string>
+    <string name="aniston">दज़ेननिफ़ेर एनिसतोन</string>
+    <!-- 12 february -->
+    <string name="gottsched">इोगानन करिसतोफ़ गोततशेद</string>
+    <string name="darwin">चारलьज़ रोबेरत दारविन</string>
+    <string name="lincoln">आवरााम लिनकोलьन</string>
+    <string name="roerich">एलेना रेरिह</string>
+    <string name="anna_pavlova">आनना पावलोवा</string>
+    <string name="byung_chul">लि ब्योन चहोलь</string>
+    <!-- 13 february -->
+    <string name="malthus">तोमास मालьतुस</string>
+    <string name="krylov">इवान करिलोव</string>
+    <string name="chaliapin">फ़्योदोर शाल्यापिन</string>
+    <string name="shockley">उिलь्याम बरेदफ़ोरद शोकलि</string>
+    <string name="collina">पьेरलुिदज़ि कोललिना</string>
+    <string name="robbie_williams">रोबबि उिलь्यामस</string>
+    <!-- 14 february -->
+    <string name="alberti">लेोन बाततिसता आलьबेरति</string>
+    <string name="babur">बाबुर</string>
+    <string name="ferris">दज़ोरदज़ फ़ेररिस</string>
+    <string name="germi">पьेतरो दज़ेरमि</string>
+    <string name="sergey_kapitsa">सेरगेय कापित्सा</string>
+    <string name="alan_parker">आलान पारकेर</string>
+    <!-- 15 february -->
+    <string name="galilei">गालिलेो गालिलेय</string>
+    <string name="praetorius">मिहाेलь परेतोरिुस</string>
+    <string name="bentham">इेरेमि्या बेनताम</string>
+    <string name="stoney">दज़ोरदज़ सतोनि</string>
+    <string name="guillaume">चार्ल्स एडुआर्ड गियोम</string>
+    <string name="whitehead">आलьफ़रेद नोरत उायतहेद</string>
+    <string name="barrymore">दज़ोन बेररिमोर</string>
+    <!-- 16 february -->
+    <string name="bouguer">पьेर बुगेर</string>
+    <string name="bodoni">दज़ामबाततिसता बोदोनि</string>
+    <string name="galton">फ़रेनसिस गालьतोन</string>
+    <string name="haeckel">एरनसत गेनरिह गेककेलь</string>
+    <string name="rossi">वालेनतिनो रोससि</string>
+    <!-- 17 february -->
+    <string name="laennec">रेने लाेननेक</string>
+    <string name="beilstein">फ़्योदोर बेयलьशतेयन</string>
+    <string name="john_watson">तोमास दज़ोन उोतसोन</string>
+    <string name="fisher">रोनालьद फ़िशेर</string>
+    <string name="michael_bay">मायकल बेय</string>
+    <string name="denise_richards">देनिज़ रिचारदस</string>
+    <!-- 18 february -->
+    <string name="volta">आलेससानदरो वोलьता</string>
+    <string name="bates">गेनरि उोलतेर बेयतस</string>
+    <string name="ernst_mach">एरनसत माह</string>
+    <string name="ferrari">एनत्सो फ़ेररारि</string>
+    <string name="yoko_ono">योको ओनो</string>
+    <string name="travolta">दज़ोन तरावोलता</string>
+    <!-- 19 february -->
+    <string name="copernicus">निकोलाय कोपेरनिक</string>
+    <string name="boccherini">लुिदज़ि बोककेरिनि</string>
+    <string name="murchison">रोदेरिक इमपि मुरचिसोन</string>
+    <string name="ducommun">एलि द्यूकोममेन</string>
+    <string name="arrhenius">सवानते आवगुसत आररेनिुस</string>
+    <string name="del_toro">बेनिसिो देलь तोरो</string>
+    <!-- 20 february -->
+    <string name="reil">इोगानन हरिसतिान रेयलь</string>
+    <string name="boltzmann">ल्यूदविग बोलьत्समान</string>
+    <string name="crawford">सिनदि करोुफ़ोरद</string>
+    <string name="cobain">कुरत कोबेयन</string>
+    <string name="rihanna">रिानना</string>
+    <!-- 21 february -->
+    <string name="delibes">लेो देलिब</string>
+    <string name="calment">ज़ानना कालьमान</string>
+    <string name="sullivan">गाररि सतेक साललिवान</string>
+    <string name="henrik_dam">हेनरिक दाम</string>
+    <string name="givenchy">यूबेर दे ज़िवानशि</string>
+    <string name="palahniuk">चाक पालानिक</string>
+    <!-- 22 february -->
+    <string name="washington">दज़ोरदज़ वाशिनगतोन</string>
+    <string name="schopenhauer">आरतुर शोपेनगाुेर</string>
+    <string name="quetelet">आदोलьफ़ केतले</string>
+    <string name="janssen">पьेर ज़ानसेन</string>
+    <string name="hertz">गेनरिह गेरत्स</string>
+    <string name="bronsted">योहाननेस निकोलाुस बर्योनसतेद</string>
+    <string name="drew_barrymore">दर्यू बेररिमोर</string>
+    <!-- 23 february -->
+    <string name="handel">गेोरग फ़रिदरिह गेनदेलь</string>
+    <string name="chambers">उिलь्याम चेयमबेरस</string>
+    <string name="rothschild">मायेर आमशेलь रोतशिलьद</string>
+    <string name="malevich">काज़िमिर मालेविच</string>
+    <string name="jaspers">कारल यासपेरस</string>
+    <string name="blunt">एमिलि बलानत</string>
+    <!-- 24 february -->
+    <string name="banks">दज़ोज़ेफ़ बेनकस</string>
+    <string name="grimm">विलьगेलьम गरिमम</string>
+    <string name="borgman">इवान बोरगमान</string>
+    <string name="freda">रिककारदो फ़रेदा</string>
+    <string name="legrand">मिशेलь लेगरान</string>
+    <string name="steve_jobs">सतिव दज़ोबस</string>
+    <!-- 25 february -->
+    <string name="battuta">इबन बाततुता</string>
+    <string name="goldoni">कारलो गोलьदोनि</string>
+    <string name="renoir">पьेर ओग्यूसत रेनुार</string>
+    <string name="karl_may">कारल फ़रिदरिह माय</string>
+    <string name="caruso">एनरिको कारुज़ो</string>
+    <string name="burgess">एनतोनि ब्योरदज़ेसस</string>
+    <!-- 26 february -->
+    <string name="marlowe">करिसतोफ़ेर मारलो</string>
+    <string name="arago">फ़रानसुा आरागो</string>
+    <string name="hugo">विक्टर ह्यूगो</string>
+    <string name="levi_strauss">लिवाय सतराुसस</string>
+    <string name="flammarion">कामिलь फ़लाममारिोन</string>
+    <!-- 27 february -->
+    <string name="constantine">कोनसतानतिन I वेलिकिय</string>
+    <string name="longfellow">गेनरि उोदसवोरत लोनगफ़ेललो</string>
+    <string name="ge">निकोलाय गे</string>
+    <string name="best">चारलьज़ गेरबेरत बेसत</string>
+    <string name="steinbeck">दज़ोन सतेयनबेक</string>
+    <string name="taylor">एलिज़ाबेत तेयलोर</string>
+    <!-- 28 february -->
+    <string name="montaigne">मिशेलь दे मोनतेनь</string>
+    <string name="reaumur">रेने आनतुान रेोम्यूर</string>
+    <string name="renan">एरनेसत रेनान</string>
+    <string name="pauling">लायनुस पोलिनग</string>
+    <string name="gehry">फ़रेनक गेरि</string>
+    <string name="cooper">लेोन कुपेर</string>
+    <string name="vodianova">नातालь्या वोद्यानोवा</string>
+    <!-- 29 february -->
+    <string name="klenze">लेो फॉन कलेनत्से</string>
+    <string name="rossini">दज़ोाककिनो रोससिनि</string>
+    <string name="john_holland">दज़ोन फ़िलिप गोललानद</string>
+    <string name="hollerith">गेरमान होललेरित</string>
+    <string name="papert">सेयमुर पेयपेरत</string>
+    <!-- 1 march -->
+    <string name="botticelli">सानदरो बोततिचेललि</string>
+    <string name="chopin">फ्रेडरिक शोपेन</string>
+    <string name="akutagawa">र्यूनोसके आकुतागावा</string>
+    <string name="miller">गलेनन मिललेर</string>
+    <string name="snyder">ज़ाक सनायदेर</string>
+    <string name="bieber">दज़ासतिन बिबेर</string>
+    <!-- 2 march -->
+    <string name="dekker">एदुारद दोुवेस देककेर</string>
+    <string name="smetana">बेदरज़िह समेताना</string>
+    <string name="irving">दज़ोन इरविनग</string>
+    <string name="bon_jovi">दज़ोन बोन दज़ोवि</string>
+    <string name="craig">डैनियल क्रेग</string>
+    <!-- 3 march -->
+    <string name="pullman">दज़ोरदज़ पुलьमान</string>
+    <string name="cantor">गेोरग कानतोर</string>
+    <string name="bell">आलेकसानदर बेलल</string>
+    <string name="frisch">रागनार फ़रिश</string>
+    <string name="kornberg">आरतुर कोरनबेरग</string>
+    <!-- 4 march -->
+    <string name="vivaldi">आनतोनिो विवालьदि</string>
+    <string name="raeburn">गेनरि रेबोरन</string>
+    <string name="gamow">गेोरगिय गामोव</string>
+    <string name="veksler">वलादिमिर वेकसलेर</string>
+    <string name="mauriat">पोलь मोरिा</string>
+    <!-- 5 march -->
+    <string name="mercator">गेरारद मेरकातोर</string>
+    <string name="tiepolo">दज़ोवाननि बाततिसता तьेपोलो</string>
+    <string name="marey">एतьेन-ज़्यूलь मारे</string>
+    <string name="tarrasch">ज़िगबेरत तारराश</string>
+    <string name="ando">मोमोफ़ुकु आनदो</string>
+    <string name="tobin">दज़ेयमस तोबिन</string>
+    <!-- 6 march -->
+    <string name="michelangelo">माइकलएंजेलो</string>
+    <string name="bergerac">साविनьेन सिरानो दे बेरज़ेराक</string>
+    <string name="elizabeth_browning">एलिज़ाबेत बाररेतत बराुनिनग</string>
+    <string name="jerzy_lec">सतानिसलाव एज़ि लेत्स</string>
+    <string name="marquez">गाबरिेलь गारसिा मारकेस</string>
+    <string name="tereshkova">वालेनतिना तेरेशकोवा</string>
+    <string name="shaquille">शाकिल ओ\'निल</string>
+    <!-- 7 march -->
+    <string name="rob_roy">रॉब राय</string>
+    <string name="niepce">ज़ोज़ेफ़ निसेफ़ोर नьेपस</string>
+    <string name="palmer">दानिेलь देविद पालमेर</string>
+    <string name="montesquiou">रोबेर दे मोनतेसकь्यू</string>
+    <string name="mondrian">पित मोनदरिान</string>
+    <string name="ravel">मोरिस रावेलь</string>
+    <string name="kobo_abe">कोबो आबे</string>
+    <!-- 8 march -->
+    <string name="fothergill">दज़ोन फ़ोज़ेरगिलल</string>
+    <string name="potocki">यान पोतोत्सकिय</string>
+    <string name="ignacy">इगनात्सिय लुकासेविच</string>
+    <string name="thompson">लामारकुस आदना तोमपसोन</string>
+    <string name="otto_hahn">ओततो गान</string>
+    <string name="kendall">एदुारद केनदालल</string>
+    <string name="aiken">गोवारद एयकेन</string>
+    <!-- 9 march -->
+    <string name="vespucci">आमेरिगो वेसपुचचि</string>
+    <string name="shevchenko">तारास शेवचेनको</string>
+    <string name="barragan">लुिस बाररागान</string>
+    <string name="kohn">वालьतेर कोन</string>
+    <string name="gagarin">यूरिय गागारिन</string>
+    <string name="binoche">ज़्यूलьेत बिनोश</string>
+    <!-- 10 march -->
+    <string name="schlegel">फ़रिदरिह शलेगेलь</string>
+    <string name="eichendorff">योज़ेफ़ फॉन एयहेनदोरफ़</string>
+    <string name="blatter">योज़ेफ़ बलाततेर</string>
+    <string name="norris">चाक नोररिस</string>
+    <string name="bin_laden">उसामा बेन लादेन</string>
+    <string name="stone">शेरोन सतोुन</string>
+    <!-- 11 march -->
+    <string name="tasso">तोरकवातो ताससो</string>
+    <string name="verrier">उरबेन लेवेरьे</string>
+    <string name="bertrand">जोसेफ बर्ट्रेंड</string>
+    <string name="vannevar_bush">वेनिवार बुश</string>
+    <string name="bloembergen">निकोलास बलोमबेरगेन</string>
+    <string name="adams">दुगलास आदामस</string>
+    <string name="knoxville">दज़ोननि नोकसविलल</string>
+    <!-- 12 march -->
+    <string name="notre">आनदरे लेनोतर</string>
+    <string name="berkeley">दज़ोरदज़ बेरकलि</string>
+    <string name="bazhenov">वासिलिय बाज़ेनोव</string>
+    <string name="kirchhoff">गुसताव किरहगोफ़</string>
+    <string name="newcomb">सायमोन नь्यूकोम</string>
+    <string name="perkin">उिलь्याम गेनरि पेरकिन</string>
+    <string name="vernadsky">वलादिमिर वेरनादस्की</string>
+    <!-- 13 march -->
+    <string name="bonnet">शारलь बोनने</string>
+    <string name="lowell">पेरसिवालь लोुेलल</string>
+    <string name="eliade">मिरचा एलिादे</string>
+    <string name="hubbard">लाफ़ायेत रोनालьद हाबबारद</string>
+    <string name="scatman">सकेतमेन दज़ोन</string>
+    <!-- 14 march -->
+    <string name="telemann">गेोरग फ़िलिपप तेलेमान</string>
+    <string name="strauss">इोगानन शतराुस</string>
+    <string name="banville">तेोदोर दे बानविलь</string>
+    <string name="schiaparelli">दज़ोवाननि सकिापारेललि</string>
+    <string name="ehrlich">पाुलь एरलिह</string>
+    <string name="einstein">आलьबेरत एयनशतेयन</string>
+    <string name="caine">मायकल केयन</string>
+    <!-- 15 march -->
+    <string name="sylvius">फ़रानत्सिसक सिलьविय</string>
+    <string name="loschmidt">इोगानन योज़ेफ़ लोशमिदत</string>
+    <string name="heyse">पाुलь हेयज़े</string>
+    <string name="behring">एमिलь फॉन बेरिनग</string>
+    <string name="haffkine">वलादिमिर हावकिन</string>
+    <string name="alferov">ज़ोरेस आलफ़्योरोव</string>
+    <!-- 16 march -->
+    <string name="georg_ohm">गेोरग सिमोन ओम</string>
+    <string name="prudhomme">स्यूललि-पर्यूदोम</string>
+    <string name="beijerinck">मारतिन बेयेरिनक</string>
+    <string name="kayser">गेनरिह कायज़ेर</string>
+    <string name="damadian">रेयमोनद दामादь्यान</string>
+    <string name="bertolucci">बेरनारदो बेरतोलुचचि</string>
+    <string name="stallman">रिचारद सतोललमान</string>
+    <!-- 17 march -->
+    <string name="daimler">गोततलिब दायमलेर</string>
+    <string name="vrubel">मिहािल वरुबेलь</string>
+    <string name="hess">वालьतेर गेसस</string>
+    <string name="nureyev">रुदोलьफ़ नुरेेव</string>
+    <string name="gibson">उिलь्याम गिबसोन</string>
+    <string name="russell">कुर्ट रसेल</string>
+    <!-- 18 march -->
+    <string name="steiner">याकोब शतेयनेर</string>
+    <string name="hebbel">करिसतिान फ़रिदरिह हेबबेलь</string>
+    <string name="diesel">रुदोलьफ़ दिज़ेलь</string>
+    <string name="stekel">विलьगेलьम शतेकेलь</string>
+    <string name="koffka">कुरत कोफ़फ़का</string>
+    <string name="besson">ल्यूक बेससोन</string>
+    <!-- 19 march -->
+    <string name="burton">रिचारद फ़रेनसिस ब्योरतोन</string>
+    <string name="wheeler">उिलь्याम मोरतोन उिलेर</string>
+    <string name="reger">माकस रेगेर</string>
+    <string name="haworth">नोरमेन होुोरस</string>
+    <string name="joliot_curie">फ़रेदेरिक ज़ोलिो-क्यूरि</string>
+    <string name="molina">मारिो मोलिना</string>
+    <string name="bruce_willis">ब्रूस विलीस</string>
+    <!-- 20 march -->
+    <string name="ibsen">गेनरिक इबसेन</string>
+    <string name="gigli">बेनь्यामिनो दज़िलьि</string>
+    <string name="skinner">बेररेस फ़रेदेरिक सकिननेर</string>
+    <string name="cattell">रेयमोनद केततेलल</string>
+    <string name="neher">एरविन नेेर</string>
+    <string name="bennington">चेसतेर बेननिनगतोन</string>
+    <!-- 21 march -->
+    <string name="fourier">ज़ोज़ेफ़ फ़ुरьे</string>
+    <string name="mozhaysky">आलेकसानदर मोज़ायस्की</string>
+    <string name="gilbert">वाल्टर गिल्बर्ट</string>
+    <string name="oldman">गारि ओलदमान</string>
+    <string name="senna">आयरतोन सेनना</string>
+    <string name="ronaldinho">रोनालदिनьो</string>
+    <!-- 22 march -->
+    <string name="van_dyck">आनतोनिस वान देयक</string>
+    <string name="pelletier">पьेर ज़ोज़ेफ़ पेललेतьे</string>
+    <string name="lysenko">निकोलाय लिसेनको</string>
+    <string name="millikan">रोबेरत मिललिकेन</string>
+    <string name="richter">बेरतोन रिहतेर</string>
+    <string name="webber">एनदर्यू ललोयद उेबबेर</string>
+    <!-- 23 march -->
+    <string name="laplace">पьेर-सिमोन लापलास</string>
+    <string name="du_gard">रोज़े मारतेन द्यू गार</string>
+    <string name="noether">एममि न्योतेर</string>
+    <string name="juan_gris">हुान गरिस</string>
+    <string name="fromm">एरिह फ़रोमम</string>
+    <string name="kurosawa">आकिरा कुरोसावा</string>
+    <string name="von_braun">वेरनेर फॉन बराुन</string>
+    <!-- 24 march -->
+    <string name="agricola">गेोरगिय आगरिकोला</string>
+    <string name="priestley">दज़ोज़ेफ़ परिसतलि</string>
+    <string name="morris">विलियम मॉरिस</string>
+    <string name="houdini">गाररि गुदिनि</string>
+    <string name="dario_fo">दारिो फ़ो</string>
+    <string name="ballmer">सतिव बालमेर</string>
+    <string name="jim_parsons">दज़िम पारसोनस</string>
+    <!-- 25 march -->
+    <string name="amici">दज़ोवाननि बाततिसता आमिचि</string>
+    <string name="toscanini">आरतुरो तोसकानिनि</string>
+    <string name="aretha_franklin">आरेता फ़रानकलिन</string>
+    <string name="elton_john">एल्टन जॉन</string>
+    <string name="parker">सारा दज़ेससिका पारकेर</string>
+    <!-- 26 march -->
+    <string name="gesner">कोनराद गेसनेर</string>
+    <string name="prorok_divis">परोकोप दिविश</string>
+    <string name="benjamin_thompson">बेनदज़ामिन तोमपसोन</string>
+    <string name="feddersen">बेरेनद विलьगेलьम फ़ेददेरसेन</string>
+    <string name="frost">रोबेरत फ़रोसत</string>
+    <string name="tennessee_williams">तेननेससि उिलь्यामस</string>
+    <string name="katz">बेरनारद कात्स</string>
+    <string name="anfinsen">करिसतिान आनफ़िनसेन</string>
+    <string name="nimoy">लेोनारद निमोय</string>
+    <string name="tinto_brass">तिनतो बरासस</string>
+    <string name="tyler">सतिवेन तायलेर</string>
+    <string name="knightley">किरा नायतलि</string>
+    <!-- 27 march -->
+    <string name="hittorf">इोगानन विलьगेलьम गिततोरफ़</string>
+    <string name="rontgen">विलьगेलьम रेनतगेन</string>
+    <string name="wallach">ओततो वाललाह</string>
+    <string name="pearson">कारल पिरसोन</string>
+    <string name="henry_royce">गेनरि रोयस</string>
+    <string name="steichen">एदवारद सतायहेन</string>
+    <string name="tarantino">कवेनतिन तारानतिनो</string>
+    <!-- 28 march -->
+    <string name="raphael">राफ़ाेलь</string>
+    <string name="comenius">यान आमोस कोमेनस्की</string>
+    <string name="tamburini">आनतोनिो तामबुरिनि</string>
+    <string name="maxim_gorky">माकसिम गोरьकिय</string>
+    <string name="heymans">कोरनेय हेयमानस</string>
+    <string name="brzezinski">ज़बिगनेव बज़ेज़िनस्की</string>
+    <string name="friedman">दज़ेरोम आयज़ेक फ़रिदमान</string>
+    <string name="lady_gaga">लेदि गागा</string>
+    <!-- 29 march -->
+    <string name="santorio">सानतोरिो</string>
+    <string name="musaus">इोगानन कारल आवगुसत मुज़ेुस</string>
+    <string name="schneider">एज़ेन शनायदेर</string>
+    <string name="walton">सेम उोलतोन</string>
+    <string name="vane">दज़ोन वेयन</string>
+    <string name="gleeson">बरेनदान गलिसोन</string>
+    <!-- 30 march -->
+    <string name="goya">फ़रानसिसको गोय्या</string>
+    <string name="rozier">पिलातर दे रोज़ьे</string>
+    <string name="bunsen">रोबेरत बुनज़ेन</string>
+    <string name="verlaine">पोलь वेरलेन</string>
+    <string name="van_gogh">विनसेनत वान गोग</string>
+    <string name="sharpe">तोम शारप</string>
+    <string name="dion">सेलिन दिोन</string>
+    <!-- 31 march -->
+    <string name="descartes">रेने देकारत</string>
+    <string name="marvell">एनदर्यू मारवेलल</string>
+    <string name="bach">इोगानन सेबासतь्यान बाह</string>
+    <string name="haydn">योज़ेफ़ गायदन</string>
+    <string name="chukovsky">कोरनेय चुकोवस्की</string>
+    <string name="william_bragg">उिलь्याम लोरेनस बरेगग</string>
+    <string name="walken">करिसतोफ़ेर उोकेन</string>
+    <!-- 1 april -->
+    <string name="harvey">उिलь्याम गारवेय</string>
+    <string name="germain">सोफ़ि ज़ेरमेन</string>
+    <string name="gogol">निकोलाय गोगोलь</string>
+    <string name="zsigmondy">रिहारद ज़िगमोनदि</string>
+    <string name="busoni">फ़ेररुचचो बुज़ोनि</string>
+    <string name="rachmaninoff">सेरगेय राहमानिनोव</string>
+    <string name="lon_chaney">लोन चेयनि</string>
+    <string name="maslow">आबराहाम मासलोु</string>
+    <!-- 2 april -->
+    <string name="grimaldi">फ़रानचेसको मारि्या गरिमालьदि</string>
+    <string name="casanova">दज़ाकोमो काज़ानोवा</string>
+    <string name="andersen">हानस करिसतिान आनदेरसेन</string>
+    <string name="butler">निकोलास म्यूररेय बातलेर</string>
+    <string name="chrysler">उोलतेर पेरसि करायसलेर</string>
+    <string name="fassbender">मायकल फ़ाससबेनदेर</string>
+    <!-- 3 april -->
+    <string name="washington_irving">वाशिनगतोन इरविनग</string>
+    <string name="velde">आनरि वैन दे वेलदे</string>
+    <string name="jansky">यान यानस्की</string>
+    <string name="brando">मारलोन बरानदो</string>
+    <string name="baldwin">आलेक बोलदुिन</string>
+    <string name="murphy">एददि म्योरफ़ि</string>
+    <!-- 4 april -->
+    <string name="reid">तोमास मायन रिद</string>
+    <string name="siemens">कारल विलьगेलьम सिमेनस</string>
+    <string name="simmons">देन सिममोनस</string>
+    <string name="weaving">हь्यूगो उिविनग</string>
+    <string name="robert_downey">रोबेरत दाुनि मल.</string>
+    <string name="ledger">हित लेदज़ेर</string>
+    <!-- 5 april -->
+    <string name="hobbes">तोमास गोबबस</string>
+    <string name="viviani">विनचेनत्सो विविानि</string>
+    <string name="yale">एलायहु येलь</string>
+    <string name="spohr">लुि शपोर</string>
+    <string name="dupre">ज़्यूलь द्यूपरे</string>
+    <string name="nadar">नादार</string>
+    <string name="lister">दज़ोज़ेफ़ लिसतेर</string>
+    <string name="hailey">आरतुर हेयलि</string>
+    <!-- 6 april -->
+    <string name="gosse">फ़िलिप गेनरि गोससे</string>
+    <string name="moreau">ग्यूसताव मोरो</string>
+    <string name="douglas">दोनालьद उिललस दुगलास</string>
+    <string name="lynen">फ़ेोदोर फ़ेलिकस कोनराद लिनेन</string>
+    <string name="fischer">एदमोनद फ़िशेर</string>
+    <string name="james_watson">दज़ेयमस उोतसोन</string>
+    <!-- 7 april -->
+    <string name="gerard_dou">गेरारद दाु</string>
+    <string name="wordsworth">उिलь्याम वोरदसवोरत</string>
+    <string name="selmi">फ़रानचेसको सेलьमि</string>
+    <string name="christiansen">ओले किरक करिसतिानसेन</string>
+    <string name="holiday">बिललि होलिदेय</string>
+    <string name="coppola">फ़रेनसिस फ़ोरद कोपपोला</string>
+    <string name="chan">दज़ेकि चान</string>
+    <string name="crowe">राससेल करोु</string>
+    <!-- 8 april -->
+    <string name="tartini">दज़ुज़ेपपे तारतिनि</string>
+    <string name="von_hofmann">आवगुसत विलьगेलьम गोफ़मान</string>
+    <string name="husserl">एदमुनद गुससेरलь</string>
+    <string name="hicks">दज़ोन रिचारद हिकस</string>
+    <string name="calvin">मेलविन कालьविन</string>
+    <!-- 9 april -->
+    <string name="timur">तामेरलान</string>
+    <string name="boehm">तेोबालьद ब्योम</string>
+    <string name="brunel">इज़ामबारद किनगदोम बर्यूनेलь</string>
+    <string name="muybridge">एदवारद मेयबरिदज़</string>
+    <string name="pincus">गरेगोरि गुदविन पिनकुस</string>
+    <string name="eckert">दज़ोन परेसपेर एककेरत</string>
+    <string name="hefner">हь्यू हेफ़नेर</string>
+    <string name="belmondo">ज़ान-पोलь बेलьमोनदो</string>
+    <string name="stewart">करिसतेन सत्यूारत</string>
+    <!-- 10 april -->
+    <string name="grotius">गुगो गरोत्सिय</string>
+    <string name="tschirnhaus">एरेनफ़रिद वालьतेर फॉन चिरनहाुस</string>
+    <string name="heinicke">सामुेलь गेयनिके</string>
+    <string name="pulitzer">दज़ोज़ेफ़ पुलितत्सेर</string>
+    <string name="seagal">सतिवेन सिगाल</string>
+    <string name="canet">गियोम काने</string>
+    <!-- 11 april -->
+    <string name="parkinson">दज़ेयमस पारकिनसोन</string>
+    <string name="bertini">फ़रानचेसका बेरतिनि</string>
+    <string name="julian">पेरसि दज़ुलिान</string>
+    <string name="lavey">आनतोन शानदोर ला-वेय</string>
+    <string name="wiles">एनदर्यू दज़ोन उायलस</string>
+    <!-- 12 april -->
+    <string name="meyerhof">ओततो मेयेरगोफ़</string>
+    <string name="lily_pons">लिलि पोनस</string>
+    <string name="tinbergen">यान तिनबेरगेन</string>
+    <string name="cabalie">मोनसेररात काबालьे</string>
+    <string name="hancock">हेरबि हेनकोक</string>
+    <string name="garcia">एनदि गारसिा</string>
+    <!-- 13 april -->
+    <string name="favre">पьेर फ़ावर</string>
+    <string name="fawkes">गाय फ़ोकस</string>
+    <string name="bramah">दज़ोज़ेफ़ बरामा</string>
+    <string name="trevithick">रिचारद तरेवितिक</string>
+    <string name="meucci">आनतोनिो मेुचचि</string>
+    <string name="lacan">ज़ाक लाकान</string>
+    <string name="beckett">सेम्यूेल बेककेत</string>
+    <!-- 14 april -->
+    <string name="ortelius">आबराहाम ओरतेलिय</string>
+    <string name="huygens">हरिसतिान ग्यूयगेनस</string>
+    <string name="fonvizin">देनिस फ़ोनविज़िन</string>
+    <string name="rohlfs">गेरहारद रोलьफ़स</string>
+    <string name="horsley">विकतोर गोरसलेय</string>
+    <string name="matsumoto">यूकिहिरो मात्सुमोतो</string>
+    <!-- 15 april -->
+    <string name="da_vinci">लेोनारदो दा विनचि</string>
+    <string name="leonhard_euler">लेोनारद एयलेर</string>
+    <string name="cullen">उिलь्याम काललेन</string>
+    <string name="busch">विलьगेलьम बुश</string>
+    <string name="gumilyov">निकोलाय गुमिल्योव</string>
+    <string name="emma_thompson">एममा तोमपसोन</string>
+    <string name="emma_watson">एममा उोतसोन</string>
+    <!-- 16 april -->
+    <string name="apianus">पेतेर आपिान</string>
+    <string name="hadley">दज़ोन हेदलि</string>
+    <string name="eisenstein">फ़ेरदिनानद एयज़ेनशतेयन</string>
+    <string name="france">आनातोलь फ़रानस</string>
+    <string name="wright">उिलबुर रायत</string>
+    <string name="chaplin">चारलि चापलिन</string>
+    <!-- 17 april -->
+    <string name="morgan">दज़ोन पिरपोनत मोरगान</string>
+    <string name="starling">एरनेसत गेनरि सतारलिनग</string>
+    <string name="saeverud">हारालьद सेवेरुद</string>
+    <string name="kohler">ज़ोरज़ क्योलेर</string>
+    <string name="garner">दज़ेननिफ़ेर गारनेर</string>
+    <string name="beckham">विकतोरि्या बेकहेम</string>
+    <!-- 18 april -->
+    <string name="ricardo">डेविड रिकार्डो</string>
+    <string name="boisbaudran">पोलь एमिलь लेकोक दे बुाबोदरान</string>
+    <string name="goldstein">दज़ोज़ेफ़ लेोनारद गोलदसतायन</string>
+    <string name="sokolov">गरिगोरिय सोकोलोव</string>
+    <string name="eric_roberts">एरिक रोबेरतस</string>
+    <string name="tennant">देविद तेननानत</string>
+    <!-- 19 april -->
+    <string name="ehrenberg">हरिसतिान गोतफ़रिद एरेनबेरग</string>
+    <string name="gerstner">फ़रानत्स आनतोन फॉन गेरसतनेर</string>
+    <string name="fechner">गुसताव तेोदोर फ़ेहनेर</string>
+    <string name="hughes">रिचारद हь्यूज़</string>
+    <string name="seaborg">गलेनन तेोदोर सिबोरग</string>
+    <string name="judd">एशलि दज़ादद</string>
+    <string name="christensen">हेयदेन करिसतेनसेन</string>
+    <!-- 20 april -->
+    <string name="aretino">पьेतरो आरेतिनो</string>
+    <string name="pinel">फ़िलिपप पिनेलь</string>
+    <string name="raffaelli">ज़ान-फ़रानसुा राफ़ाेललि</string>
+    <string name="hitler">आदोलьफ़ गितलेर</string>
+    <string name="lloyd">गारोलьद ललोयद</string>
+    <string name="leiris">मिशेलь लेयरिस</string>
+    <string name="muller">कारल आलेकसानदर म्यूललेर</string>
+    <string name="sedgwick">एदि सेदज़विक</string>
+    <!-- 21 april -->
+    <string name="riebeeck">यान वैन रिबेक</string>
+    <string name="kulibin">इवान कुलिबिन</string>
+    <string name="frobel">फ़रिदरिह फ़र्योबेलь</string>
+    <string name="starley">दज़ेयमस सतारलि</string>
+    <string name="flemming">वालьतेर फ़लेममिनग</string>
+    <string name="weber">माकस वेबेर</string>
+    <string name="bridgman">पेरसि उिलь्यामस बरिदज़मेन</string>
+    <string name="karrer">पाुलь काररेर</string>
+    <!-- 22 april -->
+    <string name="fielding">गेनरि फ़िलदिनग</string>
+    <string name="kant">इममानुिल कानत</string>
+    <string name="plante">गासतोन पलानते</string>
+    <string name="eichler">आवगुसत विलьगेलьम एयहलेर</string>
+    <string name="bohr">हारालьद बोर</string>
+    <string name="mabokov">वलादिमिर नाबोकोव</string>
+    <string name="oppenheimer">रोबेरत ओपपेनगेयमेर</string>
+    <string name="mingus">चारलьज़ मिनगुस</string>
+    <string name="nicholson">दज़ेक निकोलसोन</string>
+    <!-- 23 april -->
+    <string name="planck">माकस पलानक</string>
+    <string name="fibiger">योहाननेस फ़िबिगेर</string>
+    <string name="marsh">नायो मारश</string>
+    <string name="ohlin">बेरतिलь ओलिन</string>
+    <string name="laxness">हाललदोर लाकसनेसस</string>
+    <string name="cena">दज़ोन सिना</string>
+    <string name="patel">देव पातेलь</string>
+    <!-- 24 april -->
+    <string name="martini">दज़ोवाननि बाततिसता मारतिनि</string>
+    <string name="cartwright">एदमुनद कारतरायत</string>
+    <string name="spitteler">कारल शपिततेलेर</string>
+    <string name="bertillon">आलьफ़ोनस बेरतिलьोन</string>
+    <string name="sundback">गिदेोन सुनदबेक</string>
+    <string name="streisand">बारबरा सतरेयज़ानद</string>
+    <!-- 25 april -->
+    <string name="marc_brunel">मारक इज़ामबार बर्यूनेलь</string>
+    <string name="klein">फ़ेलिकस कलेयन</string>
+    <string name="felix_dherelle">फ़ेलिकस द\'एरेललь</string>
+    <string name="marconi">गुलьेलьमो मारकोनि</string>
+    <string name="pauli">वोलьफ़गानग पाुलि</string>
+    <string name="fitzgerald">एलला फ़ित्सदज़ेरालьद</string>
+    <string name="al_pacino">आलь पाचिनो</string>
+    <string name="cruyff">योहान करोयफ़</string>
+    <string name="zellweger">रेने ज़ेललवेगेर</string>
+    <!-- 26 april -->
+    <string name="aurelius">मारक आवरेलिय</string>
+    <string name="shakespeare">उिलь्याम शेकसपिर</string>
+    <string name="uhland">ल्यूदविग उलानद</string>
+    <string name="delacroix">एज़ेन देलाकरुा</string>
+    <string name="krupp">आलьफ़रेद करुपप</string>
+    <string name="billroth">तेोदोर बिलьरोत</string>
+    <string name="richardson">ओुेन उिललानस रिचारदसोन</string>
+    <string name="wittgenstein">ल्यूदविग वितगेनशतेयन</string>
+    <string name="charles_richter">चारलьज़ फ़रेनसिस रिहतेर</string>
+    <!-- 27 april -->
+    <string name="kolreuter">योज़ेफ़ गोतलिब क्योलьरेयतेर</string>
+    <string name="wollstonecraft">मेरि उोलसतोनकराफ़त</string>
+    <string name="morse">सेम्यूेल मोरज़े</string>
+    <string name="carothers">उोललेस कारोज़ेरस</string>
+    <string name="lantz">उोलतेर लानत्स</string>
+    <!-- 28 april-->
+    <string name="achard">फ़रानत्स कारल आहारद</string>
+    <string name="kraus">कारल कराुस</string>
+    <string name="godel">कुरत ग्योदेलь</string>
+    <string name="schindler">ओसकार शिनदलेर</string>
+    <string name="lamborghini">फ़ेररुचचो लामबोरगिनि</string>
+    <string name="harper_lee">हारपेर लि</string>
+    <string name="yves_klein">इव कल्यायन</string>
+    <string name="cruz">पेनेलोपा करुस</string>
+    <!-- 29 april -->
+    <string name="drais">कारल दरेज़</string>
+    <string name="poincare">आनरि पुानकारे</string>
+    <string name="hearst">उिलь्याम रेनदोलьफ़ हेरसत</string>
+    <string name="urey">गारोलьद कलेयतोन यूरि</string>
+    <string name="jack_williamson">दज़ेक उिलь्यामसोन</string>
+    <string name="pfeiffer">मिशेलь पफ़ायफ़फ़ेर</string>
+    <string name="thurman">उमा तुरमान</string>
+    <!-- 30 april -->
+    <string name="gauss">कारल फ़रिदरिह गाुसस</string>
+    <string name="bleuler">एयगेन बलेयलेर</string>
+    <string name="kuznets">सायमोन कुज़नेत्स</string>
+    <string name="schultz">तेोदोर उिलь्याम शुलьत्स</string>
+    <string name="shannon">कलोद शेननोन</string>
+    <string name="gal_gadot">गालь गादोत</string>
+    <!-- 1 may -->
+    <string name="addison">दज़ोज़ेफ़ आददिसोन</string>
+    <string name="cajal">सानतь्यागो रामोन-ि-काहालь</string>
+    <string name="chardin">पьेर तेय्यार दे शारदेन</string>
+    <string name="woo">दज़ोन वु</string>
+    <string name="dornan">दज़ेयमि दोरनान</string>
+    <!-- 2 may -->
+    <string name="kirche">आफ़ानासिय किरहेर</string>
+    <string name="jerome">दज़ेरोम कलापका दज़ेरोम</string>
+    <string name="wood">रोबेरत विलь्यामस वुद</string>
+    <string name="marshall">आलान मारशालल</string>
+    <string name="springer">आकसेलь शपरिनगेर</string>
+    <string name="johnson">दुेयन दज़ोनसोन</string>
+    <string name="david_beckham">देविद बेकहेम</string>
+    <!-- 3 may -->
+    <string name="machiavelli">निककोलो माकिावेललि</string>
+    <string name="haldane">दज़ोन सकोतत होलदेयन</string>
+    <string name="ekman">वागन वालьफ़रिद एकमान</string>
+    <string name="coty">फ़रानसुा कोति</string>
+    <string name="thomson">दज़ोरदज़ पादज़ेत तोमसोन</string>
+    <string name="kastler">आलьफ़रेद कासतलेर</string>
+    <!-- 4 may -->
+    <string name="cristofori">करिसतोफ़ोरि बारतोलोमेो</string>
+    <string name="borda">ज़ान-शारलь दे बोरदा</string>
+    <string name="brockhaus">फ़रिदरिह आरनोलьद बरोकगाुज़</string>
+    <string name="thenard">लुि ज़ाक तेनार</string>
+    <string name="liddell">आलिसा लिददेलल</string>
+    <string name="mandelstam">लेोनिद मानदेलьशताम</string>
+    <string name="hepburn">ओदरि हेपब्योरन</string>
+    <!-- 5 may -->
+    <string name="kierkegaard">स्योरेन ओब्यू कьेरकेगोर</string>
+    <string name="marx">कारल मारकस</string>
+    <string name="sienkiewicz">गेनरिक सेनकेविच</string>
+    <string name="schawlow">आरतुर लेोनारद शावलोव</string>
+    <string name="adele">आदेलь</string>
+    <!-- 6 may -->
+    <string name="freud">ज़िगमुनद फ़रेयद</string>
+    <string name="peary">रोबेरत पिरि</string>
+    <string name="grignard">विकतोर गरिनь्यार</string>
+    <string name="martinson">हाररि मारतिनसोन</string>
+    <string name="clooney">दज़ोरदज़ कलुनि</string>
+    <!-- 7 may -->
+    <string name="clairaut">आलेकसि कलोद कलेरो</string>
+    <string name="robert_browning">रोबेरत बराुनिनग</string>
+    <string name="tchaikovsky">प्योतर इलьिच चायकोवस्की</string>
+    <string name="tagore">राबिनदरानात तागोर</string>
+    <string name="reymont">वलादिसलाव रेयमोनत</string>
+    <string name="land">एदविन गेरबेरत लेनद</string>
+    <!-- 8 may -->
+    <string name="dunant">आनरि द्यूनान</string>
+    <string name="lwoff">आनदरे लьवोव</string>
+    <string name="fernandel">फ़ेरनानदेलь</string>
+    <string name="rossellini">रोबेरतो रोससेललिनि</string>
+    <string name="iglesias">एनरिके इगलेसिास</string>
+    <!-- 9 may -->
+    <string name="monge">गासपार मोनज़</string>
+    <string name="opel">आदाम ओपेलь</string>
+    <string name="laval">गुसताफ़ दे लावालь</string>
+    <string name="carter">गोवारद कारतेर</string>
+    <string name="gasset">होसे ओरतेगा-ि-गाससेत</string>
+    <string name="richard_day">रिचारद देय</string>
+    <string name="eigen">मानफ़रेद एयगेन</string>
+    <!-- 10 may -->
+    <string name="lisle">कलोद ज़ोज़ेफ़ रुज़े दे लिलь</string>
+    <string name="fresnel">ओग्यूसतेन ज़ान फ़रेनेलь</string>
+    <string name="killing">विलьगेलьम किललिनग</string>
+    <string name="lipton">तोमास लिपतोन</string>
+    <string name="gaumont">लेोन गोमोन</string>
+    <string name="barth">कारल बारत</string>
+    <string name="selznick">देविद सेलज़निक</string>
+    <string name="chapman">मारक देविद चेपमेन</string>
+    <!-- 11 may -->
+    <string name="munchhausen">इेरोनिम कारल फ़रिदरिह फॉन म्यूनहगाुज़ेन</string>
+    <string name="blumenbach">इोगानन फ़रिदरिह बलुमेनबाह</string>
+    <string name="voynich">एतेलь लिलिान वोयनिच</string>
+    <string name="dali">सालьवादोर दालि</string>
+    <string name="feynman">रिचारद फ़ेयनमान</string>
+    <string name="dijkstra">एदसगेर विबे देयकसतरा</string>
+    <string name="iniesta">आनदरेस इनьेसता</string>
+    <!-- 12 may -->
+    <string name="lear">एदवारद लिर</string>
+    <string name="hind">दज़ोन राससेल हायनद</string>
+    <string name="pirquet">कलेमेनस पिरके</string>
+    <string name="giauque">उिलь्याम दज़िोक</string>
+    <string name="devi">इनदरा देवि</string>
+    <string name="voznesensky">आनदरेय वोज़नेसेनस्की</string>
+    <!-- 13 may -->
+    <string name="nevsky">आलेकसानदर नेवस्की</string>
+    <string name="daudet">आलьफ़ोनस दोदे</string>
+    <string name="ross">रोनाल्ड रॉस</string>
+    <string name="braque">ज़ोरज़ बराक</string>
+    <string name="wonder">सतिवि उानदेर</string>
+    <string name="rodman">देननिस रोदमान</string>
+    <string name="pattinson">रोबेरत पाततिनसोन</string>
+    <!-- 14 may -->
+    <string name="gainsborough">तोमास गेयनसबोरो</string>
+    <string name="steinitz">विलьगेलьम सतेयनित्स</string>
+    <string name="tsvet">मिहािल त्सवेत</string>
+    <string name="lucas">जॉर्ज ल्यूकस</string>
+    <string name="zemeckis">रोबेरत ज़ेमेकिस</string>
+    <string name="tim_roth">तिम रोत</string>
+    <string name="blanchett">केयत बलानशेतत</string>
+    <string name="zuckerberg">मारक त्सुकेरबेरग</string>
+    <!-- 15 may -->
+    <string name="mechnikov">इलь्या मेचनिकोव</string>
+    <string name="vasnetsov">विकतोर वासनेत्सोव</string>
+    <string name="wernicke">कारल वेरनिके</string>
+    <string name="baum">लायमेन फ़रेनक बाुम</string>
+    <string name="curie">पьेर क्यूरि</string>
+    <string name="bulgakov">मिहािल बुलगाकोव</string>
+    <!-- 16 may -->
+    <string name="agnesi">मारि्या गाेताना आनьेज़ि</string>
+    <string name="vauquelin">लुि निकोला वोकलेन</string>
+    <string name="david_hughes">देविद एदवारद हь्यूज़</string>
+    <string name="fonda">गेनरि फ़ोनदा</string>
+    <string name="herman">वुदि गेरमान</string>
+    <string name="trejo">देननि तरेहो</string>
+    <string name="brosnan">पिरस बरोसनान</string>
+    <string name="megan_fox">मेगान फ़ोकस</string>
+    <!-- 17 may -->
+    <string name="jenner">एदवारद दज़ेननेर</string>
+    <string name="lockyer">नोरमान लोकьेर</string>
+    <string name="hassel">ओदद हाससेलь</string>
+    <string name="gabin">ज़ान गाबेन</string>
+    <string name="nilsson">बिरगित निलьससोन</string>
+    <string name="hopper">देननिस होपपेर</string>
+    <!-- 18 may -->
+    <string name="khayyam">ओमार हाय्याम</string>
+    <string name="clapperton">हь्यू कलेपपेरतोन</string>
+    <string name="hofmeister">विलьगेलьम गोफ़मेयसतेर</string>
+    <string name="heaviside">ओलिवेर हेविसायद</string>
+    <string name="bertrand_russell">बर्ट्रेंड रसेल</string>
+    <string name="vigneaud">विनसेनत द्यू विनьो</string>
+    <string name="cretu">मिहाेलь करेतु</string>
+    <!-- 19 may -->
+    <string name="evola">यूलिुस एवोला</string>
+    <string name="colin_chapman">कोलिन चेपमेन</string>
+    <string name="placido">मिकेले पलाचिदो</string>
+    <string name="karapetyan">शावारश कारापेत्यान</string>
+    <string name="oreiro">नातालि्या ओरेयरो</string>
+    <string name="pirlo">आनदरेा पिरलो</string>
+    <string name="sam_smith">सेम समित</string>
+    <!-- 20 may -->
+    <string name="fabricius">इेरोनिम फ़ाबरित्सिय</string>
+    <string name="balzac">ओनोरे दे बालьज़ाक</string>
+    <string name="passy">फ़रेदेरिक पाससि</string>
+    <string name="berliner">एमिलь बेरलिनेर</string>
+    <string name="hewlett">उिलь्याम रेददिनगतोन हь्यूलेतत</string>
+    <string name="edward_lewis">एडवर्ड लुईस</string>
+    <string name="cher">शेर</string>
+    <!-- 21 may -->
+    <string name="durer">आलьबरेहत द्यूरेर</string>
+    <string name="coriolis">गासपार-ग्यूसताव कोरिोलिस</string>
+    <string name="kock">पोलь दे कोक</string>
+    <string name="renault">लुि रेनो</string>
+    <string name="einthoven">विललेम एयनतहोवेन</string>
+    <string name="sakharov">आनदरेय साहारोव</string>
+    <!-- 22 may -->
+    <string name="wagner">रिहारद वागनेर</string>
+    <string name="doyle">आरतुर कोनान दोयलь</string>
+    <string name="olivier">लॉरेंस ऑलिवर</string>
+    <string name="herge">एरज़े</string>
+    <string name="herbert_brown">गेरबेरत चारलьज़ बराुन</string>
+    <string name="campbell">नाोमि केमपबेलल</string>
+    <!-- 23 may -->
+    <string name="linnaeus">कारल लिननेय</string>
+    <string name="mesmer">फ़रानत्स आनतोन मेसमेर</string>
+    <string name="lilienthal">ओततो लिलिेनतालь</string>
+    <string name="fairbanks">दुगलास फ़ेरबेनकस</string>
+    <string name="lagerkvist">पेर लागेरकविसत</string>
+    <string name="bardeen">दज़ोन बारदिन</string>
+    <string name="moog">रोबेरत मुग</string>
+    <!-- 24 may -->
+    <string name="pontormo">पोनतोरमो</string>
+    <string name="fahrenheit">गाबरिेलь फ़ारेनगेयत</string>
+    <string name="sholokhov">मिहािल शोलोहोव</string>
+    <string name="brodsky">इोसिफ़ बरोदस्की</string>
+    <string name="dylan">बॉब डिलन</string>
+    <string name="deakins">रोदज़ेर दिकिनस</string>
+    <!-- 25 may -->
+    <string name="emerson">रालьफ़ उोलदो एमेरसोन</string>
+    <string name="burckhardt">याकोब बुरकहारदत</string>
+    <string name="zeeman">पितेर ज़ेेमान</string>
+    <string name="steinberger">दज़ेक सतेयनबेरगेर</string>
+    <string name="mckellen">इेन माककेललेन</string>
+    <string name="myers">मायक मायेरस</string>
+    <!-- 26 may -->
+    <string name="petty">उिलь्याम पेतति</string>
+    <string name="moivre">आबराहाम दे मुावर</string>
+    <string name="john_wayne">जॉन वेन</string>
+    <string name="miles_davis">मायलस देयविस</string>
+    <string name="kevorkian">दज़ेक केवोरक्यान</string>
+    <string name="kravitz">लेननि करावित्स</string>
+    <string name="helena_carter">हेलेना बोनेम कारतेर</string>
+    <!-- 27 may -->
+    <string name="vanderbilt">कोरनेलिुस वानदेरबिलьत</string>
+    <string name="duncan">आयसेदोरा दुनकान</string>
+    <string name="cockcroft">दज़ोन कोकरोफ़त</string>
+    <string name="christopher_lee">क्रिस्टोफर ली</string>
+    <string name="bettany">पोल बेततानि</string>
+    <!-- 28 may -->
+    <string name="guillotin">ज़ोज़ेफ़ इगनास गिलьोतेन</string>
+    <string name="thomas_moore">तोमास मुर</string>
+    <string name="agassiz">लुि आगाससिस</string>
+    <string name="milankovic">मिलुतिन मिलानकोविच</string>
+    <string name="ian_fleming">यान फ़लेमिनग</string>
+    <string name="minogue">कायलि मिनोुग</string>
+    <!-- 29 may -->
+    <string name="david_bruce">डेविड ब्रूस</string>
+    <string name="chesterton">गिलबेरत कित चेसतेरतोन</string>
+    <string name="spengler">ओसवालьद शपेनगलेर</string>
+    <string name="bob_hope">बोब होुप</string>
+    <string name="goldberg">लेा गोलьदबेरग</string>
+    <string name="kennedy">दज़ोन केननेदि</string>
+    <!-- 30 may -->
+    <string name="hagen">गेरमान आवगुसत हागेन</string>
+    <string name="faberge">कारल फ़ाबेरज़े</string>
+    <string name="thalberg">इरविनग तालьबेरग</string>
+    <string name="alfven">हाननेस आलьवेन</string>
+    <string name="blanc">मेल बलानक</string>
+    <string name="gerrard">सतिवेन दज़ेररारद</string>
+    <!-- 31 may -->
+    <string name="tieck">ल्यूदविग तिक</string>
+    <string name="pugni">त्सेज़ारь पुनि</string>
+    <string name="pirrie">उिलь्याम दज़ेयमस पिररि</string>
+    <string name="perse">सेन-ज़ोन पेरस</string>
+    <string name="allais">मोरिस आलले</string>
+    <string name="eastwood">कलिनत इसतवुद</string>
+    <string name="jay_miner">दज़ेय गलेन मायनेर</string>
+    <!-- 1 june -->
+    <string name="paer">फ़ेरदिनानदो पाेर</string>
+    <string name="carnot">सादि कारनो</string>
+    <string name="glinka">मिहािल गलिनका</string>
+    <string name="monroe">मेरिलिन मोनरो</string>
+    <string name="foster">नोरमान फ़ोसतेर</string>
+    <string name="freeman">मोरगान फ़रिमेन</string>
+    <string name="persson">मारकुस पेरससोन</string>
+    <!-- 2 june -->
+    <string name="de_sade">मारकिज़ दे साद</string>
+    <string name="cagliostro">आलेससानदरो कालिोसतरो</string>
+    <string name="akimov">इवान आकिमोव</string>
+    <string name="hardy">तोमास हारदि</string>
+    <string name="weissmuller">दज़ोननि वायसम्यूललेर</string>
+    <string name="quinto">ज़ाकारि कुिनतो</string>
+    <!-- 3 june -->
+    <string name="hutton">दज़ेयमस गेततोन</string>
+    <string name="shrapnel">गेनरि शरापनेलь</string>
+    <string name="cobden">रिचारद कोबदेन</string>
+    <string name="timiryazev">कलिमेनत तिमिर्याज़ेव</string>
+    <string name="pearl">रायमोनद पिरल</string>
+    <string name="arber">वेरनेर आरबेर</string>
+    <string name="nadal">राफ़ाेलь नादालь</string>
+    <!-- 4 june -->
+    <string name="quesnay">फ़रानसुा केने</string>
+    <string name="nazimova">आलला नाज़िमोवा</string>
+    <string name="cockerell">करिसतोफ़ेर कोकेरेलल</string>
+    <string name="bartoli">चेचिलि्या बारतोलि</string>
+    <string name="jolie">आनदज़ेलिना दज़ोलि</string>
+    <!-- 5 june -->
+    <string name="chippendale">तोमास चिपपेनदेयल</string>
+    <string name="keynes">दज़ोन मेयनारद केयनस</string>
+    <string name="lorca">फ़ेदेरिको गारसिा लोरका</string>
+    <string name="gabor">देनेश गाबोर</string>
+    <string name="peierls">रुदोलьफ़ पायेरलस</string>
+    <string name="wahlberg">मारक उोलबेरग</string>
+    <!-- 6 june -->
+    <string name="regiomontanus">रेगिोमोनतान</string>
+    <string name="velazquez">दिेगो वेलासकेस</string>
+    <string name="corneille">पьेर कोरनेलь</string>
+    <string name="pushkin">आलेकसानदर पुशकिन</string>
+    <string name="braun">कारल फ़ेरदिनानद बराुन</string>
+    <string name="mann">तोमास मानन</string>
+    <!-- 7 june -->
+    <string name="brummell">दज़ोरदज़ बराममेल</string>
+    <string name="auer">लेोपोलьद आुेर</string>
+    <string name="mackintosh">चारलьज़ रेननि माकिनतोश</string>
+    <string name="barkla">चारलьज़ गलोवेर बारकला</string>
+    <string name="mulliken">रोबेरत सानदेरसोन माललिकेन</string>
+    <string name="apgar">विरदज़िनि्या आपगार</string>
+    <string name="martin">डीन मार्टिन</string>
+    <string name="neeson">लिाम निसोन</string>
+    <!-- 8 june -->
+    <string name="cassini">दज़ोवाननि दोमेनिको काससिनि</string>
+    <string name="albinoni">तोमाज़ो दज़ोवाननि आलьबिनोनि</string>
+    <string name="careme">मारि आनतुान कारेम</string>
+    <string name="schumann">रोबेरत शुमान</string>
+    <string name="yeste">सानतь्यागो बेरनाबेु</string>
+    <string name="john_campbell">दज़ोन वुद केमपबेलल</string>
+    <string name="kanye_west">कानьे उेसत</string>
+    <!-- 9 june -->
+    <string name="stephenson">दज़ोरदज़ सतेफ़ेनसोन</string>
+    <string name="galle">इोगानन गोततफ़रिद गालले</string>
+    <string name="suttner">बेरता फॉन ज़ुतनेर</string>
+    <string name="dale">गेनरि देयल</string>
+    <string name="fox">मायकल दज़ेय फ़ोकस</string>
+    <string name="depp">दज़ोननि देपप</string>
+    <string name="portman">नातालि पोरतमान</string>
+    <!-- 10 june -->
+    <string name="courbet">ग्यूसताव कुरबे</string>
+    <string name="otto">निकोलस ऑटो</string>
+    <string name="cook">फ़रेदेरिक कुक</string>
+    <string name="mcdaniel">हेतति माकदेनिेल</string>
+    <string name="bellow">सोल बेललोु</string>
+    <string name="garland">दज़ुदि गारलेनद</string>
+    <!-- 11 june -->
+    <string name="constable">दज़ोन कोनसतेबल</string>
+    <string name="fortuny">मारिानो फ़ोरतुनि</string>
+    <string name="richard_strauss">रिहारद शतराुस</string>
+    <string name="cousteau">ज़ाक-इव कुसतो</string>
+    <string name="styron">उिलь्याम सतायरोन</string>
+    <string name="laurie">हь्यू लोरि</string>
+    <string name="dinklage">पितेर दिनकलेयदज़</string>
+    <string name="labeouf">शाया लाबाफ़</string>
+    <!-- 12 june -->
+    <string name="roebling">दज़ोन र्योबलिनग</string>
+    <string name="lipmann">फ़रित्स आलьबेरत लिपमान</string>
+    <string name="frank">एने फ्रैंक</string>
+    <string name="sakmann">बेरत साकमान</string>
+    <string name="lima">आदरिाना लिमा</string>
+    <!-- 13 june -->
+    <string name="young">तोमास यूनग</string>
+    <string name="maxwell">दज़ेयमस कलेरक माकसवेलल</string>
+    <string name="yeats">उिलь्याम बातलेर येयतस</string>
+    <string name="john_nash">दज़ोन फ़ोरबस नेश</string>
+    <string name="mcdowell">मालकोलьम माकदाुेलल</string>
+    <string name="perelman">गरिगोरिय पेरेलьमान</string>
+    <string name="evans">करिस एवानस</string>
+    <!-- 14 june -->
+    <string name="coulomb">शारलь ओग्यूसतेन दे कुलोन</string>
+    <string name="stowe">गाररिेत बिचेर-सतोु</string>
+    <string name="landsteiner">कारल लानदशतेयनेर</string>
+    <string name="tokarev">फ़्योदोर तोकारेव</string>
+    <string name="church">आलोनज़ो च्योरच</string>
+    <string name="guevara">एरनेसतो चे गेवारा</string>
+    <string name="graf">शतेफ़फ़ि गराफ़</string>
+    <!-- 15 june -->
+    <string name="poussin">निकोला पुससेन</string>
+    <string name="fourcroy">आनतुान दे फ़ुरकरुा</string>
+    <string name="balmont">कोनसतानतिन बालьमोनत</string>
+    <string name="belushi">दज़ेयमस बेलुशि</string>
+    <string name="helen_hunt">हेलेन हानत</string>
+    <string name="kahn">ओलिवेर कान</string>
+    <string name="harris">निल पातरिक हाररिस</string>
+    <!-- 16 june -->
+    <string name="boccaccio">दज़ोवाननि बोककाचचो</string>
+    <string name="plucker">यूलिुस पल्यूककेर</string>
+    <string name="friedmann">आलेकसानदर फ़रिदमान</string>
+    <string name="leinster">म्यूररेय लेयनसतेर</string>
+    <string name="chakraborty">मितहुन चाकराबोरति</string>
+    <string name="shakur">तुपाक शाकुर</string>
+    <string name="john_newman">दज़ोन नь्यूमेन</string>
+    <!-- 17 june -->
+    <string name="panini">दज़ोवाननि पाोलो पानिनि</string>
+    <string name="gounod">शारलь फ़रानसुा गुनो</string>
+    <string name="stravinsky">इगोरь सतराविनस्की</string>
+    <string name="escher">माुरित्स कोरनेलिस एशेर</string>
+    <string name="wakefield">रुत गरेयवस उेयकफ़िलद</string>
+    <string name="jacob">फ्रांस्वा जैकब</string>
+    <!-- 18 june -->
+    <string name="goncharov">इवान गोनचारोव</string>
+    <string name="laveran">शारलь लुि आलьफ़ोनस लावेरान</string>
+    <string name="flagg">दज़ेयमस मोनतगोमेरि फ़लेगग</string>
+    <string name="macdonald">दज़ानेत माकदोनालьद</string>
+    <string name="mccartney">पोल माककारतनि</string>
+    <string name="capello">फ़ाबिो कापेललो</string>
+    <!-- 19 june -->
+    <string name="pascal">ब्लेज़ पास्कल</string>
+    <string name="dazai">ओसामु दादज़ाय</string>
+    <string name="flory">पोल दज़ोन फ़लोरि</string>
+    <string name="aage_bohr">ओगे निलьस बोर</string>
+    <string name="rushdie">सालमान रुशदि</string>
+    <string name="dujardin">ज़ान द्यूज़ारदेन</string>
+    <!-- 20 june -->
+    <string name="rosa">सालьवातोर रोज़ा</string>
+    <string name="offenbach">ज़ाक ओफ़फ़ेनबाह</string>
+    <string name="bonnat">लेोन बोनना</string>
+    <string name="kidman">निकोलь किदमान</string>
+    <string name="rodriguez">रोबेरत रोदरिगेस</string>
+    <!-- 21 june -->
+    <string name="poisson">सिमेोन देनि पुाससोन</string>
+    <string name="sartre">ज़ान-पोलь सारतर</string>
+    <string name="mcewan">इेन माकь्यूेन</string>
+    <string name="platini">मिशेलь पलातिनि</string>
+    <string name="tsoi">विकतोर त्सोय</string>
+    <string name="lana_del_rey">लाना देलь रेय</string>
+    <!-- 22 june -->
+    <string name="haggard">गेनरि रायदेर हागगारद</string>
+    <string name="minkowski">गेरमान मिनकोवस्की</string>
+    <string name="huxley">दज़ुलिान हाकसलि</string>
+    <string name="remarque">एरिह मारि्या रेमारक</string>
+    <string name="dillinger">दज़ोन दिललिनदज़ेर</string>
+    <string name="wilder">बिललि उायलदेर</string>
+    <string name="streep">मेरिल सतरिप</string>
+    <string name="dan_brown">देन बराुन</string>
+    <!-- 23 june -->
+    <string name="vico">दज़ामबाततिसता विको</string>
+    <string name="beauharnais">ज़ोज़ेफ़िना बोगारने</string>
+    <string name="akhmatova">आनना आहमातोवा</string>
+    <string name="turing">आलान तь्यूरिनग</string>
+    <string name="fosse">बोब फ़ोसस</string>
+    <string name="zidane">ज़िनेदिन ज़िदान</string>
+    <!-- 24 june -->
+    <string name="victor_hess">विकतोर फ़रानत्स गेसस</string>
+    <string name="fangio">हुान मानुेलь फ़ानहिो</string>
+    <string name="perl">मारतिन लь्यूिस पेरल</string>
+    <string name="chabrol">कलोद शाबरोलь</string>
+    <string name="messi">लिोनेलь मेससि</string>
+    <!-- 25 june -->
+    <string name="gaudi">आनतोनिो गाुदि</string>
+    <string name="nernst">वालьतेर गेरमान नेरनसत</string>
+    <string name="orwell">दज़ोरदज़ ओरुेलल</string>
+    <string name="lumet">सिदनि ल्यूमेत</string>
+    <string name="abrikosov">आलेकसेय आबरिकोसोव</string>
+    <string name="michael">जॉर्ज माइकल</string>
+    <!-- 26 june -->
+    <string name="brandt">गेोरग बरानदत</string>
+    <string name="kelvin">उिलь्याम तोमसोन</string>
+    <string name="buck">पेरल बाक</string>
+    <string name="bill_lear">उिलь्याम लिर</string>
+    <string name="robert_richardson">रोबेरत कोलमान रिचारदसोन</string>
+    <!-- 27 june -->
+    <string name="mauser">पेतेर पाुलь माुज़ेर</string>
+    <string name="spemann">हानस शपेमान</string>
+    <string name="keller">हेलेन आदामस केललेर</string>
+    <string name="abrams">दज़ेफ़फ़रि दज़ेयकोब आबरामस</string>
+    <string name="maguire">तोबि मागुायर</string>
+    <string name="raul">राुलь गोनसालेस</string>
+    <!-- 28 june -->
+    <string name="rubens">पितेर पाुलь रुबेनस</string>
+    <string name="rousseau">ज़ान-ज़ाक रुससो</string>
+    <string name="broca">पोलь बरोका</string>
+    <string name="pirandello">लुिदज़ि पिरानदेललो</string>
+    <string name="carrel">आलेकसिस काररेलь</string>
+    <string name="goeppert_mayer">मारि्या ग्योपपेरत-मायेर</string>
+    <string name="kathy_bates">केति बेयतस</string>
+    <string name="cusack">दज़ोन कь्यूसाक</string>
+    <string name="musk">इलोन मासक</string>
+    <!-- 29 june -->
+    <string name="dodoens">रेमबेरत दोदुनस</string>
+    <string name="ressel">योज़ेफ़ रेससेलь</string>
+    <string name="leopardi">दज़ाकोमो लेोपारदि</string>
+    <string name="exupery">आनतुान दे सेनत-एकज़्यूपेरि</string>
+    <string name="fallaci">ओरिाना फ़ाललाचि</string>
+    <string name="scherzinger">निकोलь शेरज़िनगेर</string>
+    <!-- 30 june -->
+    <string name="vernet">ओरास वेरने</string>
+    <string name="hooker">दज़ोज़ेफ़ दोलतोन गुकेर</string>
+    <string name="duhamel">ज़ोरज़ द्यूामेलь</string>
+    <string name="milosz">चेसलाव मिलोश</string>
+    <string name="ballard">रोबेरत बाललारद</string>
+    <string name="tyson">मायक तायसोन</string>
+    <string name="phelps">मायकल फ़ेलपस</string>
+    <!-- 1 july -->
+    <string name="leibniz">गोतफ़रिद विलьगेलьम लेयबनित्स</string>
+    <string name="poncelet">ज़ान-विकतोर पोनसेले</string>
+    <string name="george_sand">ज़ोरज़ सानद</string>
+    <string name="vierordt">कारल फॉन फ़िरोरदत</string>
+    <string name="bleriot">लुि बलेरिो</string>
+    <string name="lauder">एसते लाुदेर</string>
+    <string name="diana">दिाना, परिनत्सेससा उेलьस्काया</string>
+    <string name="pamela_anderson">पामेला आनदेरसोन</string>
+    <!-- 2 july -->
+    <string name="gluck">करिसतोफ़ विललिबालьद गल्यूक</string>
+    <string name="henry_bragg">उिलь्याम गेनरि बरेगग</string>
+    <string name="hesse">गेरमान गेससे</string>
+    <string name="lacoste">रेने लाकोसत</string>
+    <string name="cardin">पьेर कारदेन</string>
+    <string name="lumumba">पातरिस लुमुमबा</string>
+    <string name="naceri">सामि नासेरि</string>
+    <string name="robbie">मारगो रोबबि</string>
+    <!-- 3 july -->
+    <string name="adam">रॉबर्ट आदम</string>
+    <string name="kafka">फ़रानत्स काफ़का</string>
+    <string name="stoppard">तोम सतोपपारद</string>
+    <string name="cruise">तोम करुज़</string>
+    <string name="selanne">तेेमु सेल्यानने</string>
+    <!-- 4 july -->
+    <string name="blanchard">ज़ान-पьेर फ़रानसुा बलानशार</string>
+    <string name="everest">दज़ोरदज़ एवेरेसत</string>
+    <string name="garibaldi">दज़ुज़ेपपे गारिबालьदि</string>
+    <string name="manolete">मानोलेते</string>
+    <string name="lollobrigida">दज़िना लोललोबरिदज़िदा</string>
+    <!-- 5 july -->
+    <string name="bulgarin">फ़ाददेय बुलगारिन</string>
+    <string name="fitzroy">रोबेरत फ़ित्सरोय</string>
+    <string name="rankine">उिलь्याम दज़ोन रेनकिन</string>
+    <string name="zetkin">कलारा त्सेतकिन</string>
+    <string name="gasser">गेरबेरत सपेनसेर गाससेर</string>
+    <string name="cocteau">ज़ान कोकतो</string>
+    <!-- 6 july -->
+    <string name="raffles">सतेमफ़ोरद राफ़फ़लज़</string>
+    <string name="heidenstam">वेरनेर फॉन हेयदेनसताम</string>
+    <string name="chagall">मारक शागाल</string>
+    <string name="bill_haley">बिलल हेयलि</string>
+    <string name="stallone">सिलьवेसतर सताललोने</string>
+    <string name="rush">दज़ेफ़फ़रि राश</string>
+    <string name="eva_green">ेवा गरिन</string>
+    <!-- 7 july -->
+    <string name="jacquard">ज़ोज़ेफ़ मारि ज़ाककार</string>
+    <string name="golgi">कामिललो गोलьदज़ि</string>
+    <string name="mahler">गुसताव मालेर</string>
+    <string name="feuchtwanger">लिोन फ़ेयहतवानगेर</string>
+    <string name="ringo_starr">रिनगो सतारर</string>
+    <string name="cutugno">तोतो कुतुनьो</string>
+    <!-- 8 july -->
+    <string name="fontaine">ज़ान दे लाफ़ोनतेन</string>
+    <string name="zeppelin">फ़ेरदिनानद फॉन त्सेपपेलिन</string>
+    <string name="rockefeller">दज़ोन रोकफ़ेललेर</string>
+    <string name="benardos">निकोलाय बेनारदोस</string>
+    <string name="arthus_evans">आरतुर एवानस</string>
+    <string name="perls">फ़रेदेरिक पेरलज़</string>
+    <string name="kapitsa">प्योतर कापित्सा</string>
+    <!-- 9 july -->
+    <string name="radcliffe">आनना रादकलिफ़</string>
+    <string name="davenport">तोमास देवेनपोरत</string>
+    <string name="elias_howe">एलिास होु</string>
+    <string name="boas">फ़रानत्स बोास</string>
+    <string name="chagas">कारलुस शागास</string>
+    <string name="tom_hanks">तोम हेनकस</string>
+    <string name="love">कोरतनि लाव</string>
+    <!-- 10 july -->
+    <string name="jean_calvin">जीन कैल्विन</string>
+    <string name="marryat">फ़रेदेरिक माररिेत</string>
+    <string name="pissarro">कामिलь पिससाररो</string>
+    <string name="tesla">निकोला तेसला</string>
+    <string name="proust">मारसेलь परुसत</string>
+    <string name="chamberlain">ओुेन चेमबेरलेन</string>
+    <!-- 11 july -->
+    <string name="gondora">लुिस दे गोनगोरा</string>
+    <string name="lalande">ज़ेरोम लालानद</string>
+    <string name="nelson">लियोनार्ड नेल्सन</string>
+    <string name="abel">रुदोलьफ़ आबेलь</string>
+    <string name="brynner">यूल बरिननेर</string>
+    <string name="armani">दज़ोरदज़ो आरमानि</string>
+    <!-- 12 july -->
+    <string name="bernard">क्लाउड बर्नार्ड</string>
+    <string name="eastman">दज़ोरदज़ इसतमेन</string>
+    <string name="tod_browning">तोद बरोुनिनग</string>
+    <string name="modigliani">आमेदेो मोदिलь्यानि</string>
+    <string name="meruda">पाबलो नेरुदा</string>
+    <string name="wyeth">एनदर्यू उायेत</string>
+    <string name="michelle_rodriguez">मिशेलь रोदरिगेस</string>
+    <!-- 13 july -->
+    <string name="john_dee">दज़ोन दि</string>
+    <string name="cannizzaro">सतानिसलाो काननित्सत्सारो</string>
+    <string name="otto_wagner">ओततो वागनेर</string>
+    <string name="babel">इसााक बाबेलь</string>
+    <string name="ascari">आलьबेरतो आसकारि</string>
+    <string name="ford">हाररिसोन फ़ोरद</string>
+    <string name="rubik">एरन्यो रुबिक</string>
+    <string name="benassi">बेननि बेनाससि</string>
+    <!-- 14 july -->
+    <string name="dumas">ज़ान-बातिसत द्यूमा</string>
+    <string name="klimt">गुसताव कलिमत</string>
+    <string name="irving_stone">इरविनग सतोुन</string>
+    <string name="bergman">इनगमार बेरगमान</string>
+    <string name="forrester">दज़ेय फ़ोररेसतेर</string>
+    <!-- 15 july -->
+    <string name="rembrandt">रेम्ब्रांट</string>
+    <string name="pareto">विलьफ़रेदो पारेतो</string>
+    <string name="harmsworth">आलьफ़रेद हारमसवोरत</string>
+    <string name="brockhouse">बेरतराम बरोकहाुज़</string>
+    <string name="savage">आदाम सेविदज़</string>
+    <string name="kruger">दायान कर्यूगेर</string>
+    <!-- 16 july -->
+    <string name="assisi">कलारा आससिज़स्काया</string>
+    <string name="amundsen">रुालь आमुनदसेन</string>
+    <string name="stanwyck">बारबारा सतेनविक</string>
+    <string name="laroche">गि लारोश</string>
+    <string name="sheckley">रोबेरत शेकलि</string>
+    <!-- 17 july -->
+    <string name="friedrich_krupp">फ़रिदरिह कारल करुपप</string>
+    <string name="corot">ज़ान-बातिसत कामिलь कोरो</string>
+    <string name="nicholas">निकोलाय मिकलुहो-माकलाय</string>
+    <string name="lamaitre">ज़ोरज़ लेमेतर</string>
+    <string name="abbott">बेरेनिस एबबोत</string>
+    <string name="sutherland">दोनालьद साज़ेरलेनद</string>
+    <!-- 18 july -->
+    <string name="thackeray">उिलь्याम मेयकपिस तेककेरेय</string>
+    <string name="viardot">पोलिना विारदो</string>
+    <string name="lorentz">हेनदरिक लोरेनत्स</string>
+    <string name="mandela">नेलьसोन मानदेला</string>
+    <string name="hunter_thompson">हानतेर सतोकतोन तोमपसोन</string>
+    <string name="branson">रिचारद बरेनसोन</string>
+    <string name="vin_diesel">विन दिज़ेलь</string>
+    <!-- 19 july -->
+    <string name="colt">सेम्यूेल कोलьत</string>
+    <string name="degas">एदगार देगा</string>
+    <string name="mayakovsky">वलादिमिर मा्याकोवस्की</string>
+    <string name="cronin">आरचिबालद करोनिन</string>
+    <string name="coloane">फ़रानसिसको कोलोाने</string>
+    <string name="yalow">रोज़ालिन सासमेन यालोु</string>
+    <string name="cumberbatch">बेनेदिकत कामबेरबेतच</string>
+    <!-- 20 july -->
+    <string name="petrarca">फ़रानचेसको पेतरारका</string>
+    <string name="owen">रिचारद ओुेन</string>
+    <string name="mendel">गरेगोर इोगानन मेनदेलь</string>
+    <string name="georg_muller">गेोरग एलिास म्यूललेर</string>
+    <string name="morandi">दज़ोरदज़ो मोरानदि</string>
+    <string name="dobrev">दोबरे दोबरेव</string>
+    <string name="bundchen">ज़िज़ेलь ब्यूनदहेन</string>
+    <!-- 21 july -->
+    <string name="picard">ज़ान पिकार</string>
+    <string name="regnault">आनरि विकतोर रेनьो</string>
+    <string name="reuter">पोल रोयतेर</string>
+    <string name="hemingway">एरनेसत हेमिनगुेय</string>
+    <string name="robin_williams">रोबिन उिलь्यामस</string>
+    <string name="josh_hartnett">दज़ोश हारतनेतत</string>
+    <!-- 22 july -->
+    <string name="soufflot">ज़ाक-ज़ेरमेन सुफ़फ़लो</string>
+    <string name="gustav_hertz">गुसताव ल्यूदविग गेरत्स</string>
+    <string name="mathieu">मिरेय मातь्यो</string>
+    <string name="dafoe">उिललेम देफ़ो</string>
+    <string name="selena_gomez">सेलेना गोमेस</string>
+    <!-- 23 july -->
+    <string name="vyazemsky">प्योतर व्याज़ेमस्की</string>
+    <string name="cilea">फ़रानचेसको चिलेा</string>
+    <string name="harrelson">वुदि हाररेलьसोन</string>
+    <string name="hoffman">फ़िलिप सेयमुर होफ़फ़मान</string>
+    <string name="lewinsky">मोनिका लेविनसकि</string>
+    <string name="daniel_radcliffe">देनिेल रेदकलिफ़फ़</string>
+    <!-- 24 july -->
+    <string name="vidocq">एज़ेन फ़रानसुा विदोक</string>
+    <string name="alexandre_dumas">आलेकसानदर द्यूमा</string>
+    <string name="mucha">आलьफ़ोनस मुहा</string>
+    <string name="benson">एदवारद फ़रेदेरिक बेनसोन</string>
+    <string name="lopez">दज़ेननिफ़ेर लोपेस</string>
+    <!-- 25 july -->
+    <string name="scheiner">करिसतोफ़ शेयनेर</string>
+    <string name="eakins">तोमास इकिनस</string>
+    <string name="davidson_black">देविदसोन बलेक</string>
+    <string name="canetti">एलिास कानेतति</string>
+    <string name="leblanc">मेतत लेबलान</string>
+    <!-- 26 july -->
+    <string name="remak">रोबेरत रेमाक</string>
+    <string name="shaw">बेरनारद शोु</string>
+    <string name="jung">कारल गुसताव यूनग</string>
+    <string name="maurois">आनदरे मोरुा</string>
+    <string name="kubrick">सतेनलि कुबरिक</string>
+    <string name="jagger">मिक दज़ागगेर</string>
+    <string name="spacey">केविन सपेयसि</string>
+    <string name="bullock">सानदरा बुललोक</string>
+    <string name="statham">दज़ेयसोन सतेयतेम</string>
+    <!-- 27 july -->
+    <string name="corday">शारलोतता कोरदे</string>
+    <string name="carducci">दज़ोज़ुे कारदुचचि</string>
+    <string name="hans_fischer">हानस फ़िशेर</string>
+    <string name="monaco">मारिो देलь मोनाको</string>
+    <string name="nikolaj">निकोलाय कोसतेर-वालьदाु</string>
+    <!-- 28 july -->
+    <string name="hooke">रोबेरत गुक</string>
+    <string name="feuerbach">ल्यूदविग आनदरेास फ़ेयेरबाह</string>
+    <string name="grisi">दज़ुलि्या गरिज़ि</string>
+    <string name="duchamp">मारसेलь द्यूशान</string>
+    <string name="popper">कारल पोपपेर</string>
+    <string name="burda">एनने बुरदा</string>
+    <string name="chavez">उगो चावेस</string>
+    <!-- 29 july -->
+    <string name="aivazovsky">इवान आयवाज़ोवस्की</string>
+    <string name="mussolini">बेनितो मुससोलिनि</string>
+    <string name="theda_bara">तेदा बारा</string>
+    <string name="clara_bow">कलारा बोु</string>
+    <string name="alonso">फ़ेरनानदो आलोनसो</string>
+    <!-- 30 july -->
+    <string name="vasari">दज़ोरदज़ो वाज़ारि</string>
+    <string name="bronte">एमिलि बरोनते</string>
+    <string name="henry_ford">हेनरी फोर्ड</string>
+    <string name="cyril_parkinson">सिरिल नोरतकोत पारकिनसोन</string>
+    <string name="schwarzenegger">आरनोलьद शवारत्सेनेगगेर</string>
+    <string name="jean_reno">ज़ान रेनो</string>
+    <string name="nolan">करिसतोफ़ेर नोलान</string>
+    <!-- 31 july -->
+    <string name="cramer">गाबरिेलь करामेर</string>
+    <string name="wohler">फ़रिदरिह व्योलेर</string>
+    <string name="planquette">रोबेर पलानकेत</string>
+    <string name="milton_friedman">मिलतोन फ़रिदमान</string>
+    <string name="de_funes">लुि दे फ़्यूनेस</string>
+    <string name="primo_levi">परिमो लेवि</string>
+    <string name="rowling">दज़ोान रोुलिनग</string>
+    <!-- 1 august -->
+    <string name="lamarck">ज़ान-बातिसत लामारक</string>
+    <string name="melville">गेरमान मेलविलल</string>
+    <string name="taro">गेरदा तारो</string>
+    <string name="laurent">इव सेन-लोरान</string>
+    <string name="mendes">सेम मेनदेस</string>
+    <string name="momoa">दज़ेयसोन मोमोा</string>
+    <!-- 2 august -->
+    <string name="hoogstraten">साम्यूेल वैन होगसतरातेन</string>
+    <string name="tyndall">दज़ोन तिनदालь</string>
+    <string name="olcott">गेनरि सतिल ओलकोतत</string>
+    <string name="bartholdi">फ़रेदेरिक ओग्यूसत बारतोलьदि</string>
+    <string name="loy">मिरना लोय</string>
+    <string name="worthington">सेम उोरतिनगतोन</string>
+    <!-- 3 august -->
+    <string name="otis">एलिशा गरेयवस ओतिस</string>
+    <string name="simak">कलिफ़फ़ोरद दोनालьद सायमाक</string>
+    <string name="james">फ़िललिस दोरोति दज़ेयमस</string>
+    <string name="sheen">मारतिन शिन</string>
+    <string name="lilly">एवानदज़ेलिन लिललि</string>
+    <!-- 4 august -->
+    <string name="shelley">पेरसि बिशि शेललि</string>
+    <string name="john_venn">दज़ोन वेनन</string>
+    <string name="hamsun">कनुत गामसुन</string>
+    <string name="armstrong">लुि आरमसतरोनग</string>
+    <string name="thornton">बिललि बोब तोरनतोन</string>
+    <!-- 5 august -->
+    <string name="niels_abel">निलьस हेनरिक आबेलь</string>
+    <string name="repin">इलь्या रेपिन</string>
+    <string name="maupassant">गि दे मोपाससान</string>
+    <string name="wain">लुिस उिलь्याम उेयन</string>
+    <string name="huston">दज़ोन हь्यूसतोन</string>
+    <string name="neil_armstrong">निल आरमसतरोनग</string>
+    <!-- 6 august -->
+    <string name="malebranche">निकोल्या मालьबरानश</string>
+    <string name="johann_bernoulli">इोगानन बेरनुललि</string>
+    <string name="alexander_fleming">आलेकसानदर फ़लेमिनग</string>
+    <string name="lucille_ball">ल्यूसिलь बोलल</string>
+    <string name="andy_warhol">एनदि उोरहोल</string>
+    <string name="shyamalan">म. नायत शь्यामालान</string>
+    <!-- 7 august -->
+    <string name="bathory">एलिज़ावेता बातोरि</string>
+    <string name="mata_hari">माता हारि</string>
+    <string name="tobin_bell">तोबिन बेलल</string>
+    <string name="duchovny">देविद दुहोवनि</string>
+    <string name="jimmy_wales">दज़िममि उेयलस</string>
+    <string name="theron">शारलिज़ तेरोन</string>
+    <!-- 8 august -->
+    <string name="bateson">उिलь्याम बेतसोन</string>
+    <string name="lawrence">अर्नेस्ट लॉरेंस</string>
+    <string name="dirac">पोलь दिराक</string>
+    <string name="dustin_hoffman">दासतिन होफ़फ़मान</string>
+    <string name="federer">रोदज़ेर फ़ेदेरेर</string>
+    <!-- 9 august -->
+    <string name="avogadro">आमेदेो आवोगादरो</string>
+    <string name="morton_william">उिलь्याम मोरतोन</string>
+    <string name="huckel">एरिह ह्यूककेलь</string>
+    <string name="piaget">ज़ान पिाज़े</string>
+    <string name="travers">पामेला लिनदोन तरेवेरस</string>
+    <string name="jansson">तुवे यानससोन</string>
+    <string name="griffith">मेलानि गरिफ़फ़ित</string>
+    <string name="houston">उितनि हь्यूसतोन</string>
+    <string name="tautou">ओदरि तोतु</string>
+    <!-- 10 august -->
+    <string name="nestle">आनरि नेसतले</string>
+    <string name="qunanbaiuli">आबाय कुनानबाेव</string>
+    <string name="darrow">चारलьज़ देररोु</string>
+    <string name="shearer">नोरमा शिरेर</string>
+    <string name="tiselius">आरने तिसेलिुस</string>
+    <string name="banderas">आनतोनिो बानदेरास</string>
+    <!-- 11 august -->
+    <string name="andrew_davis">एनदर्यू दज़ेकसोन देविस</string>
+    <string name="savant">मेरिलिन वोस सावानत</string>
+    <string name="wozniak">सतिव वोज़न्याक</string>
+    <string name="hogan">हालक होगान</string>
+    <string name="hemsworth">करिस हेमसवोरत</string>
+    <!-- 12 august -->
+    <string name="bering">वितुस बेरिनग</string>
+    <string name="demille">सेसिल बलाुनत देमिललь</string>
+    <string name="bendix">विनसेनत गुगो बेनदिकस</string>
+    <string name="schrodinger">एरविन शर्योदिनगेर</string>
+    <string name="soros">दज़ोरदज़ सोरोस</string>
+    <string name="delevingne">कारा देलेविनь</string>
+    <!-- 13 august -->
+    <string name="angstrom">आनदेरस योनास आनगसतरेम</string>
+    <string name="miescher">फ़रिदरिह मिशेर</string>
+    <string name="agnelli">दज़ाननि आनьेललि</string>
+    <string name="hitchcock">आलьफ़रेद हिचकोक</string>
+    <string name="wankel">फ़ेलिकस वानकेलь</string>
+    <string name="castro">फ़िदेलь कासतरो</string>
+    <!-- 14 august -->
+    <string name="orsted">गानस हरिसतिान एरसतेद</string>
+    <string name="holliday">दोक होललिदेय</string>
+    <string name="merezhkovsky">दमितरिय मेरेज़कोवस्की</string>
+    <string name="galsworthy">दज़ोन गोलसुोरसि</string>
+    <string name="dempster">आरतुर दज़ेफ़फ़रि देमपसतेर</string>
+    <string name="steve_martin">स्टीव मार्टिन</string>
+    <string name="berry">हेललि बेररि</string>
+    <string name="kunis">मिला कुनिस</string>
+    <!-- 15 august -->
+    <string name="carmontelle">कारमोनतेलь</string>
+    <string name="napoleon">नेपोलियन</string>
+    <string name="scott">वालьतेर सकोतत</string>
+    <string name="broglie">लुि दे बरोयलь</string>
+    <string name="inarritu">आलेहानदरो गोनसालेस इनь्याररितु</string>
+    <string name="affleck">बेन आफ़फ़लेक</string>
+    <string name="jennifer_lawrence">जेनिफर लॉरेंस</string>
+    <!-- 16 august -->
+    <string name="bruyere">ज़ान दे लाबर्यूयेर</string>
+    <string name="lippmann">गाबरिेलь लिपपमान</string>
+    <string name="bukowski">चारलьज़ बुकोवसकि</string>
+    <string name="richard">पियरे रिचर्ड</string>
+    <string name="cameron">दज़ेयमस केमेरोन</string>
+    <string name="madonna">मैडोना</string>
+    <!-- 17 august -->
+    <string name="fermat">पьेर फ़ेरमा</string>
+    <string name="hodgkin">तोमास होदज़किन</string>
+    <string name="fokker">आदरिान फ़ोककेर</string>
+    <string name="naipaul">विदिादहार सुरादज़परासाद नायपोल</string>
+    <string name="de_niro">रोबेरत दे निरो</string>
+    <string name="penn">शोन पेनन</string>
+    <!-- 18 august -->
+    <string name="brook_taylor">बरुक तेयलोर</string>
+    <string name="salieri">आनतोनिो सालьेरि</string>
+    <string name="pierre_martin">पियरे-एमिल मार्टिन</string>
+    <string name="swayze">पातरिक सुेयज़ि</string>
+    <string name="norton">एदवारद नोरतोन</string>
+    <string name="slater">करिसतिान सलेयतेर</string>
+    <!-- 19 august -->
+    <string name="samuel_richardson">सेम्यूेल रिचारदसोन</string>
+    <string name="platov">मातवेय पलातोव</string>
+    <string name="nasmyth">दज़ेयमस नेसमित</string>
+    <string name="meyer">यूलिुस लोतार मेयेर</string>
+    <string name="enescu">दज़ोरदज़े एनेसकु</string>
+    <string name="chanel">कोको शानेलь</string>
+    <string name="perry">मेततь्यू पेररि</string>
+    <!-- 20 august -->
+    <string name="berzelius">य्योनस याकोब बेरत्सेलिुस</string>
+    <string name="quasimodo">सालьवातोरे कवाज़िमोदो</string>
+    <string name="susann">ज़ाकलिन स्यूज़ानन</string>
+    <string name="durst">फ़रेद द्योरसत</string>
+    <string name="amy_adams">एमि आदामस</string>
+    <string name="garfield">एनदर्यू गारफ़िलद</string>
+    <!-- 21 august -->
+    <string name="murdoch">उिलь्याम म्योरदोक</string>
+    <string name="basie">काुनत बेयसि</string>
+    <string name="consuelo_velazquez">कोनसुेलो वेलासकेस</string>
+    <string name="wilt_chamberlain">उिलत चेमबेरलेन</string>
+    <string name="brin">सेरगेय बरिन</string>
+    <string name="bolt">उसेयन बोलत</string>
+    <!-- 22 august -->
+    <string name="papin">देनि पापेन</string>
+    <string name="maudslay">गेनरि मोदसलि</string>
+    <string name="nipkow">पाुलь निपकोव</string>
+    <string name="debussy">कलोद देब्यूससि</string>
+    <string name="scheler">माकस शेलेर</string>
+    <string name="bradbury">रेय बरेदबेरि</string>
+    <!-- 23 august-->
+    <string name="laperouse">ज़ान-फ़रानसुा दे लापेरुज़</string>
+    <string name="cuvier">ज़ोरज़ लेोपोलьद क्यूवьे</string>
+    <string name="jirasek">आलोिस यिरासेक</string>
+    <string name="arrow">केननेत दज़ोज़ेफ़ एररोु</string>
+    <string name="phoenix">रिवेर फ़ेनिकस</string>
+    <!-- 24 august -->
+    <string name="weddell">दज़ेयमस उेददेलल</string>
+    <string name="borges">होरहे लुिस बोरहेस</string>
+    <string name="coelho">पाुलो कोेलьो</string>
+    <string name="jarre">ज़ान-मिशेलь ज़ारर</string>
+    <string name="fry">सतिवेन फ़राय</string>
+    <string name="guttenberg">सतिव गुततेनबेरग</string>
+    <string name="grint">रुपेरत गरिनत</string>
+    <!-- 25 august -->
+    <string name="pinkerton">आलान पिनकेरतोन</string>
+    <string name="elo">आरपाद एलो</string>
+    <string name="brian_moore">बरायान मुर</string>
+    <string name="connery">शोन कोननेरि</string>
+    <string name="tim_burton">तिम ब्योरतोन</string>
+    <string name="schiffer">कलाुदि्या शिफ़फ़ेर</string>
+    <!-- 26 august -->
+    <string name="lambert">इोगानन गेनरिह लामबेरत</string>
+    <string name="joseph_montgolfier">ज़ोज़ेफ़-मिशेलь मोनगोलьफ़ьे</string>
+    <string name="lavoisier">आनतुान लोरान लावुाज़ьे</string>
+    <string name="forest">लि दे फ़ोरेसत</string>
+    <string name="teresa">मातь तेरेज़ा</string>
+    <string name="culkin">माकोलेय कालकिन</string>
+    <!-- 27 august -->
+    <string name="hegel">गेोरग विलьगेलьम फ़रिदरिह गेगेलь</string>
+    <string name="niebuhr">बारतोलьद गेोरग निबुर</string>
+    <string name="bosch">कारल बोश</string>
+    <string name="rolls">चारलьज़ रोललस</string>
+    <string name="ranevskaya">फ़ािना रानेवस्काया</string>
+    <string name="chalke">सारा चोक</string>
+    <string name="aaron_paul">आरोन पॉल</string>
+    <!-- 28 august -->
+    <string name="goethe">इोगानन वोलьफ़गानग फॉन ग्योते</string>
+    <string name="blondel">आनदरे बलोनदेलь</string>
+    <string name="whipple">दज़ोरदज़ उिपपल</string>
+    <string name="theremin">लेव तेरमेन</string>
+    <string name="fincher">देविद फ़िनचेर</string>
+    <string name="jack_black">दज़ेक बलेक</string>
+    <!-- 29 august -->
+    <string name="locke">दज़ोन लोकक</string>
+    <string name="maeterlinck">मोरिस मेतेरलिनक</string>
+    <string name="forssmann">वेरनेर फ़ोरसमान</string>
+    <string name="ingrid_bergman">इनगरिद बेरगमान</string>
+    <string name="charlie_parker">चारलि पारकेर</string>
+    <string name="michael_jackson">माइकल जैक्सन</string>
+    <!-- 30 august -->
+    <string name="mary_shelley">मेरि शेललि</string>
+    <string name="adolf_hesse">आदोलьफ़ फ़रिदरिह हेससे</string>
+    <string name="hoff">याकोब हेनदरिक वानत-गोफ़फ़</string>
+    <string name="rutherford">एरनेसत रेज़ेरफ़ोरद</string>
+    <string name="cummings">रेयमोनद किनग काममिनगस</string>
+    <string name="mclaren">बर्यूस माकलारेन</string>
+    <string name="diaz">कामेरोन दिास</string>
+    <!-- 31 august -->
+    <string name="helmholtz">गेरमान फॉन गेलьमगोलьत्स</string>
+    <string name="paneth">फ़रिदरिह आदोलьफ़ पानेत</string>
+    <string name="fredric_march">फ़रेदरिक मारच</string>
+    <string name="gere">रिचारद गिर</string>
+    <string name="tucker">करिस ताकेर</string>
+    <!-- 1 september -->
+    <string name="jevons">उिलь्याम सतेनलि दज़ेवोनस</string>
+    <string name="auguste_forel">ओग्यूसत आनरि फ़ोरेलь</string>
+    <string name="burroughs">एदगार रायस बेररोुज़</string>
+    <string name="marilyn_miller">मेरिलिन मिललेर</string>
+    <string name="marciano">रोककि मारचिानो</string>
+    <string name="estefan">गलोरि्या एसतेफ़ान</string>
+    <!-- 2 september -->
+    <string name="howard">जॉन हावर्ड</string>
+    <string name="echeverria">एसतेबान होसे एचेवेररिा</string>
+    <string name="field">यूदज़िन फ़िलद</string>
+    <string name="soddy">फ़रेदेरिक सोददि</string>
+    <string name="reeves">किानु रिवज़</string>
+    <string name="hayek">सालьमा हायेक</string>
+    <!-- 3 september -->
+    <string name="louis_sullivan">लुिस गेनरि साललिवान</string>
+    <string name="pregl">फ़रित्स परेगलь</string>
+    <string name="porsche">फ़ेरदिनानद पोरशे</string>
+    <string name="anderson">कारल देयविद आनदेरसोन</string>
+    <string name="dovlatov">सेरगेय दोवलातोव</string>
+    <string name="jeunet">ज़ान-पьेर ज़्योने</string>
+    <string name="charlie_sheen">चारलि शिन</string>
+    <!-- 4 september -->
+    <string name="constantijn_huygens">कोनसतानतेयन ह्योयगेनस</string>
+    <string name="chateaubriand">फ़रानसुा रेने दे शातोबरिान</string>
+    <string name="richard_wright">रिचारद रायत</string>
+    <string name="tange">केनदज़ो तानगे</string>
+    <string name="beyonce">बेयोनसे</string>
+    <!-- 5 september -->
+    <string name="campanella">तोममाज़ो कामपानेलला</string>
+    <string name="meyerbeer">दज़ाकोमो मेयेरबेर</string>
+    <string name="aleksey_tolstoy">आलेकसेय कोनसतानतिनोविच तोलसतोय</string>
+    <string name="jesse_james">जेसी जेम्स</string>
+    <string name="mercury">फ़रेददि मेरकь्यूरि</string>
+    <string name="keaton">मायकल कितोन</string>
+    <!-- 6 september -->
+    <string name="serlio">सेबासतь्यानो सेरलिो</string>
+    <string name="moses_mendelssohn">मोज़ेस मेनदेलьसोन</string>
+    <string name="dalton">दज़ोन दालьतोन</string>
+    <string name="berdan">हायरेम बेरदान</string>
+    <string name="addams">दज़ेयन आददामस</string>
+    <string name="essen">लь्यूिस एससेन</string>
+    <!-- 7 september -->
+    <string name="leclerc">ज़ोरज़-लुि लेकलेरक दे ब्यूफ़फ़ोन</string>
+    <string name="gossen">गेरमान गेनरिह गोससेन</string>
+    <string name="kuprin">आलेकसानदर कुपरिन</string>
+    <string name="gala_dali">गाला दालि</string>
+    <string name="debakey">मायकल एललिस देबेयकि</string>
+    <string name="packard">देविद पाककारद</string>
+    <!-- 8 september -->
+    <string name="lionheart">रिचारद I लьविनोे सेरदत्से</string>
+    <string name="neckam">आलेकसानदर नेककाम</string>
+    <string name="mistral">फ़रेदेरिक मिसतरालь</string>
+    <string name="martin_freeman">मारतिन फ़रिमेन</string>
+    <!-- 9 september -->
+    <string name="frederik_chapman">फ़रेदरिक हेनरिक चापमान</string>
+    <string name="galvani">लुिदज़ि गालьवानि</string>
+    <string name="leo_tolstoy">लेव तोलसतोय</string>
+    <string name="usmanov">आलिशेर उसमानोव</string>
+    <string name="hugh_grant">हь्यू गरानत</string>
+    <string name="sandler">आदाम सेनदलेर</string>
+    <!-- 10 september -->
+    <string name="peirce">चारलьज़ सानदेरस पिरस</string>
+    <string name="elsa_schiaparelli">एलьज़ा सकिापारेललि</string>
+    <string name="compton">आरतुर होललि कोमपतोन</string>
+    <string name="messing">वोलьफ़ मेससिनग</string>
+    <string name="lagerfeld">कारल लागेरफ़ेलьद</string>
+    <string name="joe_perry">दज़ो पेररि</string>
+    <string name="firth">कोलिन फ़ेरत</string>
+    <string name="ritchie">गाय रिचि</string>
+    <!-- 11 september -->
+    <string name="james_thomson">दज़ेयमस तोमसोन</string>
+    <string name="zeiss">कारल फ़रिदरिह त्सेयस</string>
+    <string name="o_henry">ओ. गेनरि</string>
+    <string name="jeans">दज़ेयमस होपवुद दज़िनस</string>
+    <string name="beckenbauer">फ़रानत्स बेककेनबाुेर</string>
+    <!-- 12 september -->
+    <string name="breitner">गेोरग हेनदरिक बरेयतनेर</string>
+    <string name="irene_curie">इरेन ज़ोलिो-क्यूरि</string>
+    <string name="lem">सतानिसलाव लेम</string>
+    <string name="barry_white">बाररि उायत</string>
+    <string name="farmer">मिलेन फ़ारमेर</string>
+    <string name="walker">पोल उोकेर</string>
+    <!-- 13 september -->
+    <string name="samuel_wilson">सेम्यूेल उिलसोन</string>
+    <string name="reed">उोलतेर रिद</string>
+    <string name="john_priestley">दज़ोन बोयनतोन परिसतलि</string>
+    <string name="dahl">रोालьद दालь</string>
+    <string name="maurice_jarre">मोरिस ज़ारर</string>
+    <string name="bisset">ज़ाकलिन बिससेत</string>
+    <!-- 14 september -->
+    <string name="agrippa">आगरिपपा नेततेसगेयमस्की</string>
+    <string name="lely">पितेर लेलि</string>
+    <string name="cecil">रॉबर्ट सेसिल</string>
+    <string name="dana_gibson">चारलьज़ दाना गिबसोन</string>
+    <string name="neill">सेम निलल</string>
+    <string name="winehouse">एमि उायनहाुस</string>
+    <!-- 15 september -->
+    <string name="marco_polo">मारको पोलो</string>
+    <string name="james_cooper">दज़ेयमस फ़ेनिमोर कुपेर</string>
+    <string name="bugatti">एततोरे बुगातति</string>
+    <string name="christie">आगाता करिसति</string>
+    <string name="jean_renoir">ज़ान रेनुार</string>
+    <string name="tommy_lee_jones">तोममि लि दज़ोनस</string>
+    <string name="oliver_stone">ओलिवेर सतोुन</string>
+    <string name="tom_hardy">तोम हारदि</string>
+    <!-- 16 september -->
+    <string name="kossel">आलьबरेहत कोससेलь</string>
+    <string name="boyd">लुिज़ा बोयद</string>
+    <string name="jellinek">मेरसेदेस एललिनेक</string>
+    <string name="korda">आलेकसानदर कोरदा</string>
+    <string name="bbking">बि बि किनग</string>
+    <string name="rourke">मिककि रुरक</string>
+    <string name="copperfield">देविद कोपपेरफ़िलьद</string>
+    <!-- 17 september -->
+    <string name="riemann">बेरनहारद रिमान</string>
+    <string name="buick">देविद दानबार बь्यूिक</string>
+    <string name="tsiolkovsky">कोनसतानतिन त्सिोलकोवस्की</string>
+    <string name="kesey">केन किज़ि</string>
+    <string name="messner">रायनहोलьद मेससनेर</string>
+    <string name="anastacia">आनासतेयशा</string>
+    <string name="ovechkin">आलेकसानदर ओवेचकिन</string>
+    <!-- 18 september -->
+    <string name="samuel_johnson">सेम्यूेल दज़ोनसोन</string>
+    <string name="foucault">ज़ान बेरनार लेोन फ़ुको</string>
+    <string name="garbo">गरेता गारबो</string>
+    <string name="mcmillan">एदविन माकमिललान</string>
+    <string name="werber">बेरनार वेरबेर</string>
+    <string name="gandolfini">दज़ेयमस गानदोलьफ़िनि</string>
+    <string name="shuttleworth">मारक शाततलवोरत</string>
+    <!-- 19 september -->
+    <string name="pajou">ओग्यूसतेन पाज़ु</string>
+    <string name="golding">उिलь्याम गोलदिनग</string>
+    <string name="irons">दज़ेरेमि आयरोनस</string>
+    <string name="hornby">लेसलि होरनबि</string>
+    <string name="karelin">आलेकसानदर कारेलिन</string>
+    <!-- 20 september -->
+    <string name="moneta">एरनेसतो तेोदोरो मोनेता</string>
+    <string name="dewar">दज़ेयमस दь्यूार</string>
+    <string name="leo_strauss">लेो शतराुस</string>
+    <string name="loren">सोफ़ि लोरेन</string>
+    <string name="george_martin">दज़ोरदज़ मारतिन</string>
+    <!-- 21 september -->
+    <string name="mcadam">दज़ोन माकआदाम</string>
+    <string name="onnes">हेयके कामेरलिनग-ओननेस</string>
+    <string name="wells">गेरबेरत दज़ोरदज़ उेललस</string>
+    <string name="nicolle">शारलь निकोलь</string>
+    <string name="stephen_king">स्टीफन किंग</string>
+    <string name="murray">बिलल म्यूररेय</string>
+    <string name="beigbeder">फ़रेदेरिक बेगबेदेर</string>
+    <!-- 22 september -->
+    <string name="faraday">मायकल फ़ारादेय</string>
+    <string name="george_bentham">दज़ोरदज़ बेनताम</string>
+    <string name="ciurlionis">मिकालो्यूस च्यूरल्योनिस</string>
+    <string name="muni">पोल मुनि</string>
+    <string name="huggins">चारलьज़ बरेनतोन हागगिनस</string>
+    <string name="dean_reed">दिन रिद</string>
+    <!-- 23 september -->
+    <string name="fizeau">आरमान इपपोलित लुि फ़िज़ो</string>
+    <string name="robert_bosch">रोबेरत बोश</string>
+    <string name="orr">दज़ोन बोयद ओरर</string>
+    <string name="coltrane">दज़ोन कोलतरेयन</string>
+    <string name="romy_schneider">रोमि शनायदेर</string>
+    <string name="julio_iglesias">हुलिो इगलेसिास</string>
+    <string name="springsteen">बर्यूस सपरिनगसतिन</string>
+    <!-- 24 september -->
+    <string name="cardano">दज़ेरोलामो कारदानो</string>
+    <string name="walpole">होरास उोलपोल</string>
+    <string name="triolet">एलьज़ा तरिोले</string>
+    <string name="f_s_fitzgerald">फ़रेनसिस सकोतत फ़ित्सदज़ेरालьद</string>
+    <string name="ochoa">सेवेरो ओचोा</string>
+    <string name="brunner">दज़ोन बराननेर</string>
+    <!-- 25 september -->
+    <string name="thomas_morgan">तोमास हानत मोरगान</string>
+    <string name="faulkner">उिलь्याम फ़ोलकनेर</string>
+    <string name="shostakovich">दमितरिय शोसताकोविच</string>
+    <string name="michael_douglas">माइकल डगलस</string>
+    <string name="almodovar">पेदरो आलьमोदोवार</string>
+    <string name="will_smith">उिलल समित</string>
+    <string name="zeta_jones">केतरिन ज़ेता-दज़ोनस</string>
+    <!-- 26 september -->
+    <string name="grew">नेेमि्या गर्यू</string>
+    <string name="joseph_proust">ज़ोज़ेफ़ लुि परुसत</string>
+    <string name="pavlov">इवान पावलोव</string>
+    <string name="hine">लь्यूिस हायन</string>
+    <string name="wallis">बारनस उोललेस</string>
+    <string name="eliot">तोमास सतेरनज़ एलिोत</string>
+    <!-- 27 september -->
+    <string name="bossuet">ज़ाक-बेनिनь बोसस्यूे</string>
+    <string name="deledda">गरात्सि्या देलेददा</string>
+    <string name="larry_wall">लाररि उोलल</string>
+    <string name="welsh">इरविन उेलश</string>
+    <string name="paltrow">गविनेत पेलतरोु</string>
+    <!-- 28 september -->
+    <string name="merimee">परोसपेर मेरिमे</string>
+    <string name="moissan">आनरि मुाससान</string>
+    <string name="finch">पितेर फ़िनच</string>
+    <string name="mastroianni">मारचेललो मासतरो्याननि</string>
+    <string name="bardot">बरिज़ित बारदो</string>
+    <string name="watts">नाोमि उोततस</string>
+    <string name="dita_von_teese">दिता फॉन तिज़</string>
+    <string name="emelianenko">फ़्योदोर एमेलь्यानेनको</string>
+    <!-- 29 september -->
+    <string name="caravaggio">कारावादज़ो</string>
+    <string name="horatio_nelson">गोरात्सिो नेलьसोन</string>
+    <string name="gaskell">एलिज़ाबेत गासकेलल</string>
+    <string name="fermi">एनरिको फ़ेरमि</string>
+    <string name="ostrovsky">निकोलाय ओसतरोवस्की</string>
+    <string name="antonioni">मिकेलानदज़ेलो आनतोनिोनि</string>
+    <!-- 30 september -->
+    <string name="condillac">एतьेन बोननो दे कोनदिलь्याक</string>
+    <string name="wrigley">उिलь्याम रिगलि</string>
+    <string name="perrin">ज़ान बातिसत पेररेन</string>
+    <string name="geiger">हानस विलьगेलьम गेयगेर</string>
+    <string name="kerr">देबोरा केरर</string>
+    <string name="capote">तरुमेन कापोते</string>
+    <string name="bellucci">मोनिका बेललुचचि</string>
+    <string name="cotillard">मारिोन कोतिय्यार</string>
+    <!-- 1 october -->
+    <string name="boeing">उिलь्याम बोिनग</string>
+    <string name="richard_harris">रिचारद हाररिस</string>
+    <string name="andrews">दज़ुलि एनदर्यूस</string>
+    <string name="annaud">ज़ान-ज़ाक आननो</string>
+    <string name="galifianakis">ज़ाक गालिफ़िानाकिस</string>
+    <string name="brie_larson">बरि लारसोन</string>
+    <!-- 2 october -->
+    <string name="ramsay">उिलь्याम रामज़ाय</string>
+    <string name="gandhi">माहातमा गानदि</string>
+    <string name="greene">गरेम गरिन</string>
+    <string name="willy_ley">विललि लेय</string>
+    <string name="karan">दोनना कारान</string>
+    <string name="sting">स्टिंग</string>
+    <!-- 3 october -->
+    <string name="shmelyov">इवान शमेल्योव</string>
+    <string name="yesenin">सेरगेय एसेनिन</string>
+    <string name="aragon">लुि आरागोन</string>
+    <string name="wolfe">तोमास वुलफ़</string>
+    <string name="stefani">गवेन सतेफ़ानि</string>
+    <string name="headey">लिना हिदि</string>
+    <string name="ibrahimovic">ज़लातान इबरागिमोविच</string>
+    <string name="vikander">आलिसि्या विकानदेर</string>
+    <!-- 4 october -->
+    <string name="piranesi">दज़ोवाननि बाततिसता पिरानेज़ि</string>
+    <string name="pottier">एज़ेन पोतьे</string>
+    <string name="boussenard">लुि बुससेनार</string>
+    <string name="sarandon">सь्यूज़ेन सारानदोन</string>
+    <string name="waltz">करिसतोफ़ वालьत्स</string>
+    <string name="silverstone">आलिसि्या सिलьवेरसतोुन</string>
+    <string name="dakota_johnson">दाकोता दज़ोनसोन</string>
+    <!-- 5 october -->
+    <string name="diderot">देनि दिदरो</string>
+    <string name="lumiere">लुि ज़ान ल्यूमьेर</string>
+    <string name="rous">फ़रेनसिस पेयतोन रोुस</string>
+    <string name="kroc">रेय करोक</string>
+    <string name="lemieux">मारिो लेमьे</string>
+    <string name="pearce">गाय पिरस</string>
+    <string name="winslet">केयत उिनसलेत</string>
+    <string name="eisenberg">दज़ेससि आयज़ेनबेरग</string>
+    <!-- 6 october -->
+    <string name="maskelyne">नेविल मासकेलायन</string>
+    <string name="smuglewicz">फ़रानत्सिसक समुगलेविच</string>
+    <string name="westinghouse">दज़ोरदज़ वेसतिनगाुज़</string>
+    <string name="fessenden">रेदज़िनालьद ओबरि फ़ेससेनदेन</string>
+    <string name="corbusier">ले कोरब्यूज़ьे</string>
+    <string name="ernest_walton">एरनेसत उोलतोन</string>
+    <string name="heyerdahl">तुर हेयेरदाल</string>
+    <!-- 7 october -->
+    <string name="niels_bohr">निलьस बोर</string>
+    <string name="alcantara">पाुलिनो आलьकानतारा</string>
+    <string name="keneally">तोमास केनिललि</string>
+    <string name="putin">वलादिमिर पुतिन</string>
+    <string name="braxton">तोनि बरेकसतोन</string>
+    <!-- 8 october -->
+    <string name="geyter">पьेर देगेयतेर</string>
+    <string name="poddubny">इवान पोददुबनिय</string>
+    <string name="tsvetaeva">मारिना त्सवेताेवा</string>
+    <string name="voicu">योन वोयकु</string>
+    <string name="louise_hay">लुिज़ा हेय</string>
+    <string name="weaver">सिगुरनि उिवेर</string>
+    <string name="matt_damon">मेतत देयमोन</string>
+    <!-- 9 october -->
+    <string name="sorbon">रोबेर दे सोरबोन</string>
+    <string name="segner">इोगानन आनदरेास फॉन ज़ेगनेर</string>
+    <string name="saint_saens">कामिलь सेन-सानस</string>
+    <string name="lennon">दज़ोन लेननोन</string>
+    <string name="mcqueen">सतिव माककुिन</string>
+    <!-- 10 october -->
+    <string name="watteau">आनतुान वाततो</string>
+    <string name="cavendish">गेनरि कावेनदिश</string>
+    <string name="verdi">दज़ुज़ेपपे वेरदि</string>
+    <string name="nansen">फ़रितьोफ़ नानसेन</string>
+    <string name="andric">इवो आनदरिच</string>
+    <string name="giacometti">आलьबेरतो दज़ाकोमेतति</string>
+    <string name="pavel_durov">पावेल दुरोव</string>
+    <!-- 11 october -->
+    <string name="olbers">गेनरिह विलьगेलьम ओलьबेरस</string>
+    <string name="berlier">ज़ान-बातिसत बेरलьे</string>
+    <string name="heinz">हेनरी हािंज़</string>
+    <string name="roosevelt">एलेोनोरा रुज़वेलьत</string>
+    <string name="mauriac">फ़रानसुा मोरिाक</string>
+    <!-- 12 october -->
+    <string name="sperry">एलमेर सपेररि</string>
+    <string name="harden">आरतुर गारदेन</string>
+    <string name="horch">आुगुसत होरьह</string>
+    <string name="crowley">आलिसतेर करोुलि</string>
+    <string name="montale">एुदज़ेनिो मोनताले</string>
+    <string name="pavarotti">लुचानो पावारोतति</string>
+    <string name="jackman">हь्यू दज़ेकमान</string>
+    <!-- 13 october -->
+    <string name="tatum">आरत तेयतुम</string>
+    <string name="thatcher">मारगारेत तेतचेर</string>
+    <string name="hunter">रोबेरत हानतेर</string>
+    <string name="simon">पोल सायमोन</string>
+    <string name="cohen">साशा बारोन कोेन</string>
+    <!-- 14 october -->
+    <string name="william_penn">उिलь्याम पेनन</string>
+    <string name="gish">लिललिान गिश</string>
+    <string name="roger_moore">रोदज़ेर मुर</string>
+    <string name="lauren">राल्फ लॉरेन</string>
+    <string name="wasikowska">मिा वासिकोवसका</string>
+    <!-- 15 october -->
+    <string name="torricelli">एवानदज़ेलिसता तोररिचेललि</string>
+    <string name="lermontov">मिहािल लेरमोनतोव</string>
+    <string name="asaph_hall">आसाफ़ होलल</string>
+    <string name="nietzsche">फ़रिदरिह नित्सशे</string>
+    <string name="ilf">इलь्या इलьफ़</string>
+    <string name="puzo">मारिो पь्यूज़ो</string>
+    <!-- 16 october -->
+    <string name="haller">आलьबरेहत फॉन गाललेर</string>
+    <string name="wilde">ओसकार उालьद</string>
+    <string name="oneill">यूदज़िन ओ\'निल</string>
+    <string name="grass">ग्यूनतेर गरासस</string>
+    <string name="paffgen">करिसता पेफ़फ़गेन</string>
+    <string name="robbins">तिम रोबबिनस</string>
+    <!-- 17 october -->
+    <string name="orlov">गरिगोरिय ओरलोव</string>
+    <string name="saint_simon">आनरि सेन-सिमोन</string>
+    <string name="jordan">रोबेरत दज़ोरदान</string>
+    <string name="raikkonen">किमि रायककोनेन</string>
+    <string name="felicity_jones">फ़ेलिसिति दज़ोनस</string>
+    <!-- 18 october -->
+    <string name="schonbein">करिसतिान फ़रिदरिह श्योनबेयन</string>
+    <string name="glumer">कलारा फॉन गल्यूमेर</string>
+    <string name="lodygin">आलेकसानदर लोदिगिन</string>
+    <string name="bergson">आनरि बेरगसोन</string>
+    <string name="chuck_berry">चाक बेररि</string>
+    <string name="george_scott">दज़ोरदज़ केमपबेलल सकोतत</string>
+    <string name="van_damme">ज़ान-कलोद वान दामम</string>
+    <!-- 19 october -->
+    <string name="ficino">मारसिलिो फ़िचिनो</string>
+    <string name="auguste_lumiere">ओग्यूसत लुि मारि निकोल्या ल्यूमьेर</string>
+    <string name="boccioni">उमबेरतो बोचचोनि</string>
+    <string name="gilels">एमिलь गिलेलьस</string>
+    <string name="holyfield">एवानदेर होलिफ़िलद</string>
+    <string name="trey_parker">तरेय पारकेर</string>
+    <!-- 20 october -->
+    <string name="bartholin">तोमास बारतोलिन</string>
+    <string name="wren">करिसतोफ़ेर रेन</string>
+    <string name="rimbaud">आरत्यूर रेमबो</string>
+    <string name="chadwick">दज़ेयमस चेदविक</string>
+    <string name="bernat">एनरिके बेरनात</string>
+    <string name="jelinek">एलьफ़रिदा एलिनेक</string>
+    <!-- 21 october -->
+    <string name="coleridge">सेम्यूेल तेयलोर कोलьरिदज़</string>
+    <string name="nobel">आलьफ़रेद नोबेलь</string>
+    <string name="mikhalkov">निकिता मिहालकोव</string>
+    <string name="carrie_fisher">केररि फ़िशेर</string>
+    <string name="geim">आनदरेय गेयम</string>
+    <string name="kardashian">किम कारदाश्यान</string>
+    <!-- 22 october -->
+    <string name="liszt">फ़ेरेनत्स लिसत</string>
+    <string name="bernhardt">सारा बेरनार</string>
+    <string name="bunin">इवान बुनिन</string>
+    <string name="yashin">लेव याशिन</string>
+    <string name="christopher_lloyd">करिसतोफ़ेर ललोयद</string>
+    <string name="deneuve">कातरिन देन्योव</string>
+    <string name="wenger">आरसेन वेनगेर</string>
+    <!-- 23 october -->
+    <string name="larousse">पьेर लारुसस</string>
+    <string name="lanchester">फ़रेदेरिक उिलь्याम लानचेसतेर</string>
+    <string name="lewis">गिलबेरत नь्यूतोन लь्यूिस</string>
+    <string name="bloch">फ़ेलिकस बलोह</string>
+    <string name="pele">पेले</string>
+    <string name="reynolds">रायान रेयनोलьदस</string>
+    <string name="clarke">एमिलि्या कलारक</string>
+    <!-- 24 october -->
+    <string name="robbia">आनदरेा देलला रोबबिा</string>
+    <string name="leeuwenhoek">आनतोनि वैन लेवेनगुक</string>
+    <string name="wilhelm_weber">विलьगेलьम एदुारद वेबेर</string>
+    <string name="swarovski">दानिेलь सवारोवसकि</string>
+    <string name="raikin">आरकादिय रायकिन</string>
+    <string name="rooney">उेयन रुनि</string>
+    <!-- 25 october -->
+    <string name="galois">एवारिसत गालुा</string>
+    <string name="johann_strauss">इोगानन शतराुस</string>
+    <string name="bizet">ज़ोरज़ बिज़े</string>
+    <string name="picasso">पाबलो पिकाससो</string>
+    <string name="gance">आबेलь गानस</string>
+    <string name="katy_perry">केति पेररि</string>
+    <!-- 26 october -->
+    <string name="scarlatti">दोमेनिको सकारलातति</string>
+    <string name="goldschmidt">मेयर आरोन गोलьदशमिदत</string>
+    <string name="vereshchagin">वासिलिय वेरेश्चागिन</string>
+    <string name="bely">आनदरेय बेलिय</string>
+    <string name="napoleon_hill">नापोलेोन हिलल</string>
+    <!-- 27 october -->
+    <string name="paganini">निककोलो पागानिनि</string>
+    <string name="falk">रोबेरत फ़ालьक</string>
+    <string name="cleese">दज़ोन कलिज़</string>
+    <string name="simon_le_bon">सायमोन ले बोन</string>
+    <string name="vanessa_mae">वानेससा मेय</string>
+    <!-- 28 october -->
+    <string name="edith_head">एदित हेद</string>
+    <string name="waugh">इवलिन वो</string>
+    <string name="garrincha">गाररिनचा</string>
+    <string name="bill_gates">बिलल गेयतस</string>
+    <string name="ramazzotti">एरोस रामाज़ोतति</string>
+    <string name="julia_roberts">दज़ुलि्या रोबेरतस</string>
+    <string name="joaquin_phoenix">होाकिन फ़ेनिकस</string>
+    <!-- 29 october -->
+    <string name="stur">ल्यूदोवित शतुर</string>
+    <string name="ioffe">आबराम इोफ़फ़े</string>
+    <string name="phalle">निकि दे सेन-फ़ाललь</string>
+    <string name="dreyfuss">रिचारद दरेयफ़ुस</string>
+    <string name="ryder">वायनोना रायदेर</string>
+    <!-- 30 october -->
+    <string name="kauffmann">आनगेलिका काुफ़मान</string>
+    <string name="sheridan">रिचारद बरिनसलि शेरिदान</string>
+    <string name="chenier">आनदरे शेनьे</string>
+    <string name="valery">पोलь वालेरि</string>
+    <string name="maradona">दिेगो मारादोना</string>
+    <string name="belleci">सालьवातोरे बेलेचि</string>
+    <!-- 31 october -->
+    <string name="vermeer">यान वेरमेेर</string>
+    <string name="keats">दज़ोन कितस</string>
+    <string name="weierstrass">कारल वेयेरशतरासस</string>
+    <string name="baeyer">आदोलьफ़ बायेर</string>
+    <string name="helmut_newton">हेलьमुत नь्यूतोन</string>
+    <string name="peter_jackson">पीटर जैक्सन</string>
+    <string name="rob_schneider">रोब शनायदेर</string>
+    <!-- 1 november -->
+    <string name="cortona">पьेतरो दा कोरतोना</string>
+    <string name="canova">आनतोनिो कानोवा</string>
+    <string name="grieg">नुरदालь गरिग</string>
+    <string name="flynt">लाररि फ़लिनत</string>
+    <string name="kiedis">एनतोनि किदिस</string>
+    <string name="rai">आयशवारि्या राय</string>
+    <!-- 2 november -->
+    <string name="antoinette">मारि्या-आनतुानेतता</string>
+    <string name="boole">दज़ोरदज़ बुलь</string>
+    <string name="sorel">ज़ोरज़ सोरेलь</string>
+    <string name="visconti">लुकिनो विसकोनति</string>
+    <string name="keith_emerson">कित एमेरसोन</string>
+    <string name="khan">शाहरुह हान</string>
+    <string name="schwimmer">देविद शविममेर</string>
+    <!-- 3 november -->
+    <string name="cellini">बेनवेनुतो चेललिनि</string>
+    <string name="marshak">सामुिल मारशाक</string>
+    <string name="dassler">आदोलьफ़ दाससलेर</string>
+    <string name="gerd_muller">गेरद म्यूललेर</string>
+    <string name="lundgren">दोलьफ़ लुनदगरेन</string>
+    <string name="newell">गेयब नь्यूेलल</string>
+    <!-- 4 november -->
+    <string name="reni">गविदो रेनि</string>
+    <string name="bove">ओसिप बोवे</string>
+    <string name="shakurantala_devi">शाकुनताला देवि</string>
+    <string name="mcconaughey">मेततь्यू माककोनाहि</string>
+    <string name="figo">लुिश फ़िगु</string>
+    <!-- 5 november -->
+    <string name="petrov_vodkin">कुज़ьमा पेतरोव-वोदकिन</string>
+    <string name="leigh">विवьेन लि</string>
+    <string name="dassin">दज़ो दाससेन</string>
+    <string name="patrick">रॉबर्ट पैट्रिक</string>
+    <string name="bryan_adams">बरायान आदामस</string>
+    <string name="swinton">तिलьदा सुिनतोन</string>
+    <!-- 6 november -->
+    <string name="sax">आदोलьफ़ साकस</string>
+    <string name="charles_dow">चारलьज़ दोु</string>
+    <string name="sousa">दज़ोन फ़िलिप सुज़ा</string>
+    <string name="nailsmith">दज़ेयमस नेयसमित</string>
+    <string name="emma_stone">एममा सतोुन</string>
+    <!-- 7 november -->
+    <string name="stukeley">उिलь्याम सतь्यूकलि</string>
+    <string name="james_cook">दज़ेयमस कुक</string>
+    <string name="erkel">फ़ेरेनत्स एरकेलь</string>
+    <string name="casal">हुलिान देलь कासालь</string>
+    <string name="marie_curie">मारि्या सकलोदोवस्काया-क्यूरि</string>
+    <string name="camus">आलьबेर काम्यू</string>
+    <string name="guetta">देविद गेतता</string>
+    <!-- 8 november -->
+    <string name="stoker">बरेम सतोकेर</string>
+    <string name="hausdorff">फ़ेलिकस हाुसदोरफ़</string>
+    <string name="rorschach">गेरमान रोरशाह</string>
+    <string name="mitchell">मारगारेत मितचेलल</string>
+    <string name="barnard">करिसतिान बारनारद</string>
+    <string name="kilby">दज़ेक किलबि</string>
+    <string name="delon">आलेन देलोन</string>
+    <string name="hiddink">गुस हिददिनक</string>
+    <!-- 9 november -->
+    <string name="borden">गेयल बोरदेन</string>
+    <string name="turgenev">इवान तुरगेनेव</string>
+    <string name="gaboriau">एमिलь गाबोरिो</string>
+    <string name="monnet">ज़ान मोनने</string>
+    <string name="sagan">कारल सागान</string>
+    <string name="del_piero">आलेससानदरो देलь पьेरो</string>
+    <!-- 10 november -->
+    <string name="luther">मार्टिन लूथर</string>
+    <string name="hogarth">उिलь्याम होगारत</string>
+    <string name="schiller">फ़रिदरिह शिललेर</string>
+    <string name="innes">रोबेरत तोरबेरन एयतोन इननेस</string>
+    <string name="morricone">एननिो मोररिकोने</string>
+    <string name="brittany_murphy">बरिततानि मेरफ़ि</string>
+    <!-- 11 november -->
+    <string name="dostoyevsky">फ़्योदोर दोसतोेवस्की</string>
+    <string name="maurice_leblanc">मोरिस लेबलान</string>
+    <string name="vonnegut">कुरत वोननेगुत</string>
+    <string name="brugiroux">आनदरे आनतुान बर्यूज़िरु</string>
+    <string name="demi_moore">देमि मुर</string>
+    <string name="dicaprio">लेोनारदो दिकापरिो</string>
+    <!-- 12 november -->
+    <string name="rodin">ओग्यूसत रोदेन</string>
+    <string name="grace_kelly">गरेयस केललि</string>
+    <string name="gurchenko">ल्यूदमिला गुरचेनको</string>
+    <string name="gosling">रायान गोसलिनग</string>
+    <string name="hathaway">एनन हेतेुेय</string>
+    <!-- 13 november -->
+    <string name="montagu">दज़ोन मोनतेग्यू, 4-य गराफ़ सेनदविच</string>
+    <string name="hauy">वालेनतिन गा्यूि</string>
+    <string name="stevenson">रोबेरत लь्यूिस सतिवेनसोन</string>
+    <string name="kokkonen">योनास कोककोनेन</string>
+    <string name="whoopi_goldberg">वुपि गोलदबेरग</string>
+    <string name="gerard_butler">दज़ेरारद बातलेर</string>
+    <!-- 14 november -->
+    <string name="fulton">रोबेरत फ़ुलतोन</string>
+    <string name="bichat">मारि फ़रानसुा कसावьे बिशा</string>
+    <string name="lyell">चारलьज़ लायेलь</string>
+    <string name="monet">कलोद मोने</string>
+    <string name="banting">फ़रेदेरिक बानतिनग</string>
+    <string name="lindgren">आसतरिद लिनदगरेन</string>
+    <!-- 15 november -->
+    <string name="lavater">इोगानन कासपार लाफ़ातेर</string>
+    <string name="chasles">मिशेलь शालь</string>
+    <string name="hauptmann">गेरहारत गाुपतमान</string>
+    <string name="krogh">आवगुसत करोग</string>
+    <string name="kroeger">चेद कर्यूगेर</string>
+    <!-- 16 november -->
+    <string name="kreutzer">रोदोलьफ़ करेयत्सेर</string>
+    <string name="saramago">ज़ोज़े सारामागो</string>
+    <string name="achebe">चिनुा आचेबे</string>
+    <string name="krall">दायाना करोलल</string>
+    <string name="gyllenhaal">मेगगि दज़िललेनहोल</string>
+    <!-- 17 november -->
+    <string name="bronzino">आनьोलो बरोनज़िनो</string>
+    <string name="mobius">आवगुसत फ़ेरदिनानद म्योबिुस</string>
+    <string name="wigner">यूदज़िन विगनेर</string>
+    <string name="honda">सोितिरो होनदा</string>
+    <string name="scorsese">मारतिन सकोरसेज़े</string>
+    <string name="devito">देननि देवितो</string>
+    <string name="marceau">सोफ़ि मारसो</string>
+    <string name="mcadams">रेयचेल माकआदामस</string>
+    <!-- 18 november -->
+    <string name="down">दज़ोन लेनगदोन दाुन</string>
+    <string name="nordenskiold">आदोलьफ़ एरिक नोरदेनश्योलьद</string>
+    <string name="gallup">दज़ोरदज़ गेललाप</string>
+    <string name="issigonis">आलेक इससिगोनिस</string>
+    <string name="ryazanov">एलьदार र्याज़ानोव</string>
+    <string name="owen_wilson">ओुेन उिलसोन</string>
+    <!-- 19 november -->
+    <string name="lomonosov">मिहािल लोमोनोसोव</string>
+    <string name="skoda">एमिलь शकोदा</string>
+    <string name="avenarius">रिहारद आवेनारिुस</string>
+    <string name="drucker">पितेर फ़ेरदिनानद दरुकेर</string>
+    <string name="calvin_klein">केलьविन कल्यायन</string>
+    <string name="ryan">मेग रायान</string>
+    <string name="jodie_foster">दज़ोदि फ़ोसतेर</string>
+    <!-- 20 november -->
+    <string name="guericke">ओततो फॉन गेरिके</string>
+    <string name="lagerlof">सेलьमा लागेरल्योफ़</string>
+    <string name="karl_von_frisch">कारल फॉन फ़रिश</string>
+    <string name="hubble">एदविन हाबबल</string>
+    <string name="osgood">चारलьज़ ओसगुद</string>
+    <!-- 21 november -->
+    <string name="voltaire">वॉल्टेयर</string>
+    <string name="schleiermacher">फ़रिदरिह शलेयेरमाहेर</string>
+    <string name="lewis_morgan">लुईस हेनरी मॉर्गन</string>
+    <string name="makarova">नातालि्या माकारोवा</string>
+    <string name="hawn">गोलदि होुन</string>
+    <string name="bjork">बьोरक</string>
+    <!-- 22 november -->
+    <string name="vladimir_dal">वलादिमिर दालь</string>
+    <string name="thomas_cook">तोमास कुक</string>
+    <string name="gide">आनदरे ज़िद</string>
+    <string name="gaulle">शारलь दे गोललь</string>
+    <string name="pelevin">विकतोर पेलेविन</string>
+    <string name="mikkelsen">मादस मिककेलьसेन</string>
+    <string name="ruffalo">मारक रुफ़फ़ालो</string>
+    <string name="ville_valo">विलले वालो</string>
+    <string name="scarlett_johansson">सकारलेतत योहानससोन</string>
+    <!-- 23 november -->
+    <string name="waals">योहाननेस दिदेरिक वान देर वाालьस</string>
+    <string name="karloff">बोरिस कारलोफ़फ़</string>
+    <string name="moseley">गेनरि मोज़लि</string>
+    <string name="nosov">निकोलाय नोसोव</string>
+    <string name="cyrus">मायलि सायरुस</string>
+    <!-- 24 november -->
+    <string name="spinoza">बेनेदिकत सपिनोज़ा</string>
+    <string name="suvorov">आलेकसानदर सुवोरोव</string>
+    <string name="ellis">उिलь्याम उेबब एललिस</string>
+    <string name="collodi">कारलो कोललोदि</string>
+    <string name="carnegie">देयल कारनेगि</string>
+    <string name="kusturica">एमिर कुसतुरित्सा</string>
+    <string name="heigl">केतरिन हेयगल</string>
+    <!-- 25 november -->
+    <string name="vega">लोपे दे वेगा</string>
+    <string name="sumarokov">आलेकसानदर सुमारोकोव</string>
+    <string name="pirogov">निकोलाय पिरोगोव</string>
+    <string name="benz">कारल बेनत्स</string>
+    <string name="vavilov">निकोलाय वाविलोव</string>
+    <string name="poul_anderson">पोल उिलь्याम आनदेरसोन</string>
+    <!-- 26 november -->
+    <string name="harvard">दज़ोन गारवारद</string>
+    <string name="saussure">फ़ेरदिनानद दे सोसस्यूर</string>
+    <string name="leck">बारत वैन देर लेक</string>
+    <string name="wiener">नोरबेरत विनेर</string>
+    <string name="ionesco">एज़ेन इोनेसको</string>
+    <string name="tina_turner">तिना त्योरनेर</string>
+    <!-- 27 november -->
+    <string name="celsius">आनदेरस त्सेलьसिय</string>
+    <string name="weizmann">हािम वेयत्समान</string>
+    <string name="matsushita">कोनोसुके मात्सुसिता</string>
+    <string name="bruce_lee">ब्रूस ली</string>
+    <string name="mashkov">वलादिमिर माशकोव</string>
+    <!-- 28 november -->
+    <string name="lully">ज़ान-बातिसत ल्यूललि</string>
+    <string name="blake">उिलь्याम बलेयक</string>
+    <string name="cousin">विकतोर कुज़ेन</string>
+    <string name="engels">फ़रिदरिह एनगेलьस</string>
+    <string name="anton_rubinstein">आनतोन रुबिनशतेयन</string>
+    <string name="blok">आलेकसानदर बलोक</string>
+    <string name="zanetti">रोबेरतो दज़ानेतति</string>
+    <string name="galliano">दज़ोन गालь्यानो</string>
+    <!-- 29 november -->
+    <string name="donizetti">गाेतानो दोनित्सेतति</string>
+    <string name="hauff">विलьगेलьम गाुफ़</string>
+    <string name="charcot">ज़ान-मारतेन शारको</string>
+    <string name="john_fleming">दज़ोन आमबरोज़ फ़लेमिनग</string>
+    <string name="giggs">रायान गिगगज़</string>
+    <string name="faris">आनना फ़ेरिस</string>
+    <!-- 30 november -->
+    <string name="swift">दज़ोनातान सविफ़त</string>
+    <string name="twain">मारक तवेन</string>
+    <string name="churchill">उिनसतोन चेरचिललь</string>
+    <string name="ridley_scott">रिदलि सकोतत</string>
+    <string name="idol">बिललि आयदोल</string>
+    <string name="stiller">बेन सतिललेर</string>
+    <!-- 1 december -->
+    <string name="falconet">एतьेन मोरिस फ़ालьकोने</string>
+    <string name="tussaud">मारि्या त्यूससो</string>
+    <string name="lobachevsky">निकोलाय लोबाचेवस्की</string>
+    <string name="zhukov">गेोरगिय ज़ुकोव</string>
+    <string name="allen">वुदि आललेन</string>
+    <string name="escobar">पाबलो एसकोबार</string>
+    <!-- 2 december -->
+    <string name="joseph_bell">दज़ोज़ेफ़ बेलल</string>
+    <string name="seuratl">ज़ोरज़ स्योरा</string>
+    <string name="callas">मारि्या काललास</string>
+    <string name="versace">दज़ाननि वेरसाचे</string>
+    <string name="liu">ल्यूसि लь्यू</string>
+    <string name="furtado">नेललि फ़ुरतादो</string>
+    <string name="spears">बरितनि सपिरस</string>
+    <!-- 3 december -->
+    <string name="hill">रोुलेनद हिलल</string>
+    <string name="rota">निनो रोता</string>
+    <string name="osbourne">ओज़ज़ि ओसबोरन</string>
+    <string name="julianne_moore">दज़ुलिानना मुर</string>
+    <string name="seyfried">आमानदा सायफ़रिद</string>
+    <!-- 4 december -->
+    <string name="chapelain">ज़ान शापलेन</string>
+    <string name="carlyle">तोमास कारलेयलь</string>
+    <string name="adler">रोबेरत आदलेर</string>
+    <string name="bridges">दज़ेफ़फ़ बरिदज़ेस</string>
+    <string name="bubka">सेरगेय बुबका</string>
+    <!-- 5 december -->
+    <string name="tyutchev">फ़्योदोर त्यूतचेव</string>
+    <string name="lang">फ़रित्स लानग</string>
+    <string name="disney">उोलत दिसनेय</string>
+    <string name="heisenberg">वेरनेर गेयज़ेनबेरग</string>
+    <string name="carreras">होसे काररेरास</string>
+    <string name="kaas">पातरिसि्या काास</string>
+    <!-- 6 december -->
+    <string name="nicolas_leblanc">निकोला लेबलान</string>
+    <string name="gay_lussac">ज़ोज़ेफ़ लुि गेय-ल्यूससाक</string>
+    <string name="veqilharxhi">नाुम वेकिलहारदज़ि</string>
+    <string name="bazille">फ़रेदेरिक बाज़िलь</string>
+    <string name="crali">तुललिो करालि</string>
+    <string name="nick_park">निकोलास वुलसतेन पारक</string>
+    <!-- 7 december -->
+    <string name="bernini">दज़ोवाननि लोरेनत्सो बेरनिनि</string>
+    <string name="schwann">तेोदोर शवानन</string>
+    <string name="mascagni">पьेतरो मासकानьि</string>
+    <string name="yosano">आकिको योसानो</string>
+    <string name="waits">तोम उेयतस</string>
+    <string name="emily_browning">एमिलि बराुनिनग</string>
+    <!-- 8 december -->
+    <string name="dholbach">पोलь आनरि गोलьबाह</string>
+    <string name="menzel">आदोलьफ़ फॉन मेनत्सेलь</string>
+    <string name="bjornson">बь्योरनसतьेरने बь्योरनसोन</string>
+    <string name="reynaud">एमिलь रेयनो</string>
+    <string name="melies">ज़ोरज़ मेलьेस</string>
+    <string name="morrison">दज़िम मोररिसोन</string>
+    <string name="basinger">किम बेयसिनगेर</string>
+    <string name="somerhalder">इेन सोमेरहोलदेर</string>
+    <!-- 9 december -->
+    <string name="milton">जॉन मिल्टन</string>
+    <string name="winckelmann">इोगानन इोाहिम विनकेलьमान</string>
+    <string name="scheele">कारल विलьगेलьम शेेले</string>
+    <string name="berthollet">कलोद लुि बेरतोलले</string>
+    <string name="grace_hopper">गरेयस होपपेर</string>
+    <string name="dench">दज़ुदि देनच</string>
+    <string name="malkovich">दज़ोन मालकोविच</string>
+    <!-- 10 december -->
+    <string name="lovelace">आदा लावलेयस</string>
+    <string name="nekrasov">निकोलाय नेकरासोव</string>
+    <string name="sachs">नेललि ज़ाकस</string>
+    <string name="tarasov">आनातोलिय तारासोव</string>
+    <string name="michael_duncan">मायकल कलारक दुनकान</string>
+    <string name="branagh">केननेत बराना</string>
+    <string name="molko">बरायान मोलको</string>
+    <!-- 11 december -->
+    <string name="berlioz">गेकतोर बेरलिोज़</string>
+    <string name="musset">आलьफ़रेद दे म्यूससे</string>
+    <string name="koch">रोबेरत कोह</string>
+    <string name="born">माकस बोरन</string>
+    <string name="gardel">कारलोस गारदेलь</string>
+    <string name="marais">ज़ान मारे</string>
+    <!-- 12 december -->
+    <string name="karamzin">निकोलाय कारामज़िन</string>
+    <string name="serebriakova">ज़िनािदा सेरेबर्याकोवा</string>
+    <string name="ozu">यासुदज़िरो ओदज़ु</string>
+    <string name="sinatra">फ़रेनक सिनातरा</string>
+    <string name="noyce">रोबेरत नोयस</string>
+    <string name="konyukhov">फ़्योदोर कोन्यूहोव</string>
+    <!-- 13 december -->
+    <string name="gozzi">कारलो गोत्सत्सि</string>
+    <string name="heine">गेनरिह गेयने</string>
+    <string name="werner_siemens">वेरनेर फॉन सिमेनस</string>
+    <string name="birkeland">करिसतिान बिरकेलानद</string>
+    <string name="buscemi">सतिव बुशेमि</string>
+    <string name="foxx">दज़ेयमि फ़ोकस</string>
+    <string name="amy_lee">एमि लि</string>
+    <string name="taylor_swift">तेयलोर सविफ़त</string>
+    <!-- 14 december -->
+    <string name="nostradamus">नोसतरादामुस</string>
+    <string name="brahe">तिहो बरागे</string>
+    <string name="ueshiba">मोरिहेय उेसिबा</string>
+    <string name="basov">निकोलाय बासोव</string>
+    <string name="kapoor">रादज़ कापुर</string>
+    <!-- 15 december -->
+    <string name="carey">गेनरि चारलьज़ केरि</string>
+    <string name="bolyai">यानोश बोय्याि</string>
+    <string name="eiffel">ग्यूसताव एयफ़ेलь</string>
+    <string name="becquerel">आनतुान आनरि बेककेरेलь</string>
+    <string name="zamenhof">ल्यूदविक लाज़ारь ज़ामेनगोफ़</string>
+    <string name="getty">पोल गेतति</string>
+    <!-- 16 december -->
+    <string name="austen">दज़ेयन ओसतिन</string>
+    <string name="walras">लेोन वालьरास</string>
+    <string name="bergmann">एरनसत फॉन बेरगमानन</string>
+    <string name="kandinsky">वासिलिय कानदिनस्की</string>
+    <string name="linder">माकस लिनदेर</string>
+    <string name="arthur_clarke">आरतुर चारलьज़ कलारक</string>
+    <string name="paul_van_dyk">पोल वैन दायक</string>
+    <!-- 17 december -->
+    <string name="cimarosa">दोमेनिको चिमारोज़ा</string>
+    <string name="beethoven">ल्यूदविग वैन बेतहोवेन</string>
+    <string name="davy">गेमफ़रि देवि</string>
+    <string name="ganelin">व्याचेसलाव गानेलिन</string>
+    <string name="darryl_way">देररिल उेय</string>
+    <string name="jovovich">मिलला योवोविच</string>
+    <!-- 18 december -->
+    <string name="polhem">करिसतोफ़ेर पोलьहेम</string>
+    <string name="joseph_thomson">दज़ोज़ेफ़ दज़ोन तोमसोन</string>
+    <string name="stalin">इोसिफ़ सतालिन</string>
+    <string name="spielberg">सतिवेन सपिलबेरग</string>
+    <string name="liotta">रेय लिोतता</string>
+    <string name="brad_pitt">बरेद पितत</string>
+    <string name="holmes">केति होलमस</string>
+    <string name="aguilera">करिसतिना आगिलेरा</string>
+    <!-- 19 december -->
+    <string name="michelson">आलьबेरत आबराहाम मायकेलьसोन</string>
+    <string name="joze_lima">होसे लेसामा लिमा</string>
+    <string name="piaf">एदित पिाफ़</string>
+    <string name="schweiger">तिलь शवायगेर</string>
+    <string name="milano">आलिससा मिलानो</string>
+    <string name="jake_gyllenhaal">दज़ेयक दज़िललेनहोल</string>
+    <!-- 20 december -->
+    <string name="heyrovsky">यारोसलाव गेयरोवस्की</string>
+    <string name="balandin">आलेकसेय बालानदिन</string>
+    <string name="graaff">रोबेरत वान दे गरााफ़</string>
+    <string name="bohm">देविद बोम</string>
+    <string name="uri_geller">उरि गेललेर</string>
+    <string name="jonah_hill">दज़ोना हिलल</string>
+    <!-- 21 december -->
+    <string name="robert_brown">रोबेरत बरोुन</string>
+    <string name="hermann_muller">गेरमान दज़ोज़ेफ़ म्योललेर</string>
+    <string name="boll">गेनरिह तेोदोर ब्योललь</string>
+    <string name="monterroso">आुगुसतो मोनतेररोसो</string>
+    <string name="jane_fonda">दज़ेयन फ़ोनदा</string>
+    <string name="zappa">फ़रेनक ज़ापपा</string>
+    <string name="samuel_jackson">सेम्यूेल ल. दज़ेकसोन</string>
+    <!-- 22 december  -->
+    <string name="liotard">ज़ान एतьेन लिोतार</string>
+    <string name="fabre">ज़ान आनरि फ़ाबर</string>
+    <string name="puccini">दज़ाकोमो पुचचिनि</string>
+    <string name="elizondo">गेकतोर एलिज़ोनदो</string>
+    <string name="fiennes">रेयफ़ फ़ायनस</string>
+    <string name="paradis">वानेससा पारादि</string>
+    <!-- 23 december -->
+    <string name="champollion">ज़ान-फ़रानसुा शामपोलьोन</string>
+    <string name="bryullov">कारल बर्यूललोव</string>
+    <string name="dino_risi">दिनो रिज़ि</string>
+    <string name="baker">चेत बेयकेर</string>
+    <string name="bosque">विसेनते देलь बोसके</string>
+    <string name="bruni">कारला बरुनि</string>
+    <!-- 24 december -->
+    <string name="joule">दज़ेयमस दज़ोुलь</string>
+    <string name="howard_hughes">गोवारद हь्यूज़</string>
+    <string name="chase">दज़ेयमस हेदलि चेयज़</string>
+    <string name="gardner">आवा गारदनेर</string>
+    <string name="ricky_martin">रिची मार्टिन</string>
+    <string name="stephenie_meyer">सतेफ़ानि मायेर</string>
+    <!-- 25 december -->
+    <string name="chevrolet">लुि शेवरोले</string>
+    <string name="rosenzweig">फ़रानत्स रोज़ेनत्सवेयग</string>
+    <string name="hilton">कोनराद हिलतोन</string>
+    <string name="bogart">हामफ़रि बोगारत</string>
+    <string name="castaneda">कारलोस कासतानेदा</string>
+    <string name="lennox">एननि लेननोकस</string>
+    <string name="buuren">आरमिन वैन ब्यूरेन</string>
+    <!-- 26 december -->
+    <string name="dinglinger">इोगानन मेलьहिोर दिनगलिनगेर</string>
+    <string name="babbage">चारलьज़ बेबबिदज़</string>
+    <string name="henry_miller">गेनरि मिललेर</string>
+    <string name="zedong">माो त्सज़ेदुन</string>
+    <string name="ulrich">लारस उलьरिह</string>
+    <string name="jared_leto">दज़ारेद लेतो</string>
+    <!-- 27 december -->
+    <string name="kepler">इोगानन केपलेर</string>
+    <string name="cayley">दज़ोरदज़ केयलि</string>
+    <string name="pasteur">लुि पासतेर</string>
+    <string name="tretyakov">पावेल तरेतь्याकोव</string>
+    <string name="dietrich">मारलेन दितरिह</string>
+    <string name="depardieu">ज़ेरार देपारदьे</string>
+    <!-- 28 december -->
+    <string name="eddington">आरतुर सतेनलि एददिनगतोन</string>
+    <string name="murnau">फ़रिदरिह विलьगेलьम मुरनाु</string>
+    <string name="john_neumann">दज़ोन फॉन नेयमान</string>
+    <string name="denzel_washington">देनज़ेल वाशिनगतोन</string>
+    <string name="torvalds">लिनुस तोरवालьदस</string>
+    <string name="sienna_miller">सिेनना मिललेर</string>
+    <!-- 29 december -->
+    <string name="pompadour">मारकिज़ा दे पोमपादुर</string>
+    <string name="siqueiros">होसे दाविद आलьफ़ारो सिकेयरोस</string>
+    <string name="voight">दज़ोन वोयत</string>
+    <string name="dexter_holland">देकसतेर होललानद</string>
+    <string name="jude_law">दज़ुद लोु</string>
+    <!-- 30 december -->
+    <string name="jablonskis">योनास याबलोनसकिस</string>
+    <string name="kipling">रेदь्यारद किपलिनग</string>
+    <string name="patti_smith">पातति समित</string>
+    <string name="jay_kay">दज़ेय केय</string>
+    <string name="tiger_woods">तायगेर वुदस</string>
+    <string name="lebron_james">लेब्रोन जेम्स</string>
+    <!-- 31 december -->
+    <string name="boldini">दज़ोवाननि बोलьदिनि</string>
+    <string name="matisse">आनरि मातिसस</string>
+    <string name="hopkins">एनतोनि होपकिनस</string>
+    <string name="ferguson">आलेकस फ़ेरग्यूसोन</string>
+    <string name="kingsley">बेन किनगसलि</string>
+    <string name="willis">कोनी विलीस</string>
+    <string name="val_kilmer">वेल किलमेर</string>
+</resources>

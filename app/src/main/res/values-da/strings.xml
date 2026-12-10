@@ -91,12 +91,6 @@
     <string name="aquarius">Vandmanden</string>
     <string name="pisces">Fiskene</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Deaktiver batterioptimering for appen</string>
-    <string name="optimization_description">For at appen kan fungere korrekt, skal du åbne Indstillinger og lade Birdays køre i baggrunden uden begrænsninger</string>
-    <string name="do_not_show_again">Vis ikke igen</string>
-    <string name="disable_button">Deaktiver</string>
-
     <!-- Notifications -->
     <string name="notifications">Notifikationer</string>
     <string name="allow_notification">Tillad notifikationer om kommende fødselsdage</string>

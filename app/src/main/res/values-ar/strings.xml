@@ -91,12 +91,6 @@
     <string name="aquarius">الدلو</string>
     <string name="pisces">الحوت</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">إيقاف تحسين البطارية</string>
-    <string name="optimization_description">ليعمل التطبيق بسلاسة، افتح الإعدادات واسمح لـ Birdays بالعمل في الخلفية دون قيود</string>
-    <string name="do_not_show_again">عدم الإظهار مرة أخرى</string>
-    <string name="disable_button">إيقاف</string>
-
     <!-- Notifications -->
     <string name="notifications">الإشعارات</string>
     <string name="allow_notification">إرسال إشعارات بأعياد الميلاد القادمة</string>

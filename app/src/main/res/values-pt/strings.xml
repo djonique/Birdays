@@ -91,12 +91,6 @@
     <string name="aquarius">Aquário</string>
     <string name="pisces">Peixes</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Desativar otimização de bateria para o Birdays</string>
-    <string name="optimization_description">Abra as Configurações e permita a execução em segundo plano sem restrições para que os lembretes funcionem bem</string>
-    <string name="do_not_show_again">Não mostrar de novo</string>
-    <string name="disable_button">Desativar</string>
-
     <!-- Notifications -->
     <string name="notifications">Notificações</string>
     <string name="allow_notification">Enviar notificações de próximos aniversários</string>

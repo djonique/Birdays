@@ -91,12 +91,6 @@
     <string name="aquarius">Aquarius</string>
     <string name="pisces">Pisces</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">I-off ang battery optimization para sa Birdays</string>
-    <string name="optimization_description">Para gumana nang maayos ang mga paalala, buksan ang Mga setting at hayaang tumakbo ang app sa background nang walang limitasyon</string>
-    <string name="do_not_show_again">Huwag nang ipakita ulit</string>
-    <string name="disable_button">I-off</string>
-
     <!-- Notifications -->
     <string name="notifications">Mga notification</string>
     <string name="allow_notification">Magpadala ng notification para sa mga paparating na kaarawan</string>

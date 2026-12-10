@@ -91,12 +91,6 @@
     <string name="aquarius">水瓶座</string>
     <string name="pisces">雙魚座</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">停用 Birdays 的電池最佳化</string>
-    <string name="optimization_description">開啟「設定」並允許不受限制在背景執行，確保提醒準時送達</string>
-    <string name="do_not_show_again">不再顯示</string>
-    <string name="disable_button">停用</string>
-
     <!-- Notifications -->
     <string name="notifications">通知</string>
     <string name="allow_notification">傳送即將到來的生日通知</string>

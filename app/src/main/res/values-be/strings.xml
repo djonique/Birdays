@@ -91,12 +91,6 @@
     <string name="aquarius">Вадаліў</string>
     <string name="pisces">Рыбы</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Адключыць аптымізацыю батарэі</string>
-    <string name="optimization_description">Каб напаміны працавалі без збояў, адкрыйце налады і дазвольце Birdays працаваць у фоне без абмежаванняў</string>
-    <string name="do_not_show_again">Больш не паказваць</string>
-    <string name="disable_button">Адключыць</string>
-
     <!-- Notifications -->
     <string name="notifications">Апавяшчэнні</string>
     <string name="allow_notification">Дасылаць апавяшчэнні пра надыходзячыя дні нараджэння</string>

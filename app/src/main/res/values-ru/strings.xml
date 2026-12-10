@@ -91,12 +91,6 @@
     <string name="aquarius">Водолей</string>
     <string name="pisces">Рыбы</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Отключить оптимизацию батареи</string>
-    <string name="optimization_description">Чтобы напоминания работали без сбоев, откройте настройки и разрешите Birdays работать в фоне без ограничений</string>
-    <string name="do_not_show_again">Больше не показывать</string>
-    <string name="disable_button">Отключить</string>
-
     <!-- Notifications -->
     <string name="notifications">Уведомления</string>
     <string name="allow_notification">Присылать уведомления о предстоящих днях рождения</string>

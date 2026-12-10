@@ -91,12 +91,6 @@
     <string name="aquarius">Acquario</string>
     <string name="pisces">Pesci</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Disattiva l\'ottimizzazione della batteria per Birdays</string>
-    <string name="optimization_description">Per far funzionare bene i promemoria, apri le Impostazioni e consenti l\'esecuzione in background senza limiti</string>
-    <string name="do_not_show_again">Non mostrare più</string>
-    <string name="disable_button">Disattiva</string>
-
     <!-- Notifications -->
     <string name="notifications">Notifiche</string>
     <string name="allow_notification">Ricevi notifiche per i compleanni in arrivo</string>

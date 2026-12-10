@@ -91,12 +91,6 @@
     <string name="aquarius">물병자리</string>
     <string name="pisces">물고기자리</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Birdays의 배터리 최적화 끄기</string>
-    <string name="optimization_description">알림이 제대로 울리도록 설정에서 백그라운드 실행 제한을 해제해 주세요</string>
-    <string name="do_not_show_again">다시 보지 않기</string>
-    <string name="disable_button">끄기</string>
-
     <!-- Notifications -->
     <string name="notifications">알림</string>
     <string name="allow_notification">다가오는 생일 알림 받기</string>

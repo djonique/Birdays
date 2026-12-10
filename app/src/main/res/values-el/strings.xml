@@ -91,12 +91,6 @@
     <string name="aquarius">Υδροχόος</string>
     <string name="pisces">Ιχθύες</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Απενεργοποιήστε τη βελτιστοποίηση μπαταρίας για το Birdays</string>
-    <string name="optimization_description">Για να έρχονται σωστά οι υπενθυμίσεις, ανοίξτε τις Ρυθμίσεις και επιτρέψτε τη λειτουργία στο παρασκήνιο χωρίς περιορισμούς</string>
-    <string name="do_not_show_again">Να μην εμφανιστεί ξανά</string>
-    <string name="disable_button">Απενεργοποίηση</string>
-
     <!-- Notifications -->
     <string name="notifications">Ειδοποιήσεις</string>
     <string name="allow_notification">Ειδοποιήσεις για επερχόμενα γενέθλια</string>

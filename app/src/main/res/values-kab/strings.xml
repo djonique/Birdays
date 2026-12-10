@@ -91,12 +91,6 @@
     <string name="aquarius">Aga</string>
     <string name="pisces">Iselman</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Sens aseggam n tbatri i Birdays</string>
-    <string name="optimization_description">Akken ad leḥḥun yismektiyen akken ilaq, ldi Iɣewwaṛen syen sireg asnas ad yeddu deg ugilal war tilisa</string>
-    <string name="do_not_show_again">Ur d-skan ara tikelt nniḍen</string>
-    <string name="disable_button">Sens</string>
-
     <!-- Notifications -->
     <string name="notifications">Ilɣa</string>
     <string name="allow_notification">Azen ilɣa i yimulliyen i d-iteddun</string>

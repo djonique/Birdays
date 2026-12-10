@@ -91,12 +91,6 @@
     <string name="aquarius">Kova</string>
     <string name="pisces">Balık</string>
 
-    <!-- SettingsActivity -->
-    <string name="optimization_enabled">Birdays için pil optimizasyonunu kapat</string>
-    <string name="optimization_description">Bildirimlerin sorunsuz çalışması için Ayarlar\'ı açıp arka planda kısıtlamasız çalışmaya izin verin</string>
-    <string name="do_not_show_again">Bir daha gösterme</string>
-    <string name="disable_button">Kapat</string>
-
     <!-- Notifications -->
     <string name="notifications">Bildirimler</string>
     <string name="allow_notification">Yaklaşan doğum günleri için bildirim gönder</string>
