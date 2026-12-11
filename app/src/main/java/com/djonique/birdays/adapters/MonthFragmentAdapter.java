@@ -20,7 +20,6 @@ import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.annotation.NonNull;
-import androidx.cardview.widget.CardView;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
@@ -31,6 +30,7 @@ import com.djonique.birdays.ad.NativeAdHelper;
 import com.djonique.birdays.models.Person;
 import com.djonique.birdays.utils.Constants;
 import com.djonique.birdays.utils.Utils;
+import com.google.android.material.card.MaterialCardView;
 import com.yandex.mobile.ads.nativeads.NativeAd;
 import com.yandex.mobile.ads.nativeads.NativeAdView;
 import com.yandex.mobile.ads.nativeads.NativeAdViewBinder;
@@ -275,7 +275,7 @@ public class MonthFragmentAdapter extends RecyclerView.Adapter<RecyclerView.View
         button.setClickable(false);
     }
 
-    private void changeCardViewBackgroundColor(long date, CardView cardView, TextView textView) {
+    private void changeCardViewBackgroundColor(long date, MaterialCardView cardView, TextView textView) {
         String daysLeft = Utils.daysLeft(context, date);
         if (Utils.isBirthdayPassed(date)) {
             textView.setVisibility(View.GONE);
@@ -295,7 +295,7 @@ public class MonthFragmentAdapter extends RecyclerView.Adapter<RecyclerView.View
     }
 
     static class CardViewHolder extends RecyclerView.ViewHolder {
-        final CardView cardView;
+        final MaterialCardView cardView;
         final RelativeLayout relativeLayout;
         final TextView tvName;
         final TextView tvDate;

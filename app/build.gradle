@@ -31,26 +31,21 @@ def hasReleaseSigning = releaseStoreFile != null
         && keystoreProperties.containsKey('keyAlias')
         && keystoreProperties.containsKey('keyPassword')
 
-def getProp(Properties props, String key, String defaultValue) {
-    return props.containsKey(key) ? props[key] : defaultValue
-}
-
-def getAdUnitId(Properties props, String key, String defaultValue) {
-    // Ad unit ids belong to the developer's local setup, not to the signing config. Prefer
-    // local.properties (already git-ignored) and keep keystore.properties as a fallback so
-    // existing checkouts keep working. A -P<key>=... property wins for a single build, which is
-    // handy for trying the production ad units in a debug build.
-    def value
-    if (project.hasProperty(key)) {
-        value = project.property(key).toString()
-    } else if (localProperties.containsKey(key)) {
-        value = localProperties[key]
-    } else if (props.containsKey(key)) {
-        value = props[key]
-    } else {
-        value = defaultValue
-    }
-    return value.replace('"', '')
+// Single source of truth for resolving an ad unit id. Ad unit ids belong to the developer's
+// local setup, not to the signing config: a -P<key>=... property wins for a single build (handy
+// for trying production ad units in a debug build), then local.properties (already git-ignored),
+// then keystore.properties as a fallback so existing checkouts keep working, then the default.
+// Values are normalized here (quotes stripped, trimmed) so a stray space or quote in
+// local.properties cannot leak into BuildConfig.
+def resolveAdUnitId(Properties props, String key, String defaultValue) {
+    def rawValue = project.hasProperty(key)
+            ? project.property(key)
+            : localProperties.containsKey(key)
+            ? localProperties[key]
+            : props.containsKey(key)
+            ? props[key]
+            : null
+    return rawValue == null ? defaultValue : rawValue.toString().replace('"', '').trim()
 }
 
 // The check below is only meaningful when a release variant is actually requested. Gradle always
@@ -67,15 +62,7 @@ def releaseVariantRequested = gradle.startParameter.taskNames.any {
  * loaded above.</p>
  */
 def requireReleaseAdId = { String key ->
-    def rawValue
-    if (project.hasProperty(key)) {
-        rawValue = project.property(key)
-    } else if (localProperties.containsKey(key)) {
-        rawValue = localProperties[key]
-    } else if (keystoreProperties.containsKey(key)) {
-        rawValue = keystoreProperties[key]
-    }
-    def value = rawValue == null ? '' : rawValue.toString().replace('"', '').trim()
+    def value = resolveAdUnitId(keystoreProperties, key, '')
     if (value.isEmpty() || value.startsWith('demo-')) {
         throw new GradleException("Birdays: release ad unit id '" + key + "' is missing or still "
                 + "a demo id. Set it in local.properties (or keystore.properties) before "
@@ -92,8 +79,8 @@ android {
         applicationId = "com.djonique.birdays"
         minSdk = 26
         targetSdk = 36
-        versionCode 29
-        versionName "2.0.9"
+        versionCode = 29
+        versionName = "2.0.9"
         vectorDrawables.useSupportLibrary = true
         resValue "string", "version_name", versionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -106,10 +93,10 @@ android {
     signingConfigs {
         release {
             if (hasReleaseSigning) {
-                storeFile releaseStoreFile
-                storePassword keystoreProperties['storePassword']
-                keyAlias keystoreProperties['keyAlias']
-                keyPassword keystoreProperties['keyPassword']
+                storeFile = releaseStoreFile
+                storePassword = keystoreProperties['storePassword']
+                keyAlias = keystoreProperties['keyAlias']
+                keyPassword = keystoreProperties['keyPassword']
             }
         }
     }
@@ -117,12 +104,12 @@ android {
     buildTypes {
         debug {
             minifyEnabled = false
-            buildConfigField "String", "REWARDED_AD_UNIT_ID", "\"${getAdUnitId(keystoreProperties, 'YandexRewardedAdUnitIdDebug', 'demo-rewarded-yandex')}\""
-            buildConfigField "String", "NATIVE_AD_UNIT_ID", "\"${getAdUnitId(keystoreProperties, 'YandexNativeAdUnitIdDebug', 'demo-native-content-yandex')}\""
+            buildConfigField "String", "REWARDED_AD_UNIT_ID", "\"${resolveAdUnitId(keystoreProperties, 'YandexRewardedAdUnitIdDebug', 'demo-rewarded-yandex')}\""
+            buildConfigField "String", "NATIVE_AD_UNIT_ID", "\"${resolveAdUnitId(keystoreProperties, 'YandexNativeAdUnitIdDebug', 'demo-native-content-yandex')}\""
         }
         release {
             if (hasReleaseSigning) {
-                signingConfig signingConfigs.release
+                signingConfig = signingConfigs.release
             } else if (releaseVariantRequested
                     && !project.hasProperty('birdaysAllowUnsignedRelease')) {
                 throw new GradleException("Birdays: release signing is not configured "
@@ -139,16 +126,16 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
 
             ndk {
-                debugSymbolLevel 'FULL'
+                debugSymbolLevel = 'FULL'
             }
 
             // Release builds require real ad unit ids; debug keeps the demo fallback above.
             def rewardedAdId = releaseVariantRequested
                     ? requireReleaseAdId('YandexRewardedAdUnitIdRelease')
-                    : getAdUnitId(keystoreProperties, 'YandexRewardedAdUnitIdRelease', 'demo-rewarded-yandex')
+                    : resolveAdUnitId(keystoreProperties, 'YandexRewardedAdUnitIdRelease', 'demo-rewarded-yandex')
             def nativeAdId = releaseVariantRequested
                     ? requireReleaseAdId('YandexNativeAdUnitIdRelease')
-                    : getAdUnitId(keystoreProperties, 'YandexNativeAdUnitIdRelease', 'demo-native-content-yandex')
+                    : resolveAdUnitId(keystoreProperties, 'YandexNativeAdUnitIdRelease', 'demo-native-content-yandex')
 
             buildConfigField "String", "REWARDED_AD_UNIT_ID", "\"${rewardedAdId}\""
             buildConfigField "String", "NATIVE_AD_UNIT_ID", "\"${nativeAdId}\""
@@ -161,25 +148,19 @@ android {
     }
 
     packaging {
-        resources {
-            excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE', 'META-INF/LICENSE.txt', 'META-INF/NOTICE', 'META-INF/NOTICE.txt', 'META-INF/INDEX.LIST']
-        }
+        resources.excludes += ['META-INF/DEPENDENCIES', 'META-INF/LICENSE', 'META-INF/LICENSE.txt', 'META-INF/NOTICE', 'META-INF/NOTICE.txt', 'META-INF/INDEX.LIST']
     }
 }
 
 dependencies {
-    implementation fileTree(include: ['*.jar'], dir: 'libs')
-
     // AndroidX
     implementation 'androidx.appcompat:appcompat:1.8.0'
     implementation 'com.google.android.material:material:1.12.0'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
-    implementation 'androidx.cardview:cardview:1.0.0'
-    implementation 'androidx.vectordrawable:vectordrawable:1.2.0'
     implementation 'androidx.preference:preference:1.2.1'
 
     // Ads
-    implementation 'com.yandex.android:mobileads:8.7.0'
+    implementation 'com.yandex.android:mobileads:8.8.0'
 
     // Google Sign-In & Drive API & Play Review
     implementation 'com.google.android.gms:play-services-auth:21.2.0'

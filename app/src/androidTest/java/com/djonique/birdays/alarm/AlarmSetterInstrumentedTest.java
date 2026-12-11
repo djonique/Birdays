@@ -47,7 +47,7 @@ public class AlarmSetterInstrumentedTest {
         birthday.add(Calendar.DAY_OF_YEAR, 10);
         person = new Person("Birdays alarm test", birthday.getTimeInMillis(), false, "", "");
 
-        try (DbHelper dbHelper = new DbHelper(context)) {
+        try (DbHelper dbHelper = DbHelper.getInstance(context)) {
             dbHelper.addRecord(person);
         }
     }
@@ -55,7 +55,7 @@ public class AlarmSetterInstrumentedTest {
     @After
     public void tearDown() {
         if (person == null) return;
-        try (DbHelper dbHelper = new DbHelper(context)) {
+        try (DbHelper dbHelper = DbHelper.getInstance(context)) {
             dbHelper.removeRecord(person.getTimeStamp());
         }
         new AlarmHelper(context).removeAlarms(person.getTimeStamp());

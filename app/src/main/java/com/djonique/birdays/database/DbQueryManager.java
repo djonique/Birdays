@@ -17,15 +17,19 @@ import java.util.List;
 
 public class DbQueryManager {
 
-    private final SQLiteDatabase database;
+    private final DbHelper dbHelper;
 
-    DbQueryManager(SQLiteDatabase database) {
-        this.database = database;
+    DbQueryManager(DbHelper dbHelper) {
+        this.dbHelper = dbHelper;
+    }
+
+    private SQLiteDatabase getDatabase() {
+        return dbHelper.getWritableDatabase();
     }
 
     public Person getPerson(long timeStamp) {
         Person foundPerson = null;
-        try (Cursor cursor = database.query(DbHelper.DB_PERSONS, null, DbHelper.SELECTION_TIME_STAMP,
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_PERSONS, null, DbHelper.SELECTION_TIME_STAMP,
                 new String[]{Long.toString(timeStamp)}, null, null, null)) {
             if (cursor.moveToFirst()) {
                 String name = getName(cursor);
@@ -42,7 +46,7 @@ public class DbQueryManager {
 
     public List<Person> getPersons() {
         List<Person> personList = new ArrayList<>();
-        try (Cursor cursor = database.query(DbHelper.DB_PERSONS, null, null, null, null, null, null)) {
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_PERSONS, null, null, null, null, null, null)) {
             if (cursor.moveToFirst()) {
                 do {
                     String name = getName(cursor);
@@ -61,7 +65,7 @@ public class DbQueryManager {
 
     public List<Person> getSearchPerson(String selection, String[] selectionArgs, String orderBy) {
         List<Person> personList = new ArrayList<>();
-        try (Cursor cursor = database.query(DbHelper.DB_PERSONS, null, selection, selectionArgs, null, null, orderBy)) {
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_PERSONS, null, selection, selectionArgs, null, null, orderBy)) {
             if (cursor.moveToFirst()) {
                 do {
                     String name = getName(cursor);
@@ -80,7 +84,7 @@ public class DbQueryManager {
 
     public List<Person> getThisMonthPersons() {
         List<Person> personList = new ArrayList<>();
-        try (Cursor cursor = database.query(DbHelper.DB_PERSONS, null, null, null, null, null, null)) {
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_PERSONS, null, null, null, null, null, null)) {
             if (cursor.moveToFirst()) {
                 do {
                     String name = getName(cursor);
@@ -101,7 +105,7 @@ public class DbQueryManager {
 
     public List<Person> getSearchMonthPerson(String selection, String[] selectionArgs, String orderBy) {
         List<Person> personList = new ArrayList<>();
-        try (Cursor cursor = database.query(DbHelper.DB_PERSONS, null, selection, selectionArgs, null, null, orderBy)) {
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_PERSONS, null, selection, selectionArgs, null, null, orderBy)) {
             if (cursor.moveToFirst()) {
                 do {
                     String name = getName(cursor);
@@ -122,7 +126,7 @@ public class DbQueryManager {
 
     public List<Person> getFamousBornThisDay(long dayOfBirthday) {
         List<Person> personList = new ArrayList<>();
-        try (Cursor cursor = database.query(DbHelper.DB_FAMOUS, null, null, null, null, null, null)) {
+        try (Cursor cursor = getDatabase().query(DbHelper.DB_FAMOUS, null, null, null, null, null, null)) {
             if (cursor.moveToFirst()) {
                 do {
                     String name = getName(cursor);

@@ -219,7 +219,7 @@ public class DbHelper extends SQLiteOpenHelper implements AutoCloseable {
 
     public synchronized DbQueryManager query() {
         if (dbQueryManager == null) {
-            dbQueryManager = new DbQueryManager(getWritableDatabase());
+            dbQueryManager = new DbQueryManager(this);
         }
         return dbQueryManager;
     }
