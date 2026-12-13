@@ -70,6 +70,11 @@
             android:name="com.google.firebase.messaging.default_notification_icon"
             android:resource="@drawable/ic_notification" />
 
+        <!-- Google Mobile Ads Application ID (for mediation) -->
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="ca-app-pub-7412758971890594~7325118252" />
+
         <!-- MainActivity -->
         <activity
             android:name=".activities.MainActivity"

@@ -110,7 +110,7 @@ public class WidgetViewsFactory implements RemoteViewsService.RemoteViewsFactory
             String displayedAge = PreferenceManager.getDefaultSharedPreferences(context)
                     .getString(Constants.DISPLAYED_AGE_KEY, "0");
             int age = (displayedAge.equals("0") ? Utils.getCurrentAge(date) : Utils.getFutureAge(date));
-            view.setTextViewText(R.id.textview_widget_age, String.valueOf(age));
+            view.setTextViewText(R.id.textview_widget_age, String.format(Utils.getAppLocale(context), "%d", age));
         } else {
             view.setTextViewText(R.id.textview_widget_age, "");
         }

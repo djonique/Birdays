@@ -28,12 +28,14 @@ class DbFamous {
     }
 
     static void updateFamousDbIfNeeded(Context context, SQLiteDatabase db) {
-        try (android.database.Cursor cursor = db.query(DB_FAMOUS, new String[]{COLUMN_DATE},
+        try (android.database.Cursor cursor = db.query(DB_FAMOUS, new String[]{COLUMN_NAME, COLUMN_DATE},
                 null, null, null, null, android.provider.BaseColumns._ID + " ASC", "1")) {
             if (cursor.moveToFirst()) {
-                long firstDate = cursor.getLong(0);
-                if (firstDate == -16440364800000L) {
-                    // Refresh famous table to 12:00:00 UTC for existing users
+                String currentFirstName = cursor.getString(0);
+                long firstDate = cursor.getLong(1);
+                String expectedFirstName = context.getString(R.string.medici);
+                if (firstDate == -16440364800000L || !expectedFirstName.equals(currentFirstName)) {
+                    // Refresh famous table to match current language and timezone
                     db.beginTransaction();
                     try {
                         db.execSQL("DROP TABLE IF EXISTS " + DB_FAMOUS);

@@ -29,6 +29,8 @@ import com.djonique.birdays.utils.BirdaysPreferencesManager;
 import com.djonique.birdays.utils.Constants;
 import com.djonique.birdays.utils.Utils;
 
+import java.util.Locale;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -199,7 +201,7 @@ public class AllFragmentAdapter extends RecyclerView.Adapter<RecyclerView.ViewHo
                 if (ageCircle != null) {
                     ageCircle.setColor(ContextCompat.getColor(context, getAgeCircleColor(age)));
                 }
-                listViewHolder.tvAge.setText(String.valueOf(age));
+                listViewHolder.tvAge.setText(String.format(Locale.getDefault(), "%d", age));
             }
 
             itemView.setOnLongClickListener(v -> {

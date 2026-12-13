@@ -21,6 +21,8 @@ import android.widget.RelativeLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import java.util.Locale;
+
 import androidx.activity.OnBackPressedCallback;
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
@@ -300,7 +302,8 @@ public class DetailActivity extends AppCompatActivity {
         } else {
             tvDate.setText(Utils.getDate(date));
             tvAge.setVisibility(View.VISIBLE);
-            tvAge.setText(String.valueOf(displayedAge.equals("0") ? Utils.getCurrentAge(date) : Utils.getFutureAge(date)));
+            int age = displayedAge.equals("0") ? Utils.getCurrentAge(date) : Utils.getFutureAge(date);
+            tvAge.setText(String.format(Locale.getDefault(), "%d", age));
             rlDaysSinceBirthday.setVisibility(View.VISIBLE);
             tvDaysSinceBirthday.setText(Utils.daysSinceBirthday(date));
         }

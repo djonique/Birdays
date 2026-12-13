@@ -58,9 +58,9 @@
 
     <!-- DetailActivity -->
     <string name="birthday">عيد الميلاد</string>
-    <string name="days_left">الأيام المتبقية لعيد الميلاد القادم</string>
+    <string name="days_left">الأيام المتبقية حتى عيد الميلاد القادم</string>
     <string name="today">اليوم</string>
-    <string name="days_since_birth">الأيام منذ الميلاد</string>
+    <string name="days_since_birth">عدد الأيام منذ الولادة</string>
     <string name="zodiac_sign">البرج</string>
     <string name="season_picture">صورة الموسم</string>
     <string name="calendar">التقويم</string>

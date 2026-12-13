@@ -19,6 +19,8 @@ import android.widget.RelativeLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import java.util.Locale;
+
 import androidx.annotation.NonNull;
 import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
@@ -174,7 +176,7 @@ public class MonthFragmentAdapter extends RecyclerView.Adapter<RecyclerView.View
         } else {
             cardViewHolder.tvDate.setText(Utils.getDate(date));
             cardViewHolder.tvAge.setVisibility(View.VISIBLE);
-            String age = context.getString(R.string.age) + Utils.getCurrentAge(date);
+            String age = context.getString(R.string.age) + String.format(Locale.getDefault(), "%d", Utils.getCurrentAge(date));
             cardViewHolder.tvAge.setText(age);
             changeCardViewBackgroundColor(date, cardViewHolder.cardView, cardViewHolder.tvDaysLeft);
         }

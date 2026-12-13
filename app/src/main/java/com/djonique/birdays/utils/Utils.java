@@ -28,6 +28,7 @@ import android.widget.FrameLayout;
 import android.widget.Toast;
 
 import androidx.appcompat.app.AppCompatDelegate;
+import androidx.core.os.LocaleListCompat;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
@@ -53,6 +54,17 @@ public class Utils {
     private static final String NAV_BAR_SCRIM_TAG = "NAV_BAR_SCRIM_";
     private static final String CUTOUT_SCRIM_LEFT_TAG = "CUTOUT_SCRIM_LEFT";
     private static final String CUTOUT_SCRIM_RIGHT_TAG = "CUTOUT_SCRIM_RIGHT";
+
+    public static Locale getAppLocale(Context context) {
+        if (context != null) {
+            LocaleListCompat appLocales = AppCompatDelegate.getApplicationLocales();
+            if (!appLocales.isEmpty()) {
+                Locale locale = appLocales.get(0);
+                if (locale != null) return locale;
+            }
+        }
+        return Locale.getDefault();
+    }
 
     public static String getDate(long date) {
         return DateFormat.getDateInstance(DateFormat.DEFAULT, Locale.getDefault()).format(date);
@@ -220,7 +232,7 @@ public class Utils {
             birthday.set(Calendar.YEAR, today.get(Calendar.YEAR) + 1);
         }
         long diffDays = (birthday.getTimeInMillis() - today.getTimeInMillis()) / MILLISECONDS_IN_A_DAY;
-        return String.valueOf(diffDays);
+        return String.format(Locale.getDefault(), "%d", diffDays);
     }
 
     public static String daysSinceBirthday(long date) {
@@ -230,7 +242,7 @@ public class Utils {
         birthday.set(Calendar.HOUR_OF_DAY, 9);
         today.set(Calendar.HOUR_OF_DAY, 10);
         long diffDays = (today.getTimeInMillis() - birthday.getTimeInMillis()) / MILLISECONDS_IN_A_DAY;
-        return String.valueOf(diffDays);
+        return String.format(Locale.getDefault(), "%d", diffDays);
     }
 
     @SuppressWarnings("BooleanMethodIsAlwaysInverted")
@@ -437,6 +449,12 @@ public class Utils {
     public static void notifyWidget(Context context) {
         AppWidgetManager appWidgetManager = AppWidgetManager.getInstance(context);
         int[] appWidgetIds = appWidgetManager.getAppWidgetIds(new ComponentName(context, WidgetProvider.class));
+        
+        Intent intent = new Intent(context, WidgetProvider.class);
+        intent.setAction(AppWidgetManager.ACTION_APPWIDGET_UPDATE);
+        intent.putExtra(AppWidgetManager.EXTRA_APPWIDGET_IDS, appWidgetIds);
+        context.sendBroadcast(intent);
+
         appWidgetManager.notifyAppWidgetViewDataChanged(appWidgetIds, R.id.listview_widget);
     }
 
