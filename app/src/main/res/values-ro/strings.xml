@@ -11,16 +11,16 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Se încarcă contactele…</string>
-    <string name="contacts_uploaded">Contacte încărcate</string>
-    <string name="loading_contacts_error">Nu se pot importa contactele: format de dată neacceptat</string>
-    <string name="permission_required">Este necesară permisiunea pentru a importa contacte</string>
+    <string name="contacts_uploaded">Contacte importate</string>
+    <string name="loading_contacts_error">Nu s-au putut importa contactele: format de dată neacceptat</string>
+    <string name="permission_required">Este necesară permisiunea pentru Contacte pentru a importa zilele de naștere</string>
     <string name="snackbar_allow_text">Permite</string>
     <string name="all">Toate</string>
     <string name="famous">Celebri</string>
-    <string name="age">Vârsta actuală:\u0020</string>
+    <string name="age">Vârstă:\u0020</string>
     <string name="happy_birthday">La mulți ani!</string>
-    <string name="web_search_error">Nu se poate deschide căutarea — instalează un browser</string>
-    <string name="delete_record_confirm">Ștergeți %1$s?</string>
+    <string name="web_search_error">Nu s-a putut deschide căutarea. Instalează un browser web.</string>
+    <string name="delete_record_confirm">Ștergi %1$s?</string>
     <string name="record_deleted">Înregistrare ștearsă</string>
     <string name="undo">Anulează</string>
     <string name="add_record">Adaugă înregistrare</string>
@@ -49,7 +49,7 @@
     <string name="add_from_contacts">Alege din contacte</string>
     <string name="activity_not_found_error">Acțiunea nu este acceptată pe acest dispozitiv</string>
     <string name="name">Nume</string>
-    <string name="error_hint">Introduceți un nume</string>
+    <string name="error_hint">Introdu un nume</string>
     <string name="phone_number">Număr de telefon</string>
     <string name="pick_date">Alege data</string>
     <string name="wrong_date">Dată invalidă</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Notificări</string>
     <string name="allow_notification">Trimite notificări despre zilele de naștere apropiate</string>
     <string name="notifications_time">Ora notificării</string>
-    <string name="additional_notification">Memento suplimentar</string>
+    <string name="additional_notification">Memento anticipat</string>
 
     <string-array name="additional_notification_entries">
-        <item>Niciodată</item>
+        <item>Fără</item>
         <item>Cu 1 zi înainte</item>
         <item>Cu 2 zile înainte</item>
         <item>Cu 3 zile înainte</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Sunet notificare</string>
-    <string name="ringtone_summary">Alege sunetul notificării (implicit: sunetul dispozitivului)</string>
+    <string name="ringtone_summary">Alege un sunet sau folosește sunetul implicit al dispozitivului</string>
     <string name="silent">Silențios</string>
     <string name="help">Ajutor</string>
     <string name="tap_here">Apasă aici dacă nu primești notificări</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronizare și backup</string>
-    <string name="contacts_import_title">Importă contacte</string>
-    <string name="contacts_import_summary">Importă contacte de pe dispozitiv (suportă ISO 8601)</string>
+    <string name="contacts_import_title">Importă din contacte</string>
+    <string name="contacts_import_summary">Importă zilele de naștere din contactele dispozitivului (ISO 8601)</string>
     <string name="google_drive_backup">Backup în Google Drive</string>
-    <string name="google_drive_backup_summary">Încarcă o copie a bazei de date în Google Drive</string>
+    <string name="google_drive_backup_summary">Salvează lista zilelor de naștere în Google Drive</string>
     <string name="google_drive_backup_progress">Se face backup în Google Drive…</string>
     <string name="backup_complete">Backup finalizat</string>
     <string name="google_drive_restore">Restaurează din Google Drive</string>
-    <string name="google_drive_restore_summary">Restaurează baza de date din Google Drive</string>
+    <string name="google_drive_restore_summary">Restaurează lista zilelor de naștere din Google Drive</string>
     <string name="google_drive_restore_progress">Se restaurează din Google Drive…</string>
     <string name="recover_records_error">Nu s-au putut recupera înregistrările</string>
     <string name="records_recovered">Înregistrări recuperate</string>
-    <string name="restore_confirm_title">Restaurează backup</string>
-    <string name="restore_confirm_message">Restaurați înregistrările din %1$s? Înregistrări: %2$s.</string>
+    <string name="restore_confirm_title">Restaurezi copia de rezervă?</string>
+    <string name="restore_confirm_message">Restaurezi zilele de naștere din %1$s (%2$s înregistrări)?</string>
     <string name="restore_button">Restaurează</string>
     <string name="restore_unknown">necunoscut</string>
     <string name="upload_error">Eroare la încărcare: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Lasă o susținere unică pentru viitoarele actualizări</string>
     <string name="watch_video_title">Vizionează o reclamă video</string>
     <string name="ad_rewarded_summary">Susține aplicația gratuit privind o scurtă reclamă</string>
-    <string name="ad_rewarded_unavailable">Clipul nu este disponibil acum — încearcă mai târziu</string>
+    <string name="ad_rewarded_unavailable">Videoclipul nu este disponibil momentan. Încearcă din nou mai târziu.</string>
 
     <!-- About -->
     <string name="about">Despre</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">Politica de confidențialitate</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">De ce nu funcționează mementoul?</string>
-    <string name="help_description">Unele dispozitive Android limitează activitatea în fundal sau pornirea automată pentru a economisi baterie. Urmează acești pași pentru ca notificările să funcționeze corect:</string>
+    <string name="help_header">Nu funcționează mementourile?</string>
+    <string name="help_description">Funcțiile de economisire a bateriei din Android pot opri rularea aplicației în fundal sau pornirea automată. Urmează acești pași pentru a primi notificările:</string>
     <string name="help_explanation_1">1. Verifică dacă notificările sunt activate pentru Birdays (Setări &gt; Birdays &gt; Notificări).</string>
     <string name="help_delay_text">Pe unele dispozitive notificările pot apărea cu întârziere.</string>
     <string name="help_exact_alarm">Permite alarme exacte</string>

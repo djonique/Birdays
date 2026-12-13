@@ -12,14 +12,14 @@
     <!-- MainActivity -->
     <string name="loading_contacts">Indlæser kontakter…</string>
     <string name="contacts_uploaded">Kontakter importeret</string>
-    <string name="loading_contacts_error">Kan ikke importere kontakter; ugyldigt datoformat</string>
-    <string name="permission_required">Der kræves tilladelse for at importere kontakter</string>
+    <string name="loading_contacts_error">Kunne ikke importere kontakter: ikke-understøttet datoformat</string>
+    <string name="permission_required">Tilladelse til Kontakter kræves for at importere fødselsdage</string>
     <string name="snackbar_allow_text">Tillad</string>
     <string name="all">Alle</string>
     <string name="famous">Berømte</string>
-    <string name="age">Nuværende alder:\u0020</string>
+    <string name="age">Alder:\u0020</string>
     <string name="happy_birthday">Tillykke med fødselsdagen!</string>
-    <string name="web_search_error">Kan ikke udføre handlingen. Installer en browser</string>
+    <string name="web_search_error">Kunne ikke åbne søgning. Installer en webbrowser.</string>
     <string name="delete_record_confirm">Er du sikker på, at du vil slette %1$s?</string>
     <string name="record_deleted">Post slettet</string>
     <string name="undo">Fortryd</string>
@@ -65,7 +65,7 @@
     <string name="season_picture">Sæsonbillede</string>
     <string name="calendar">Kalender</string>
     <string name="call">Ring</string>
-    <string name="chat">Chat</string>
+    <string name="chat">Besked</string>
     <string name="born_on_this_day">Født på denne dag</string>
 
     <!-- EditActivity -->
@@ -95,10 +95,10 @@
     <string name="notifications">Notifikationer</string>
     <string name="allow_notification">Tillad notifikationer om kommende fødselsdage</string>
     <string name="notifications_time">Tidspunkt for notifikation</string>
-    <string name="additional_notification">Ekstra notifikation</string>
+    <string name="additional_notification">Tidlig påmindelse</string>
 
     <string-array name="additional_notification_entries">
-        <item>Aldrig</item>
+        <item>Ingen</item>
         <item>1 dag før</item>
         <item>2 dage før</item>
         <item>3 dage før</item>
@@ -116,14 +116,14 @@
     </string-array>
 
     <string name="notification_tone">Notifikationslyd</string>
-    <string name="ringtone_summary">Vælg en notifikationslyd. Som standard bruges lyden fra enhedens indstillinger</string>
-    <string name="silent">Ingen</string>
+    <string name="ringtone_summary">Vælg en lyd, eller brug enhedens standardlyd</string>
+    <string name="silent">Lydløs</string>
     <string name="help">Hjælp</string>
     <string name="tap_here">Tryk her, hvis du ikke modtager notifikationer</string>
 
     <!-- General -->
     <string name="general">Generelt</string>
-    <string name="night_mode">Nattilstand</string>
+    <string name="night_mode">Mørkt tema</string>
     <string name="start_page">Startside</string>
 
     <string-array name="start_page_entries">
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering og sikkerhedskopiering</string>
-    <string name="contacts_import_title">Importér kontakter</string>
-    <string name="contacts_import_summary">Tryk her for at importere kontakter fra din enhed (understøtter ISO 8601)</string>
-    <string name="google_drive_backup">Google Drive-sikkerhedskopiering</string>
-    <string name="google_drive_backup_summary">Upload sikkerhedskopi af databasen til Google Drive</string>
-    <string name="google_drive_backup_progress">Sikkerhedskopierer til Google Drive…</string>
+    <string name="contacts_import_title">Importér fra kontakter</string>
+    <string name="contacts_import_summary">Importér fødselsdage fra enhedens kontakter (ISO 8601)</string>
+    <string name="google_drive_backup">Sikkerhedskopiér til Google Drev</string>
+    <string name="google_drive_backup_summary">Gem din fødselsdagsliste på Google Drev</string>
+    <string name="google_drive_backup_progress">Sikkerhedskopierer til Google Drev…</string>
     <string name="backup_complete">Sikkerhedskopiering fuldført</string>
-    <string name="google_drive_restore">Gendan fra Google Drive</string>
-    <string name="google_drive_restore_summary">Gendan database fra Google Drive</string>
-    <string name="google_drive_restore_progress">Gendanner fra Google Drive…</string>
+    <string name="google_drive_restore">Gendan fra Google Drev</string>
+    <string name="google_drive_restore_summary">Gendan din fødselsdagsliste fra en sikkerhedskopi på Google Drev</string>
+    <string name="google_drive_restore_progress">Gendanner fra Google Drev…</string>
     <string name="recover_records_error">Kunne ikke gendanne poster</string>
     <string name="records_recovered">Poster gendannet</string>
-    <string name="restore_confirm_title">Gendan fra sikkerhedskopi</string>
-    <string name="restore_confirm_message">Er du sikker på, at du vil gendanne poster fra %1$s? Antal poster: %2$s.</string>
+    <string name="restore_confirm_title">Gendan sikkerhedskopi?</string>
+    <string name="restore_confirm_message">Gendan fødselsdage fra %1$s (%2$s poster)?</string>
     <string name="restore_button">Gendan</string>
     <string name="restore_unknown">ukendt</string>
     <string name="upload_error">Uploadfejl: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Giv et engangsbidrag til kommende opdateringer</string>
     <string name="watch_video_title">Se en videoannonce</string>
     <string name="ad_rewarded_summary">Støt appen gratis ved at se en kort annonce</string>
-    <string name="ad_rewarded_unavailable">Videoen er ikke tilgængelig lige nu — prøv igen senere</string>
+    <string name="ad_rewarded_unavailable">Videoen er ikke tilgængelig lige nu. Prøv igen senere.</string>
 
     <!-- About -->
     <string name="about">Om appen</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Privatlivspolitik</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Hvorfor virker påmindelser ikke?</string>
-    <string name="help_description">Android-enheder har en strømsparetilstand, der blokerer appen fra at køre i baggrunden eller forhindrer den i at starte automatisk. Følg disse enkle trin, så notifikationer virker som de skal:</string>
-    <string name="help_explanation_1">1. Sørg for, at notifikationer er tilladt for Birdays-appen (Indstillinger &gt; Birdays &gt; Notifikationer).</string>
-    <string name="help_delay_text">Bemærk, at notifikationer kan være forsinkede på nogle enheder.</string>
+    <string name="help_header">Virker påmindelser ikke?</string>
+    <string name="help_description">Androids strømsparefunktioner kan forhindre appen i at køre i baggrunden eller starte ved opstart. Prøv disse trin for at få notifikationer til at virke:</string>
+    <string name="help_explanation_1">1. Sørg for, at notifikationer er tilladt for Birdays (Indstillinger &gt; Birdays &gt; Notifikationer).</string>
+    <string name="help_delay_text">Notifikationer kan være forsinkede på nogle enheder.</string>
     <string name="help_exact_alarm">Tillad nøjagtige alarmer</string>
-    <string name="help_explanation_2">2. Deaktiver strømsparetilstand for Birdays (Indstillinger &gt; Birdays &gt; Batteri).</string>
+    <string name="help_explanation_2">2. Deaktiver batteribegrænsninger for Birdays (Indstillinger &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Åbn indstillinger</string>
     <string name="help_explanation_3">3. Hvis du har installeret opgavehåndteringer eller apps til hukommelsesrensning og strømbesparelse (såsom “Battery Saver”, “Clean Master” og lignende apps), der blokerer baggrundsaktivitet, skal du føje Birdays til undtagelserne.</string>
     <string name="help_email_description">Hvis du har spørgsmål eller forslag, er du velkommen til at kontakte mig på birdaysapp@gmail.com</string>

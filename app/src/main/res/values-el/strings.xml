@@ -11,9 +11,9 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Φόρτωση επαφών…</string>
-    <string name="contacts_uploaded">Οι επαφές φορτώθηκαν</string>
-    <string name="loading_contacts_error">Δεν ήταν δυνατή η εισαγωγή επαφών λόγω μη έγκυρης μορφής ημερομηνίας</string>
-    <string name="permission_required">Απαιτείται άδεια πρόσβασης στις επαφές</string>
+    <string name="contacts_uploaded">Οι επαφές εισήχθησαν</string>
+    <string name="loading_contacts_error">Δεν ήταν δυνατή η εισαγωγή επαφών λόγω μη υποστηριζόμενης μορφής ημερομηνίας</string>
+    <string name="permission_required">Απαιτείται άδεια επαφών για την εισαγωγή γενεθλίων</string>
     <string name="snackbar_allow_text">Επιτρέψτε</string>
     <string name="all">Όλα</string>
     <string name="famous">Διάσημοι</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Ειδοποιήσεις</string>
     <string name="allow_notification">Ειδοποιήσεις για επερχόμενα γενέθλια</string>
     <string name="notifications_time">Ώρα ειδοποίησης</string>
-    <string name="additional_notification">Επιπλέον ειδοποίηση</string>
+    <string name="additional_notification">Πρόωρη υπενθύμιση</string>
 
     <string-array name="additional_notification_entries">
-        <item>Ποτέ</item>
+        <item>Καμία</item>
         <item>1 ημέρα πριν</item>
         <item>2 ημέρες πριν</item>
         <item>3 ημέρες πριν</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Ήχος ειδοποίησης</string>
-    <string name="ringtone_summary">Επιλογή ήχου ειδοποίησης (προεπιλογή: ήχος συσκευής)</string>
+    <string name="ringtone_summary">Επιλέξτε ήχο ή χρησιμοποιήστε την προεπιλογή της συσκευής</string>
     <string name="silent">Χωρίς ήχο</string>
     <string name="help">Βοήθεια</string>
     <string name="tap_here">Πατήστε εδώ αν δεν λαμβάνετε ειδοποιήσεις</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Συγχρονισμός και αντίγραφα ασφαλείας</string>
-    <string name="contacts_import_title">Εισαγωγή επαφών</string>
-    <string name="contacts_import_summary">Εισαγωγή επαφών από τη συσκευή (υποστηρίζει ISO 8601)</string>
+    <string name="contacts_import_title">Εισαγωγή από επαφές</string>
+    <string name="contacts_import_summary">Εισαγωγή γενεθλίων από τις επαφές της συσκευής (ISO 8601)</string>
     <string name="google_drive_backup">Αντίγραφο ασφαλείας στο Google Drive</string>
-    <string name="google_drive_backup_summary">Αποθήκευση αντιγράφου βάσης δεδομένων στο Google Drive</string>
+    <string name="google_drive_backup_summary">Αποθήκευση της λίστας γενεθλίων στο Google Drive</string>
     <string name="google_drive_backup_progress">Δημιουργία αντιγράφου ασφαλείας στο Google Drive…</string>
     <string name="backup_complete">Το αντίγραφο ασφαλείας ολοκληρώθηκε</string>
     <string name="google_drive_restore">Επαναφορά από το Google Drive</string>
-    <string name="google_drive_restore_summary">Επαναφορά βάσης δεδομένων από το Google Drive</string>
+    <string name="google_drive_restore_summary">Επαναφορά της λίστας γενεθλίων από το Google Drive</string>
     <string name="google_drive_restore_progress">Επαναφορά από το Google Drive…</string>
     <string name="recover_records_error">Αποτυχία επαναφοράς καταχωρίσεων</string>
     <string name="records_recovered">Οι καταχωρίσεις επαναφέρθηκαν</string>
-    <string name="restore_confirm_title">Επαναφορά αντιγράφου ασφαλείας</string>
-    <string name="restore_confirm_message">Επαναφορά καταχωρίσεων από %1$s; Καταχωρίσεις: %2$s.</string>
+    <string name="restore_confirm_title">Επαναφορά αντιγράφου ασφαλείας;</string>
+    <string name="restore_confirm_message">Επαναφορά καταχωρίσεων από %1$s (%2$s καταχωρίσεις);</string>
     <string name="restore_button">Επαναφορά</string>
     <string name="restore_unknown">άγνωστο</string>
     <string name="upload_error">Σφάλμα αποστολής: %s</string>
@@ -176,17 +176,17 @@
     <string name="about_ad_title">Γιατί βλέπω διαφημίσεις;</string>
     <string name="about_ad_summary">Όλα τα έσοδα από τις διαφημίσεις διατίθενται για την ανάπτυξη της εφαρμογής</string>
     <string name="show_ads">Εμφάνιση διαφημίσεων</string>
-    <string name="show_ads_summary">Δες ένα σύντομο βίντεο για να απενεργοποιήσεις τις διαφημίσεις</string>
-    <string name="ad_watch_full_video_to_disable">Δες ολόκληρο το βίντεο για να απενεργοποιήσεις τις διαφημίσεις</string>
+    <string name="show_ads_summary">Δείτε ένα σύντομο βίντεο για να απενεργοποιήσετε τις διαφημίσεις</string>
+    <string name="ad_watch_full_video_to_disable">Δείτε ολόκληρο το βίντεο για να απενεργοποιήσετε τις διαφημίσεις</string>
     <string name="ad_disabled_success">Οι διαφημίσεις απενεργοποιήθηκαν</string>
 
     <!-- Support project -->
     <string name="support_project_category">Υποστήριξη εφαρμογής</string>
-    <string name="donate_title">Κέρασε τον δημιουργό</string>
-    <string name="donate_summary">Άφησε μια εφάπαξ υποστήριξη για τις επόμενες ενημερώσεις</string>
+    <string name="donate_title">Ενίσχυση προγραμματιστή</string>
+    <string name="donate_summary">Αφήστε μια εφάπαξ υποστήριξη για μελλοντικές ενημερώσεις</string>
     <string name="watch_video_title">Παρακολούθηση διαφημιστικού βίντεο</string>
-    <string name="ad_rewarded_summary">Στήριξε την εφαρμογή δωρεάν βλέποντας μια σύντομη διαφήμιση</string>
-    <string name="ad_rewarded_unavailable">Το βίντεο δεν είναι διαθέσιμο τώρα — δοκίμασε ξανά αργότερα</string>
+    <string name="ad_rewarded_summary">Στηρίξτε την εφαρμογή δωρεάν βλέποντας μια σύντομη διαφήμιση</string>
+    <string name="ad_rewarded_unavailable">Το βίντεο δεν είναι διαθέσιμο αυτή τη στιγμή. Δοκιμάστε ξανά αργότερα.</string>
 
     <!-- About -->
     <string name="about">Σχετικά</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">Πολιτική απορρήτου</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Γιατί δεν έρχονται οι υπενθυμίσεις;</string>
-    <string name="help_description">Πολλές συσκευές Android περιορίζουν τη λειτουργία στο παρασκήνιο ή την αυτόματη εκκίνηση για εξοικονόμηση μπαταρίας. Ακολουθήστε αυτά τα βήματα:</string>
+    <string name="help_header">Δεν λειτουργούν οι υπενθυμίσεις;</string>
+    <string name="help_description">Οι λειτουργίες εξοικονόμησης ενέργειας του Android ενδέχεται να διακόψουν τη λειτουργία της εφαρμογής στο παρασκήνιο ή την αυτόματη εκκίνηση. Δοκιμάστε αυτά τα βήματα για να λειτουργούν σωστά οι ειδοποιήσεις:</string>
     <string name="help_explanation_1">1. Βεβαιωθείτε ότι οι ειδοποιήσεις για το Birdays είναι ενεργές (Ρυθμίσεις &gt; Birdays &gt; Ειδοποιήσεις).</string>
     <string name="help_delay_text">Σε ορισμένες συσκευές οι ειδοποιήσεις ενδέχεται να φτάνουν με καθυστέρηση.</string>
     <string name="help_exact_alarm">Να επιτρέπονται τα ακριβή ξυπνητήρια</string>

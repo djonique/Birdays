@@ -11,13 +11,13 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Kişiler yükleniyor…</string>
-    <string name="contacts_uploaded">Kişiler yüklendi</string>
-    <string name="loading_contacts_error">Kişiler içe aktarılamadı: geçersiz tarih biçimi</string>
-    <string name="permission_required">Kişileri içe aktarmak için izin gerekli</string>
+    <string name="contacts_uploaded">Kişiler içe aktarıldı</string>
+    <string name="loading_contacts_error">Desteklenmeyen tarih biçimi nedeniyle kişiler içe aktarılamadı</string>
+    <string name="permission_required">Doğum günlerini içe aktarmak için Kişiler izni gerekli</string>
     <string name="snackbar_allow_text">İzin ver</string>
     <string name="all">Tümü</string>
     <string name="famous">Ünlüler</string>
-    <string name="age">Mevcut yaş:\u0020</string>
+    <string name="age">Yaş:\u0020</string>
     <string name="happy_birthday">Doğum günün kutlu olsun!</string>
     <string name="web_search_error">Arama açılamadı — bir tarayıcı yükleyin</string>
     <string name="delete_record_confirm">%1$s silinsin mi?</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Bildirimler</string>
     <string name="allow_notification">Yaklaşan doğum günleri için bildirim gönder</string>
     <string name="notifications_time">Bildirim saati</string>
-    <string name="additional_notification">Ek hatırlatıcı</string>
+    <string name="additional_notification">Erken hatırlatıcı</string>
 
     <string-array name="additional_notification_entries">
-        <item>Hiçbir zaman</item>
+        <item>Yok</item>
         <item>1 gün önce</item>
         <item>2 gün önce</item>
         <item>3 gün önce</item>
@@ -116,14 +116,14 @@
     </string-array>
 
     <string name="notification_tone">Bildirim sesi</string>
-    <string name="ringtone_summary">Bildirim sesi seçin (varsayılan: cihaz sesi)</string>
+    <string name="ringtone_summary">Bir bildirim sesi seçin veya cihaz varsayılanını kullanın</string>
     <string name="silent">Sessiz</string>
     <string name="help">Yardım</string>
     <string name="tap_here">Bildirim almıyorsanız buraya dokunun</string>
 
     <!-- General -->
     <string name="general">Genel</string>
-    <string name="night_mode">Karanlık mod</string>
+    <string name="night_mode">Koyu tema</string>
     <string name="start_page">Başlangıç ekranı</string>
 
     <string-array name="start_page_entries">
@@ -148,24 +148,24 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Senkronizasyon ve yedekleme</string>
-    <string name="contacts_import_title">Kişileri içe aktar</string>
-    <string name="contacts_import_summary">Cihazdan kişileri içe aktar (ISO 8601 destekler)</string>
-    <string name="google_drive_backup">Google Drive yedeği</string>
-    <string name="google_drive_backup_summary">Veritabanı yedeğini Google Drive\'a yükle</string>
+    <string name="contacts_import_title">Kişilerden içe aktar</string>
+    <string name="contacts_import_summary">Cihaz kişilerinden doğum günlerini içe aktarın (ISO 8601)</string>
+    <string name="google_drive_backup">Google Drive\'a yedekle</string>
+    <string name="google_drive_backup_summary">Doğum günü listenizi Google Drive\'a kaydedin</string>
     <string name="google_drive_backup_progress">Google Drive\'a yedekleniyor…</string>
     <string name="backup_complete">Yedekleme tamamlandı</string>
     <string name="google_drive_restore">Google Drive\'dan geri yükle</string>
-    <string name="google_drive_restore_summary">Veritabanını Google Drive\'dan geri yükle</string>
+    <string name="google_drive_restore_summary">Doğum günü listenizi Google Drive yedeğinden geri yükleyin</string>
     <string name="google_drive_restore_progress">Google Drive\'dan geri yükleniyor…</string>
     <string name="recover_records_error">Kayıtlar geri yüklenemedi</string>
     <string name="records_recovered">Kayıtlar geri yüklendi</string>
-    <string name="restore_confirm_title">Yedekten geri yükle</string>
-    <string name="restore_confirm_message">%1$s kaynağından kayıtlar geri yüklensin mi? Kayıt sayısı: %2$s.</string>
+    <string name="restore_confirm_title">Yedek geri yüklensin mi?</string>
+    <string name="restore_confirm_message">%1$s tarihli yedek (%2$s kayıt) geri yüklensin mi?</string>
     <string name="restore_button">Geri yükle</string>
     <string name="restore_unknown">bilinmiyor</string>
     <string name="upload_error">Yükleme hatası: %s</string>
     <string name="backup_error">Yedekleme hatası: %s</string>
-    <string name="auth_error">Kimlik doğrulama hatası: %s</string>
+    <string name="auth_error">Oturum açma hatası: %s</string>
     <string name="authorization_failed_error">Yetkilendirme başarısız: %s</string>
     <string name="download_error">İndirme hatası: %s</string>
     <string name="file_not_found">Dosya bulunamadı</string>
@@ -176,17 +176,17 @@
     <string name="about_ad_title">Neden reklam görüyorum?</string>
     <string name="about_ad_summary">Tüm reklam gelirleri uygulamanın geliştirilmesine aktarılır</string>
     <string name="show_ads">Reklamları göster</string>
-    <string name="show_ads_summary">Reklamları kapatmak için kısa bir video izle</string>
-    <string name="ad_watch_full_video_to_disable">Reklamları kapatmak için videoyu sonuna kadar izle</string>
+    <string name="show_ads_summary">Reklamları kapatmak için kısa bir video izleyin</string>
+    <string name="ad_watch_full_video_to_disable">Reklamları kapatmak için videoyu sonuna kadar izleyin</string>
     <string name="ad_disabled_success">Reklamlar kapatıldı</string>
 
     <!-- Support project -->
     <string name="support_project_category">Uygulamayı destekle</string>
-    <string name="donate_title">Geliştiriciye destek ol</string>
-    <string name="donate_summary">Gelecek güncellemeler için tek seferlik destek bırak</string>
+    <string name="donate_title">Geliştiriciye destek olun</string>
+    <string name="donate_summary">Gelecek güncellemeleri desteklemek için tek seferlik katkıda bulunun</string>
     <string name="watch_video_title">Video reklam izle</string>
-    <string name="ad_rewarded_summary">Kısa bir reklam izleyerek uygulamayı ücretsiz destekle</string>
-    <string name="ad_rewarded_unavailable">Video şu anda kullanılamıyor — daha sonra tekrar dene</string>
+    <string name="ad_rewarded_summary">Kısa bir reklam izleyerek uygulamayı ücretsiz destekleyin</string>
+    <string name="ad_rewarded_unavailable">Video şu anda kullanılamıyor. Lütfen daha sonra tekrar deneyin.</string>
 
     <!-- About -->
     <string name="about">Hakkında</string>
@@ -194,11 +194,11 @@
     <string name="software_licenses">Açık kaynak lisansları</string>
     <string name="third_party_sdks">Üçüncü taraf SDK\'lar</string>
     <string name="menu_github">Kaynak kodu</string>
-    <string name="privacy_policy">Gizlilik politikası</string>
+    <string name="privacy_policy">Gizlilik Politikası</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Hatırlatıcı neden çalışmıyor?</string>
-    <string name="help_description">Bazı Android cihazlarda pil tasarrufu için arka plan etkinliği veya otomatik başlatma kısıtlanır. Bildirimlerin düzgün çalışması için şu adımları izleyin:</string>
+    <string name="help_header">Hatırlatıcılar çalışmıyor mu?</string>
+    <string name="help_description">Android güç tasarrufu özellikleri uygulamanın arka planda çalışmasını veya başlangıçta açılmasını engelleyebilir. Bildirimlerin düzgün çalışması için şu adımları izleyin:</string>
     <string name="help_explanation_1">1. Birdays için bildirimlerin açık olduğundan emin olun (Ayarlar &gt; Birdays &gt; Bildirimler).</string>
     <string name="help_delay_text">Bazı cihazlarda bildirimler gecikebilir.</string>
     <string name="help_exact_alarm">Tam zamanlı alarmlara izin ver</string>

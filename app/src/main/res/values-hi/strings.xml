@@ -12,14 +12,14 @@
     <!-- MainActivity -->
     <string name="loading_contacts">संपर्क लोड हो रहे हैं…</string>
     <string name="contacts_uploaded">संपर्क आयात हो गए</string>
-    <string name="loading_contacts_error">अमान्य तिथि प्रारूप के कारण संपर्क आयात नहीं किए जा सके</string>
+    <string name="loading_contacts_error">असमर्थित तिथि प्रारूप के कारण संपर्क आयात नहीं किए जा सके</string>
     <string name="permission_required">जन्मदिन आयात करने के लिए संपर्कों की अनुमति आवश्यक है</string>
     <string name="snackbar_allow_text">अनुमति दें</string>
     <string name="all">सभी</string>
     <string name="famous">प्रसिद्ध हस्तियां</string>
     <string name="age">आयु:\u0020</string>
     <string name="happy_birthday">जन्मदिन की शुभकामनाएँ!</string>
-    <string name="web_search_error">खोज खोल नहीं सके। कृपया वेब ब्राउज़र इंस्टॉल करें।</string>
+    <string name="web_search_error">खोज खोली नहीं जा सकी। कृपया वेब ब्राउज़र इंस्टॉल करें।</string>
     <string name="delete_record_confirm">%1$s को हटाएं?</string>
     <string name="record_deleted">हटा दिया गया</string>
     <string name="undo">पूर्वावस्था में लाएं</string>
@@ -98,7 +98,7 @@
     <string name="additional_notification">अग्रिम रिमाइंडर</string>
 
     <string-array name="additional_notification_entries">
-        <item>कभी नहीं</item>
+        <item>कोई नहीं</item>
         <item>1 दिन पहले</item>
         <item>2 दिन पहले</item>
         <item>3 दिन पहले</item>
@@ -175,7 +175,7 @@
     <string name="advertising">विज्ञापन</string>
     <string name="about_ad_title">मुझे विज्ञापन क्यों दिख रहे हैं?</string>
     <string name="about_ad_summary">सभी विज्ञापन आय ऐप के निरंतर विकास में लगाई जाती है</string>
-    <string name="show_ads">विज्ञापन देखें</string>
+    <string name="show_ads">विज्ञापन दिखाएं</string>
     <string name="show_ads_summary">विज्ञापन हटाने के लिए एक छोटा वीडियो देखें</string>
     <string name="ad_watch_full_video_to_disable">विज्ञापन हटाने के लिए पूरा वीडियो देखें</string>
     <string name="ad_disabled_success">विज्ञापन बंद कर दिए गए</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">भविष्य के अपडेट का समर्थन करने के लिए एक बार टिप दें</string>
     <string name="watch_video_title">वीडियो विज्ञापन देखें</string>
     <string name="ad_rewarded_summary">एक छोटा विज्ञापन देखकर ऐप का मुफ़्त में समर्थन करें</string>
-    <string name="ad_rewarded_unavailable">वीडियो अभी उपलब्ध नहीं है, कृपया बाद में प्रयास करें</string>
+    <string name="ad_rewarded_unavailable">वीडियो अभी उपलब्ध नहीं है। कृपया बाद में पुनः प्रयास करें।</string>
 
     <!-- About -->
     <string name="about">ऐप के बारे में</string>
@@ -204,7 +204,7 @@
     <string name="help_exact_alarm">सटीक अलार्म की अनुमति दें</string>
     <string name="help_explanation_2">2. Birdays के लिए बैटरी प्रतिबंध हटाएं (सेटिंग्स &gt; Birdays &gt; बैटरी)।</string>
     <string name="help_settings">सेटिंग्स खोलें</string>
-    <string name="help_explanation_3">3. यदि आप बैकग्राउंड गतिविधि को रोकने वाले टास्क किलर, क्लीनर ऐप या बैटरी ऑप्टिमाइज़र (जैसे बैटरी सेवर या क्लीन मास्टर) का उपयोग करते हैं, तो Birdays को अपवाद सूची (Allowlist) में जोड़ें।</string>
+    <string name="help_explanation_3">3. यदि आप बैकग्राउंड गतिविधि को रोकने वाले टास्क किलर, क्लीनर ऐप या बैटरी ऑप्टिमाइज़र (जैसे बैटरी सेवर या क्लीन मास्टर) का उपयोग करते हैं, तो Birdays को अपवाद सूची में जोड़ें।</string>
     <string name="help_email_description">कोई सवाल या प्रतिक्रिया है? birdaysapp@gmail.com पर संपर्क करें</string>
     <string name="send_email">ईमेल भेजें</string>
 

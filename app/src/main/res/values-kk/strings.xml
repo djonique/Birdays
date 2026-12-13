@@ -17,7 +17,7 @@
     <string name="snackbar_allow_text">Рұқсат беру</string>
     <string name="all">Барлығы</string>
     <string name="famous">Танымалдар</string>
-    <string name="age">Қазіргі жасы:\u0020</string>
+    <string name="age">Жасы:\u0020</string>
     <string name="happy_birthday">Туған күніңізбен!</string>
     <string name="web_search_error">Іздеуді ашу мүмкін емес — веб-браузер орнатыңыз</string>
     <string name="delete_record_confirm">%1$s жазбасын жою керек пе?</string>
@@ -46,7 +46,7 @@
 
     <!-- NewPersonActivity -->
     <string name="new_record">Жаңа жазба</string>
-    <string name="add_from_contacts">Контактілерден таңдау</string>
+    <string name="add_from_contacts">Контактілерден қосу</string>
     <string name="activity_not_found_error">Бұл әрекетті құрылғыда орындау мүмкін емес</string>
     <string name="name">Аты</string>
     <string name="error_hint">Атын енгізіңіз</string>
@@ -64,7 +64,7 @@
     <string name="zodiac_sign">Зодиак белгісі</string>
     <string name="season_picture">Маусымдық сурет</string>
     <string name="calendar">Күнтізбе</string>
-    <string name="call">Қоңырау</string>
+    <string name="call">Қоңырау шалу</string>
     <string name="chat">Жазу</string>
     <string name="born_on_this_day">Осы күні туғандар</string>
 
@@ -95,10 +95,10 @@
     <string name="notifications">Хабарландырулар</string>
     <string name="allow_notification">Алдағы туған күндер туралы хабарландыру жіберу</string>
     <string name="notifications_time">Хабарландыру уақыты</string>
-    <string name="additional_notification">Қосымша еске салғыш</string>
+    <string name="additional_notification">Алдын ала еске салу</string>
 
     <string-array name="additional_notification_entries">
-        <item>Ешқашан</item>
+        <item>Жоқ</item>
         <item>1 күн бұрын</item>
         <item>2 күн бұрын</item>
         <item>3 күн бұрын</item>
@@ -148,14 +148,14 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхрондау және резервтік көшірме</string>
-    <string name="contacts_import_title">Контактілерді импорттау</string>
-    <string name="contacts_import_summary">Құрылғыдан контактілерді импорттау (ISO 8601 қолдауымен)</string>
+    <string name="contacts_import_title">Контактілерден импорттау</string>
+    <string name="contacts_import_summary">Құрылғы контактілерінен туған күндерді импорттау (ISO 8601)</string>
     <string name="google_drive_backup">Google Дискіге резервтік көшірме</string>
-    <string name="google_drive_backup_summary">Дерекқордың резервтік көшірмесін Google Дискіге жүктеу</string>
+    <string name="google_drive_backup_summary">Туған күндер тізімін Google Дискіге сақтау</string>
     <string name="google_drive_backup_progress">Google Дискіге сақталуда…</string>
     <string name="backup_complete">Резервтік көшірме дайын</string>
     <string name="google_drive_restore">Google Дискіден қалпына келтіру</string>
-    <string name="google_drive_restore_summary">Дерекқорды Google Дискіден қалпына келтіру</string>
+    <string name="google_drive_restore_summary">Туған күндер тізімін Google Дискіден қалпына келтіру</string>
     <string name="google_drive_restore_progress">Google Дискіден қалпына келтірілуде…</string>
     <string name="recover_records_error">Жазбаларды қалпына келтіру сәтсіз аяқталды</string>
     <string name="records_recovered">Жазбалар қалпына келтірілді</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Қолданба үшін «рахмет» айтқыңыз келсе</string>
     <string name="watch_video_title">Жарнамалық бейнеролик көру</string>
     <string name="ad_rewarded_summary">Жобаны қолдап, дамуына үлес қосудың тегін тәсілі</string>
-    <string name="ad_rewarded_unavailable">Бейне қазір қолжетімсіз — кейінірек қайталап көріңіз</string>
+    <string name="ad_rewarded_unavailable">Бейне қазір қолжетімсіз. Кейінірек қайталап көріңіз.</string>
 
     <!-- About -->
     <string name="about">Қолданба туралы</string>
@@ -198,13 +198,13 @@
 
     <!-- HelpActivity -->
     <string name="help_header">Еске салғыштар неге келмейді?</string>
-    <string name="help_description">Кейбір Android құрылғылары батареяны үнемдеу үшін фондық жұмысты немесе автоіске қосылуды шектейді. Хабарландырулар дұрыс келуі үшін мына қадамдарды орындаңыз:</string>
+    <string name="help_description">Android жүйесінің қуат үнемдеу функциялары қолданбаның фондық режимде жұмыс істеуін немесе автоіске қосылуын шектеуі мүмкін. Хабарландырулар уақытылы келуі үшін мына қадамдарды орындаңыз:</string>
     <string name="help_explanation_1">1. Birdays үшін хабарландырулар рұқсат етілгенін тексеріңіз (Параметрлер &gt; Birdays &gt; Хабарландырулар).</string>
     <string name="help_delay_text">Кейбір құрылғыларда хабарландыру кешігіп келуі мүмкін.</string>
     <string name="help_exact_alarm">Нақты дабылдарға рұқсат беру</string>
     <string name="help_explanation_2">2. Birdays үшін қуат үнемдеуді өшіріңіз (Параметрлер &gt; Birdays &gt; Батарея).</string>
     <string name="help_settings">Параметрлерді ашу</string>
-    <string name="help_explanation_3">3. Фондық жұмысты бұғаттайтын тапсырма менеджері, тазалағыш немесе батарея үнемдегіш қолданбалар (мысалы, «Battery Saver», «Clean Master») болса, Birdays-ті ерекшеліктерге қосыңыз.</string>
+    <string name="help_explanation_3">3. Фондық жұмысты бұғаттайтын тапсырма менеджері, тазалағыш немесе батарея үнемдегіш қолданбалар (мысалы, «Battery Saver», «Clean Master») болса, Birdays қолданбасын ерекшеліктер тізіміне қосыңыз.</string>
     <string name="help_email_description">Сұрақ немесе ұсыныс болса, birdaysapp@gmail.com поштасына жазыңыз</string>
     <string name="send_email">Хат жіберу</string>
 

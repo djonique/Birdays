@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Carregando contatos…</string>
-    <string name="contacts_uploaded">Contatos carregados</string>
-    <string name="loading_contacts_error">Não é possível importar contatos: formato de data inválido</string>
-    <string name="permission_required">É preciso permitir o acesso para importar contatos</string>
+    <string name="contacts_uploaded">Contatos importados</string>
+    <string name="loading_contacts_error">Não foi possível importar contatos: formato de data não suportado</string>
+    <string name="permission_required">A permissão de Contatos é necessária para importar aniversários</string>
     <string name="snackbar_allow_text">Permitir</string>
     <string name="all">Todos</string>
     <string name="famous">Famosos</string>
-    <string name="age">Idade atual:\u0020</string>
+    <string name="age">Idade:\u0020</string>
     <string name="happy_birthday">Feliz aniversário!</string>
-    <string name="web_search_error">Não foi possível abrir a busca — instale um navegador</string>
+    <string name="web_search_error">Não foi possível abrir a busca. Instale um navegador web.</string>
     <string name="delete_record_confirm">Excluir %1$s?</string>
     <string name="record_deleted">Registro excluído</string>
     <string name="undo">Desfazer</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Notificações</string>
     <string name="allow_notification">Enviar notificações de próximos aniversários</string>
     <string name="notifications_time">Horário da notificação</string>
-    <string name="additional_notification">Lembrete extra</string>
+    <string name="additional_notification">Lembrete antecipado</string>
 
     <string-array name="additional_notification_entries">
-        <item>Nunca</item>
+        <item>Nenhum</item>
         <item>1 dia antes</item>
         <item>2 dias antes</item>
         <item>3 dias antes</item>
@@ -116,14 +116,14 @@
     </string-array>
 
     <string name="notification_tone">Som da notificação</string>
-    <string name="ringtone_summary">Escolha o som da notificação (padrão: som do aparelho)</string>
-    <string name="silent">Sem som</string>
+    <string name="ringtone_summary">Escolha um som ou use o padrão do aparelho</string>
+    <string name="silent">Silencioso</string>
     <string name="help">Ajuda</string>
     <string name="tap_here">Toque aqui se não estiver recebendo notificações</string>
 
     <!-- General -->
     <string name="general">Geral</string>
-    <string name="night_mode">Modo escuro</string>
+    <string name="night_mode">Tema escuro</string>
     <string name="start_page">Tela inicial</string>
 
     <string-array name="start_page_entries">
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronização e backup</string>
-    <string name="contacts_import_title">Importar contatos</string>
-    <string name="contacts_import_summary">Importar contatos do aparelho (suporta ISO 8601)</string>
-    <string name="google_drive_backup">Backup no Google Drive</string>
-    <string name="google_drive_backup_summary">Enviar backup do banco de dados para o Google Drive</string>
+    <string name="contacts_import_title">Importar dos contatos</string>
+    <string name="contacts_import_summary">Importar aniversários dos contatos do aparelho (ISO 8601)</string>
+    <string name="google_drive_backup">Fazer backup no Google Drive</string>
+    <string name="google_drive_backup_summary">Salvar sua lista de aniversários no Google Drive</string>
     <string name="google_drive_backup_progress">Fazendo backup no Google Drive…</string>
     <string name="backup_complete">Backup concluído</string>
     <string name="google_drive_restore">Restaurar do Google Drive</string>
-    <string name="google_drive_restore_summary">Restaurar banco de dados do Google Drive</string>
+    <string name="google_drive_restore_summary">Restaurar sua lista de aniversários de um backup do Google Drive</string>
     <string name="google_drive_restore_progress">Restaurando do Google Drive…</string>
-    <string name="recover_records_error">Não foi possível recuperar os registros</string>
-    <string name="records_recovered">Registros recuperados</string>
-    <string name="restore_confirm_title">Restaurar backup</string>
-    <string name="restore_confirm_message">Restaurar registros de %1$s? Registros: %2$s.</string>
+    <string name="recover_records_error">Não foi possível restaurar os registros</string>
+    <string name="records_recovered">Registros restaurados</string>
+    <string name="restore_confirm_title">Restaurar backup?</string>
+    <string name="restore_confirm_message">Restaurar aniversários de %1$s (%2$s registros)?</string>
     <string name="restore_button">Restaurar</string>
     <string name="restore_unknown">desconhecido</string>
     <string name="upload_error">Erro de envio: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Deixe uma contribuição única para ajudar nas próximas atualizações</string>
     <string name="watch_video_title">Assistir a anúncio em vídeo</string>
     <string name="ad_rewarded_summary">Apoie o app de graça assistindo a um anúncio curto</string>
-    <string name="ad_rewarded_unavailable">O vídeo não está disponível agora — tente novamente mais tarde</string>
+    <string name="ad_rewarded_unavailable">O vídeo não está disponível no momento. Tente novamente mais tarde.</string>
 
     <!-- About -->
     <string name="about">Sobre</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">Política de privacidade</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Por que o lembrete não funciona?</string>
-    <string name="help_description">Alguns aparelhos Android restringem a atividade em segundo plano ou a inicialização automática para economizar bateria. Siga estes passos para que as notificações funcionem direito:</string>
+    <string name="help_header">Os lembretes não estão funcionando?</string>
+    <string name="help_description">Os recursos de economia de bateria do Android podem impedir que o app funcione em segundo plano ou inicie automaticamente. Siga estes passos para corrigir as notificações:</string>
     <string name="help_explanation_1">1. Confira se as notificações estão ativadas para o Birdays (Configurações &gt; Birdays &gt; Notificações).</string>
     <string name="help_delay_text">Em alguns aparelhos, as notificações podem atrasar.</string>
     <string name="help_exact_alarm">Permitir alarmes exatos</string>

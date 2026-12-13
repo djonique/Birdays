@@ -19,7 +19,7 @@
     <string name="famous">Вядомыя</string>
     <string name="age">Узрост:\u0020</string>
     <string name="happy_birthday">З днём нараджэння!</string>
-    <string name="web_search_error">Не ўдалося адкрыць спасылку — усталюйце браўзер</string>
+    <string name="web_search_error">Не ўдалося адкрыць пошук — усталюйце браўзер</string>
     <string name="delete_record_confirm">Выдаліць %1$s?</string>
     <string name="record_deleted">Запіс выдалены</string>
     <string name="undo">Адмяніць</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Апавяшчэнні</string>
     <string name="allow_notification">Дасылаць апавяшчэнні пра надыходзячыя дні нараджэння</string>
     <string name="notifications_time">Час апавяшчэння</string>
-    <string name="additional_notification">Дадатковае апавяшчэнне</string>
+    <string name="additional_notification">Папярэдні напамін</string>
 
     <string-array name="additional_notification_entries">
-        <item>Ніколі</item>
+        <item>Няма</item>
         <item>За 1 дзень</item>
         <item>За 2 дні</item>
         <item>За 3 дні</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Гук апавяшчэння</string>
-    <string name="ringtone_summary">Выберыце сігнал апавяшчэння. Па змаўчанні бярэцца гук з налад прылады</string>
+    <string name="ringtone_summary">Выберыце гук апавяшчэння або пакіньце сістэмны па змаўчанні</string>
     <string name="silent">Без гуку</string>
     <string name="help">Даведка</string>
     <string name="tap_here">Націсніце тут, калі апавяшчэнні не прыходзяць</string>
@@ -132,7 +132,7 @@
         <item>Вядомыя</item>
     </string-array>
 
-    <string name="displayed_age">Адлюстроўваемы ўзрост</string>
+    <string name="displayed_age">Паказ узросту</string>
 
     <string-array name="displayed_age_entries">
         <item>Бягучы</item>
@@ -148,14 +148,14 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Сінхранізацыя і рэзервовае капіраванне</string>
-    <string name="contacts_import_title">Імпарт кантактаў</string>
-    <string name="contacts_import_summary">Імпартаваць кантакты з прылады (падтрымліваецца ISO 8601)</string>
+    <string name="contacts_import_title">Імпарт з кантактаў</string>
+    <string name="contacts_import_summary">Імпартаваць дні нараджэння з кантактаў прылады (ISO 8601)</string>
     <string name="google_drive_backup">Рэзервовая копія на Google Дыску</string>
-    <string name="google_drive_backup_summary">Захаваць рэзервовую копію на Google Дыск</string>
+    <string name="google_drive_backup_summary">Захаваць спіс дзён нараджэння на Google Дыск</string>
     <string name="google_drive_backup_progress">Рэзервовае капіраванне на Google Дыск…</string>
     <string name="backup_complete">Рэзервовае капіраванне завершана</string>
     <string name="google_drive_restore">Аднаўленне з Google Дыска</string>
-    <string name="google_drive_restore_summary">Аднавіць базу даных з Google Дыска</string>
+    <string name="google_drive_restore_summary">Аднавіць спіс дзён нараджэння з Google Дыска</string>
     <string name="google_drive_restore_progress">Аднаўленне з Google Дыска…</string>
     <string name="recover_records_error">Не ўдалося аднавіць запісы</string>
     <string name="records_recovered">Запісы адноўлены</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Калі хочацца сказаць «дзякуй» за праграму</string>
     <string name="watch_video_title">Паглядзець рэкламнае відэа</string>
     <string name="ad_rewarded_summary">Бясплатны спосаб падтрымаць праект і дапамагчы яго развіццю</string>
-    <string name="ad_rewarded_unavailable">Відэа зараз недаступнае, паспрабуйце пазней</string>
+    <string name="ad_rewarded_unavailable">Відэа зараз недаступнае. Паспрабуйце пазней.</string>
 
     <!-- About -->
     <string name="about">Пра праграму</string>
@@ -199,7 +199,7 @@
     <!-- HelpActivity -->
     <string name="help_header">Чаму не прыходзяць напаміны?</string>
     <string name="help_description">На Android ёсць рэжым энергазберажэння, які абмяжоўвае працу праграм у фоне або перашкаджае аўтазапуску. Каб апавяшчэнні прыходзілі своечасова, выканайце простыя крокі:</string>
-    <string name="help_explanation_1">1. Праверце, што для Birdays дазволены апавяшчэнні (Налады &gt; Birdays &gt; Апавяшчэнні).</string>
+    <string name="help_explanation_1">1. Пераканайцеся, што для Birdays дазволены апавяшчэнні (Налады &gt; Birdays &gt; Апавяшчэнні).</string>
     <string name="help_delay_text">На некаторых прыладах апавяшчэнні могуць прыходзіць з затрымкай.</string>
     <string name="help_exact_alarm">Дазволіць дакладныя будзільнікі</string>
     <string name="help_explanation_2">2. Адключыце эканомію энергіі для Birdays (Налады &gt; Birdays &gt; Батарэя).</string>

@@ -10,14 +10,14 @@
     <string name="build_version">Wersja kompilacji</string>
 
     <!-- MainActivity -->
-    <string name="loading_contacts">Wczytuję kontakty…</string>
-    <string name="contacts_uploaded">Wczytano kontakty</string>
-    <string name="loading_contacts_error">Nie można zaimportować kontaktów: nieprawidłowy format daty</string>
-    <string name="permission_required">Do zaimportowania kontaktów potrzebne jest uprawnienie</string>
+    <string name="loading_contacts">Wczytywanie kontaktów…</string>
+    <string name="contacts_uploaded">Zaimportowano kontakty</string>
+    <string name="loading_contacts_error">Nie udało się zaimportować kontaktów: nieobsługiwany format daty</string>
+    <string name="permission_required">Do importowania urodzin potrzebne jest uprawnienie do kontaktów</string>
     <string name="snackbar_allow_text">Zezwól</string>
     <string name="all">Wszyscy</string>
     <string name="famous">Znani</string>
-    <string name="age">Aktualny wiek:\u0020</string>
+    <string name="age">Wiek:\u0020</string>
     <string name="happy_birthday">Wszystkiego najlepszego!</string>
     <string name="web_search_error">Nie można otworzyć wyszukiwania — zainstaluj przeglądarkę</string>
     <string name="delete_record_confirm">Usunąć %1$s?</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Powiadomienia</string>
     <string name="allow_notification">Wysyłaj powiadomienia o nadchodzących urodzinach</string>
     <string name="notifications_time">Godzina powiadomienia</string>
-    <string name="additional_notification">Dodatkowe przypomnienie</string>
+    <string name="additional_notification">Wcześniejsze przypomnienie</string>
 
     <string-array name="additional_notification_entries">
-        <item>Nigdy</item>
+        <item>Brak</item>
         <item>Dzień wcześniej</item>
         <item>2 dni wcześniej</item>
         <item>3 dni wcześniej</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Dźwięk powiadomienia</string>
-    <string name="ringtone_summary">Wybierz dźwięk powiadomienia (domyślnie: dźwięk urządzenia)</string>
+    <string name="ringtone_summary">Wybierz dźwięk powiadomienia lub użyj domyślnego dźwięku urządzenia</string>
     <string name="silent">Cisza</string>
     <string name="help">Pomoc</string>
     <string name="tap_here">Kliknij tutaj, jeśli nie dostajesz powiadomień</string>
@@ -148,18 +148,18 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronizacja i kopia zapasowa</string>
-    <string name="contacts_import_title">Importuj kontakty</string>
-    <string name="contacts_import_summary">Zaimportuj kontakty z urządzenia (obsługuje ISO 8601)</string>
+    <string name="contacts_import_title">Importuj z kontaktów</string>
+    <string name="contacts_import_summary">Importuj urodziny z kontaktów na urządzeniu (ISO 8601)</string>
     <string name="google_drive_backup">Kopia zapasowa na Dysku Google</string>
-    <string name="google_drive_backup_summary">Prześlij kopię bazy danych na Dysk Google</string>
+    <string name="google_drive_backup_summary">Zapisz listę urodzin na Dysku Google</string>
     <string name="google_drive_backup_progress">Tworzenie kopii na Dysku Google…</string>
     <string name="backup_complete">Utworzono kopię zapasową</string>
-    <string name="google_drive_restore">Przywracanie z Dysku Google</string>
-    <string name="google_drive_restore_summary">Przywróć bazę danych z Dysku Google</string>
+    <string name="google_drive_restore">Przywróć z Dysku Google</string>
+    <string name="google_drive_restore_summary">Przywróć listę urodzin z kopii na Dysku Google</string>
     <string name="google_drive_restore_progress">Przywracanie z Dysku Google…</string>
     <string name="recover_records_error">Nie udało się przywrócić wpisów</string>
     <string name="records_recovered">Przywrócono wpisy</string>
-    <string name="restore_confirm_title">Przywróć kopię zapasową</string>
+    <string name="restore_confirm_title">Przywrócić kopię zapasową?</string>
     <string name="restore_confirm_message">Przywrócić wpisy z %1$s? Wpisy: %2$s.</string>
     <string name="restore_button">Przywróć</string>
     <string name="restore_unknown">nieznany</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Przekaż jednorazowe wsparcie na kolejne aktualizacje</string>
     <string name="watch_video_title">Obejrzyj reklamę wideo</string>
     <string name="ad_rewarded_summary">Wesprzyj aplikację za darmo, oglądając krótką reklamę</string>
-    <string name="ad_rewarded_unavailable">Film jest teraz niedostępny — spróbuj ponownie później</string>
+    <string name="ad_rewarded_unavailable">Wideo jest teraz niedostępne. Spróbuj ponownie później.</string>
 
     <!-- About -->
     <string name="about">O aplikacji</string>
@@ -197,14 +197,14 @@
     <string name="privacy_policy">Polityka prywatności</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Dlaczego przypomnienie nie działa?</string>
-    <string name="help_description">Niektóre urządzenia z Androidem ograniczają działanie w tle lub autostart, aby oszczędzać baterię. Wykonaj te kroki, aby powiadomienia działały poprawnie:</string>
+    <string name="help_header">Przypomnienia nie działają?</string>
+    <string name="help_description">Funkcje oszczędzania energii w systemie Android mogą ograniczać działanie aplikacji w tle lub jej automatyczne uruchamianie. Wykonaj poniższe kroki, aby powiadomienia działały poprawnie:</string>
     <string name="help_explanation_1">1. Upewnij się, że powiadomienia dla Birdays są włączone (Ustawienia &gt; Birdays &gt; Powiadomienia).</string>
     <string name="help_delay_text">Na niektórych urządzeniach powiadomienia mogą przychodzić z opóźnieniem.</string>
     <string name="help_exact_alarm">Zezwalaj na dokładne alarmy</string>
     <string name="help_explanation_2">2. Wyłącz oszczędzanie baterii dla Birdays (Ustawienia &gt; Birdays &gt; Bateria).</string>
     <string name="help_settings">Otwórz ustawienia</string>
-    <string name="help_explanation_3">3. Jeśli używasz menedżerów zadań, czyścicieli pamięci lub aplikacji oszczędzających baterię (np. „Battery Saver”, „Clean Master”), które blokują działanie w tle, dodaj Birdays do wyjątków.</string>
+    <string name="help_explanation_3">3. Jeśli używasz menedżerów zadań, aplikacji do czyszczenia pamięci lub oszczędzania baterii (np. „Battery Saver”, „Clean Master”), które blokują działanie w tle, dodaj Birdays do wyjątków.</string>
     <string name="help_email_description">Masz pytania lub sugestie? Napisz na adres birdaysapp@gmail.com</string>
     <string name="send_email">Wyślij e-mail</string>
 

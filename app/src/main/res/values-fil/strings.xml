@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Naglo-load ng mga contact…</string>
-    <string name="contacts_uploaded">Na-load ang mga contact</string>
-    <string name="loading_contacts_error">Hindi ma-import ang mga contact: hindi tugma ang format ng petsa</string>
-    <string name="permission_required">Kailangan ng pahintulot para mag-import ng mga contact</string>
+    <string name="contacts_uploaded">Na-import na ang mga contact</string>
+    <string name="loading_contacts_error">Hindi ma-import ang mga contact dahil sa hindi sinusuportahang format ng petsa</string>
+    <string name="permission_required">Kailangan ng pahintulot sa Mga Contact para ma-import ang mga kaarawan</string>
     <string name="snackbar_allow_text">Payagan</string>
     <string name="all">Lahat</string>
     <string name="famous">Kilala</string>
     <string name="age">Edad:\u0020</string>
     <string name="happy_birthday">Maligayang kaarawan!</string>
-    <string name="web_search_error">Hindi mabuksan ang paghahanap — mag-install ng web browser</string>
+    <string name="web_search_error">Hindi mabuksan ang paghahanap. Mag-install ng web browser.</string>
     <string name="delete_record_confirm">Buburahin ba si %1$s?</string>
     <string name="record_deleted">Nabura ang tala</string>
     <string name="undo">I-undo</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Mga notification</string>
     <string name="allow_notification">Magpadala ng notification para sa mga paparating na kaarawan</string>
     <string name="notifications_time">Oras ng notification</string>
-    <string name="additional_notification">Karagdagang paalala</string>
+    <string name="additional_notification">Maagang paalala</string>
 
     <string-array name="additional_notification_entries">
-        <item>Hindi kailanman</item>
+        <item>Wala</item>
         <item>1 araw bago</item>
         <item>2 araw bago</item>
         <item>3 araw bago</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Tunog ng notification</string>
-    <string name="ringtone_summary">Pumili ng tunog para sa notification (default ang tunog ng device)</string>
+    <string name="ringtone_summary">Pumili ng tunog o gamitin ang default ng device</string>
     <string name="silent">Walang tunog</string>
     <string name="help">Tulong</string>
     <string name="tap_here">I-tap dito kung hindi dumarating ang mga notification</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sync at backup</string>
-    <string name="contacts_import_title">I-import ang mga contact</string>
-    <string name="contacts_import_summary">Mag-import ng mga contact mula sa device mo (sumusuporta sa ISO 8601)</string>
+    <string name="contacts_import_title">I-import mula sa mga contact</string>
+    <string name="contacts_import_summary">Mag-import ng mga kaarawan mula sa mga contact sa device (ISO 8601)</string>
     <string name="google_drive_backup">Backup sa Google Drive</string>
-    <string name="google_drive_backup_summary">I-save ang backup ng database sa Google Drive</string>
+    <string name="google_drive_backup_summary">I-save ang listahan ng kaarawan mo sa Google Drive</string>
     <string name="google_drive_backup_progress">Nagba-backup sa Google Drive…</string>
     <string name="backup_complete">Kumpleto na ang backup</string>
     <string name="google_drive_restore">I-restore mula sa Google Drive</string>
-    <string name="google_drive_restore_summary">Ibalik ang database mula sa Google Drive</string>
+    <string name="google_drive_restore_summary">I-restore ang listahan ng kaarawan mo mula sa backup sa Google Drive</string>
     <string name="google_drive_restore_progress">Nagre-restore mula sa Google Drive…</string>
     <string name="recover_records_error">Hindi naibalik ang mga tala</string>
     <string name="records_recovered">Naibalik ang mga tala</string>
-    <string name="restore_confirm_title">I-restore mula sa backup</string>
-    <string name="restore_confirm_message">I-restore ang mga tala mula sa %1$s? Mga tala: %2$s.</string>
+    <string name="restore_confirm_title">I-restore ang backup?</string>
+    <string name="restore_confirm_message">I-restore ang mga kaarawan mula sa %1$s (%2$s na entry)?</string>
     <string name="restore_button">I-restore</string>
     <string name="restore_unknown">hindi alam</string>
     <string name="upload_error">Error sa pag-upload: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Mag-iwan ng one-time tip para sa mga susunod na update</string>
     <string name="watch_video_title">Manood ng video ad</string>
     <string name="ad_rewarded_summary">Suportahan ang app nang libre sa panonood ng maikling ad</string>
-    <string name="ad_rewarded_unavailable">Hindi available ang video ngayon — pakisubukan ulit mamaya</string>
+    <string name="ad_rewarded_unavailable">Hindi available ang video ngayon. Subukan ulit mamaya.</string>
 
     <!-- About -->
     <string name="about">Tungkol sa app</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Patakaran sa privacy</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Bakit hindi dumarating ang paalala?</string>
-    <string name="help_description">Nililimitahan ng battery saver sa ilang Android device ang pagtakbo sa background o auto-start. Sundin ang mga hakbang na ito para gumana nang maayos ang mga notification:</string>
+    <string name="help_header">Hindi gumagana ang mga paalala?</string>
+    <string name="help_description">Maaaring pigilan ng mga feature sa pagtitipid ng baterya ng Android ang app na tumakbo sa background o magsimula sa pag-boot. Subukan ang mga hakbang na ito para maayos ang mga notification:</string>
     <string name="help_explanation_1">1. Tiyaking naka-on ang mga notification para sa Birdays (Mga setting &gt; Birdays &gt; Mga notification).</string>
     <string name="help_delay_text">Puwedeng maantala ang mga notification sa ilang device.</string>
     <string name="help_exact_alarm">Payagan ang mga eksaktong alarm</string>
-    <string name="help_explanation_2">2. I-off ang battery saver para sa Birdays (Mga setting &gt; Birdays &gt; Baterya).</string>
+    <string name="help_explanation_2">2. I-off ang mga paghihigpit sa baterya para sa Birdays (Mga setting &gt; Birdays &gt; Baterya).</string>
     <string name="help_settings">Buksan ang mga setting</string>
     <string name="help_explanation_3">3. Kung gumagamit ka ng task manager, cleaner, o battery saver app (tulad ng “Battery Saver” o “Clean Master”) na humaharang sa background, idagdag ang Birdays sa mga exception.</string>
     <string name="help_email_description">May tanong o mungkahi? Mag-email sa birdaysapp@gmail.com</string>

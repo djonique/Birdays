@@ -11,13 +11,13 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">正在載入聯絡人…</string>
-    <string name="contacts_uploaded">聯絡人已載入</string>
-    <string name="loading_contacts_error">無法匯入聯絡人：日期格式不支援</string>
-    <string name="permission_required">匯入聯絡人需要權限</string>
+    <string name="contacts_uploaded">已匯入聯絡人</string>
+    <string name="loading_contacts_error">日期格式不支援，無法匯入聯絡人</string>
+    <string name="permission_required">需要聯絡人權限才能匯入生日</string>
     <string name="snackbar_allow_text">允許</string>
     <string name="all">全部</string>
     <string name="famous">知名</string>
-    <string name="age">目前年齡:\u0020</string>
+    <string name="age">年齡:\u0020</string>
     <string name="happy_birthday">生日快樂！</string>
     <string name="web_search_error">無法開啟搜尋，請安裝瀏覽器</string>
     <string name="delete_record_confirm">刪除 %1$s 嗎？</string>
@@ -95,10 +95,10 @@
     <string name="notifications">通知</string>
     <string name="allow_notification">傳送即將到來的生日通知</string>
     <string name="notifications_time">通知時間</string>
-    <string name="additional_notification">額外提醒</string>
+    <string name="additional_notification">提前提醒</string>
 
     <string-array name="additional_notification_entries">
-        <item>從不</item>
+        <item>無</item>
         <item>提前 1 天</item>
         <item>提前 2 天</item>
         <item>提前 3 天</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">通知鈴聲</string>
-    <string name="ringtone_summary">選擇通知音效（預設使用裝置鈴聲）</string>
+    <string name="ringtone_summary">選擇音效或使用裝置預設音效</string>
     <string name="silent">靜音</string>
     <string name="help">說明</string>
     <string name="tap_here">收不到通知？點此查看</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同步與備份</string>
-    <string name="contacts_import_title">匯入聯絡人</string>
-    <string name="contacts_import_summary">從裝置匯入聯絡人（支援 ISO 8601）</string>
-    <string name="google_drive_backup">Google Drive 備份</string>
-    <string name="google_drive_backup_summary">將資料庫備份上傳至 Google Drive</string>
+    <string name="contacts_import_title">從聯絡人匯入</string>
+    <string name="contacts_import_summary">從裝置聯絡人匯入生日（ISO 8601）</string>
+    <string name="google_drive_backup">備份至 Google Drive</string>
+    <string name="google_drive_backup_summary">將生日清單儲存至 Google Drive</string>
     <string name="google_drive_backup_progress">正在備份至 Google Drive…</string>
     <string name="backup_complete">備份完成</string>
     <string name="google_drive_restore">從 Google Drive 還原</string>
-    <string name="google_drive_restore_summary">從 Google Drive 還原資料庫</string>
+    <string name="google_drive_restore_summary">從 Google Drive 備份還原生日清單</string>
     <string name="google_drive_restore_progress">正在從 Google Drive 還原…</string>
     <string name="recover_records_error">無法還原記錄</string>
     <string name="records_recovered">已還原記錄</string>
-    <string name="restore_confirm_title">從備份還原</string>
-    <string name="restore_confirm_message">要從 %1$s 還原記錄嗎？記錄數：%2$s。</string>
+    <string name="restore_confirm_title">還原備份？</string>
+    <string name="restore_confirm_message">要還原 %1$s 的生日（共 %2$s 筆）嗎？</string>
     <string name="restore_button">還原</string>
     <string name="restore_unknown">未知</string>
     <string name="upload_error">上傳錯誤：%s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">留下單次贊助，協助未來的更新</string>
     <string name="watch_video_title">觀看影片廣告</string>
     <string name="ad_rewarded_summary">觀看短廣告，免費支持應用程式</string>
-    <string name="ad_rewarded_unavailable">影片目前無法播放，請稍後再試</string>
+    <string name="ad_rewarded_unavailable">影片目前無法播放，請稍後再試。</string>
 
     <!-- About -->
     <string name="about">關於</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">隱私權政策</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">為什麼提醒沒有作用？</string>
-    <string name="help_description">部分 Android 裝置會透過省電模式封鎖背景執行或防止自動啟動。請按照以下步驟操作，讓通知正常運作：</string>
+    <string name="help_header">提醒沒有運作？</string>
+    <string name="help_description">Android 省電功能可能會阻止應用程式在背景執行或開機時啟動。請嘗試以下步驟以修復通知：</string>
     <string name="help_explanation_1">1. 請確認已允許 Birdays 傳送通知（設定 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">部分裝置上的通知可能會延遲。</string>
     <string name="help_exact_alarm">允許設定精準鬧鐘</string>
-    <string name="help_explanation_2">2. 關閉 Birdays 的省電模式（設定 &gt; Birdays &gt; 電池）。</string>
+    <string name="help_explanation_2">2. 關閉 Birdays 的電池限制（設定 &gt; Birdays &gt; 電池）。</string>
     <string name="help_settings">開啟設定</string>
     <string name="help_explanation_3">3. 若您安裝了會封鎖背景運作的工作管理員、記憶體清理或省電應用程式（例如「Battery Saver」、「Clean Master」等），請將 Birdays 加入例外清單。</string>
     <string name="help_email_description">如有任何問題或建議，歡迎來信至 birdaysapp@gmail.com</string>

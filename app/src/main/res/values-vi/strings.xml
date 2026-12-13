@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Đang tải danh bạ…</string>
-    <string name="contacts_uploaded">Đã tải danh bạ</string>
-    <string name="loading_contacts_error">Không thể nhập danh bạ: định dạng ngày không hợp lệ</string>
-    <string name="permission_required">Cần cấp quyền để nhập danh bạ</string>
+    <string name="contacts_uploaded">Đã nhập danh bạ</string>
+    <string name="loading_contacts_error">Không thể nhập danh bạ do định dạng ngày không được hỗ trợ</string>
+    <string name="permission_required">Cần quyền Danh bạ để nhập ngày sinh nhật</string>
     <string name="snackbar_allow_text">Cho phép</string>
     <string name="all">Tất cả</string>
     <string name="famous">Nổi tiếng</string>
-    <string name="age">Tuổi hiện tại:\u0020</string>
+    <string name="age">Tuổi:\u0020</string>
     <string name="happy_birthday">Chúc mừng sinh nhật!</string>
-    <string name="web_search_error">Không thể mở tìm kiếm — hãy cài trình duyệt</string>
+    <string name="web_search_error">Không thể mở tìm kiếm. Vui lòng cài đặt trình duyệt web.</string>
     <string name="delete_record_confirm">Xóa %1$s?</string>
     <string name="record_deleted">Đã xóa bản ghi</string>
     <string name="undo">Hoàn tác</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Thông báo</string>
     <string name="allow_notification">Gửi thông báo về sinh nhật sắp tới</string>
     <string name="notifications_time">Giờ thông báo</string>
-    <string name="additional_notification">Nhắc thêm</string>
+    <string name="additional_notification">Nhắc trước</string>
 
     <string-array name="additional_notification_entries">
-        <item>Không bao giờ</item>
+        <item>Không</item>
         <item>Trước 1 ngày</item>
         <item>Trước 2 ngày</item>
         <item>Trước 3 ngày</item>
@@ -116,14 +116,14 @@
     </string-array>
 
     <string name="notification_tone">Âm thông báo</string>
-    <string name="ringtone_summary">Chọn âm thông báo (mặc định: âm của thiết bị)</string>
+    <string name="ringtone_summary">Chọn âm thanh hoặc dùng mặc định của thiết bị</string>
     <string name="silent">Tắt tiếng</string>
     <string name="help">Trợ giúp</string>
     <string name="tap_here">Nhấn vào đây nếu không nhận được thông báo</string>
 
     <!-- General -->
     <string name="general">Chung</string>
-    <string name="night_mode">Chế độ tối</string>
+    <string name="night_mode">Giao diện tối</string>
     <string name="start_page">Màn hình chính</string>
 
     <string-array name="start_page_entries">
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Đồng bộ và sao lưu</string>
-    <string name="contacts_import_title">Nhập danh bạ</string>
-    <string name="contacts_import_summary">Nhập danh bạ từ thiết bị (hỗ trợ ISO 8601)</string>
+    <string name="contacts_import_title">Nhập từ danh bạ</string>
+    <string name="contacts_import_summary">Nhập sinh nhật từ danh bạ thiết bị (ISO 8601)</string>
     <string name="google_drive_backup">Sao lưu lên Google Drive</string>
-    <string name="google_drive_backup_summary">Tải bản sao lưu cơ sở dữ liệu lên Google Drive</string>
+    <string name="google_drive_backup_summary">Lưu danh sách sinh nhật của bạn lên Google Drive</string>
     <string name="google_drive_backup_progress">Đang sao lưu lên Google Drive…</string>
     <string name="backup_complete">Đã sao lưu xong</string>
     <string name="google_drive_restore">Khôi phục từ Google Drive</string>
-    <string name="google_drive_restore_summary">Khôi phục cơ sở dữ liệu từ Google Drive</string>
+    <string name="google_drive_restore_summary">Khôi phục danh sách sinh nhật từ bản sao lưu Google Drive</string>
     <string name="google_drive_restore_progress">Đang khôi phục từ Google Drive…</string>
     <string name="recover_records_error">Không thể khôi phục bản ghi</string>
     <string name="records_recovered">Đã khôi phục bản ghi</string>
-    <string name="restore_confirm_title">Khôi phục bản sao lưu</string>
-    <string name="restore_confirm_message">Khôi phục bản ghi từ %1$s? Bản ghi: %2$s.</string>
+    <string name="restore_confirm_title">Khôi phục bản sao lưu?</string>
+    <string name="restore_confirm_message">Khôi phục sinh nhật từ %1$s (%2$s mục)?</string>
     <string name="restore_button">Khôi phục</string>
     <string name="restore_unknown">không rõ</string>
     <string name="upload_error">Lỗi tải lên: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Gửi khoản ủng hộ một lần cho các bản cập nhật sắp tới</string>
     <string name="watch_video_title">Xem quảng cáo video</string>
     <string name="ad_rewarded_summary">Ủng hộ ứng dụng miễn phí bằng cách xem quảng cáo ngắn</string>
-    <string name="ad_rewarded_unavailable">Hiện chưa có video — hãy thử lại sau</string>
+    <string name="ad_rewarded_unavailable">Video hiện không khả dụng. Vui lòng thử lại sau.</string>
 
     <!-- About -->
     <string name="about">Giới thiệu</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Chính sách quyền riêng tư</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Vì sao lời nhắc không hoạt động?</string>
-    <string name="help_description">Một số thiết bị Android giới hạn chạy ngầm hoặc tự khởi động để tiết kiệm pin. Hãy làm theo các bước sau để thông báo hoạt động đúng:</string>
+    <string name="help_header">Lời nhắc không hoạt động?</string>
+    <string name="help_description">Các tính năng tiết kiệm pin của Android có thể ngăn ứng dụng chạy nền hoặc tự khởi động. Hãy thử các bước sau để sửa thông báo:</string>
     <string name="help_explanation_1">1. Kiểm tra xem thông báo đã được bật cho Birdays chưa (Cài đặt &gt; Birdays &gt; Thông báo).</string>
     <string name="help_delay_text">Trên một số thiết bị, thông báo có thể đến muộn hơn.</string>
     <string name="help_exact_alarm">Cho phép báo thức chính xác</string>
-    <string name="help_explanation_2">2. Tắt tiết kiệm pin cho Birdays (Cài đặt &gt; Birdays &gt; Pin).</string>
+    <string name="help_explanation_2">2. Tắt hạn chế pin cho Birdays (Cài đặt &gt; Birdays &gt; Pin).</string>
     <string name="help_settings">Mở cài đặt</string>
     <string name="help_explanation_3">3. Nếu bạn dùng trình quản lý tác vụ, trình dọn bộ nhớ hoặc ứng dụng tiết kiệm pin (như “Battery Saver”, “Clean Master”) chặn chạy ngầm, hãy thêm Birdays vào danh sách loại trừ.</string>
     <string name="help_email_description">Có câu hỏi hoặc góp ý? Gửi email tới birdaysapp@gmail.com</string>

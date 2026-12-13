@@ -95,10 +95,10 @@
     <string name="notifications">Сповіщення</string>
     <string name="allow_notification">Надсилати сповіщення про найближчі дні народження</string>
     <string name="notifications_time">Час сповіщення</string>
-    <string name="additional_notification">Додаткове сповіщення</string>
+    <string name="additional_notification">Попереднє нагадування</string>
 
     <string-array name="additional_notification_entries">
-        <item>Ніколи</item>
+        <item>Немає</item>
         <item>За 1 день</item>
         <item>За 2 дні</item>
         <item>За 3 дні</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Звук сповіщення</string>
-    <string name="ringtone_summary">Виберіть сигнал сповіщення. Типово використовується звук із налаштувань пристрою</string>
+    <string name="ringtone_summary">Виберіть звук сповіщення або використовуйте системний за замовчуванням</string>
     <string name="silent">Без звуку</string>
     <string name="help">Довідка</string>
     <string name="tap_here">Натисніть тут, якщо сповіщення не надходять</string>
@@ -148,14 +148,14 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхронізація та резервне копіювання</string>
-    <string name="contacts_import_title">Імпорт контактів</string>
-    <string name="contacts_import_summary">Імпортувати контакти з пристрою (підтримується ISO 8601)</string>
+    <string name="contacts_import_title">Імпорт із контактів</string>
+    <string name="contacts_import_summary">Імпортувати дні народження з контактів пристрою (ISO 8601)</string>
     <string name="google_drive_backup">Резервна копія на Google Диску</string>
-    <string name="google_drive_backup_summary">Зберегти резервну копію бази на Google Диск</string>
+    <string name="google_drive_backup_summary">Зберегти список днів народження на Google Диск</string>
     <string name="google_drive_backup_progress">Збереження на Google Диск…</string>
     <string name="backup_complete">Резервну копію збережено</string>
     <string name="google_drive_restore">Відновлення з Google Диска</string>
-    <string name="google_drive_restore_summary">Відновити базу даних із Google Диска</string>
+    <string name="google_drive_restore_summary">Відновити список днів народження з Google Диска</string>
     <string name="google_drive_restore_progress">Відновлення з Google Диска…</string>
     <string name="recover_records_error">Не вдалося відновити записи</string>
     <string name="records_recovered">Записи відновлено</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Якщо хочеться сказати «дякую» за застосунок</string>
     <string name="watch_video_title">Переглянути рекламне відео</string>
     <string name="ad_rewarded_summary">Безкоштовний спосіб підтримати проєкт і допомогти його розвитку</string>
-    <string name="ad_rewarded_unavailable">Відео зараз недоступне, спробуйте пізніше</string>
+    <string name="ad_rewarded_unavailable">Відео зараз недоступне. Спробуйте пізніше.</string>
 
     <!-- About -->
     <string name="about">Про застосунок</string>
@@ -199,10 +199,10 @@
     <!-- HelpActivity -->
     <string name="help_header">Чому не надходять нагадування?</string>
     <string name="help_description">На Android є режим енергоощадження, який обмежує роботу застосунків у фоні або заважає автозапуску. Щоб сповіщення надходили вчасно, виконайте прості кроки:</string>
-    <string name="help_explanation_1">1. Перевірте, що для Birdays дозволено сповіщення (Налаштування &gt; Birdays &gt; Сповіщення).</string>
+    <string name="help_explanation_1">1. Перевірте, чи дозволено сповіщення для Birdays (Налаштування &gt; Birdays &gt; Сповіщення).</string>
     <string name="help_delay_text">На деяких пристроях сповіщення можуть надходити із затримкою.</string>
     <string name="help_exact_alarm">Дозволити точні будильники</string>
-    <string name="help_explanation_2">2. Вимкніть енергоощадження для Birdays (Налаштування &gt; Birdays &gt; Батарея).</string>
+    <string name="help_explanation_2">2. Вимкніть обмеження батареї для Birdays (Налаштування &gt; Birdays &gt; Акумулятор).</string>
     <string name="help_settings">Відкрити налаштування</string>
     <string name="help_explanation_3">3. Якщо у вас встановлені диспетчери завдань, програми для очищення пам’яті чи енергоощадження («Battery Saver», «Clean Master» та подібні), які блокують роботу у фоні, додайте Birdays до винятків.</string>
     <string name="help_email_description">Якщо є запитання чи ідеї, напишіть мені на birdaysapp@gmail.com</string>

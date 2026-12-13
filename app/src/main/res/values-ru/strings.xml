@@ -18,7 +18,7 @@
     <string name="all">Все</string>
     <string name="famous">Известные</string>
     <string name="age">Возраст:\u0020</string>
-    <string name="happy_birthday">С днем рождения!</string>
+    <string name="happy_birthday">С днём рождения!</string>
     <string name="web_search_error">Не удалось открыть ссылку — установите браузер</string>
     <string name="delete_record_confirm">Удалить %1$s?</string>
     <string name="record_deleted">Запись удалена</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Уведомления</string>
     <string name="allow_notification">Присылать уведомления о предстоящих днях рождения</string>
     <string name="notifications_time">Время уведомления</string>
-    <string name="additional_notification">Дополнительное уведомление</string>
+    <string name="additional_notification">Предварительное напоминание</string>
 
     <string-array name="additional_notification_entries">
-        <item>Никогда</item>
+        <item>Нет</item>
         <item>За 1 день</item>
         <item>За 2 дня</item>
         <item>За 3 дня</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Звук уведомления</string>
-    <string name="ringtone_summary">Выберите сигнал уведомления. По умолчанию берется звук из настроек устройства</string>
+    <string name="ringtone_summary">Выберите звук уведомления или оставьте системный по умолчанию</string>
     <string name="silent">Без звука</string>
     <string name="help">Помощь</string>
     <string name="tap_here">Нажмите здесь, если уведомления не приходят</string>
@@ -144,18 +144,18 @@
     <string name="later">Позже</string>
     <string name="rate_app">Оценить приложение</string>
     <string name="share_app">Поделиться приложением</string>
-    <string name="share_text">Забываете поздравить близких, друзей или коллег с днем рождения? Birdays напомнит о важной дате!\n</string>
+    <string name="share_text">Забываете поздравить близких, друзей или коллег с днём рождения? Birdays напомнит о важной дате!\n</string>
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхронизация и резервное копирование</string>
-    <string name="contacts_import_title">Импорт контактов</string>
-    <string name="contacts_import_summary">Импортировать контакты с устройства (поддерживается ISO 8601)</string>
-    <string name="google_drive_backup">Бэкап в Google Диск</string>
-    <string name="google_drive_backup_summary">Сохранить резервную копию в Google Диск</string>
-    <string name="google_drive_backup_progress">Резервное копирование в Google Диск…</string>
+    <string name="contacts_import_title">Импорт из контактов</string>
+    <string name="contacts_import_summary">Импортировать дни рождения из контактов устройства (ISO 8601)</string>
+    <string name="google_drive_backup">Резервная копия на Google Диске</string>
+    <string name="google_drive_backup_summary">Сохранить список дней рождения на Google Диск</string>
+    <string name="google_drive_backup_progress">Резервное копирование на Google Диск…</string>
     <string name="backup_complete">Резервное копирование завершено</string>
-    <string name="google_drive_restore">Восстановление из Google Диска</string>
-    <string name="google_drive_restore_summary">Восстановить базу данных с Google Диска</string>
+    <string name="google_drive_restore">Восстановление с Google Диска</string>
+    <string name="google_drive_restore_summary">Восстановить список дней рождения с Google Диска</string>
     <string name="google_drive_restore_progress">Восстановление из Google Диска…</string>
     <string name="recover_records_error">Не удалось восстановить записи</string>
     <string name="records_recovered">Записи восстановлены</string>
@@ -174,7 +174,7 @@
     <!-- Advertising -->
     <string name="advertising">Реклама</string>
     <string name="about_ad_title">Почему я вижу рекламу?</string>
-    <string name="about_ad_summary">Весь доход от рекламы идет на развитие приложения</string>
+    <string name="about_ad_summary">Весь доход от рекламы идёт на развитие приложения</string>
     <string name="show_ads">Показывать рекламу</string>
     <string name="show_ads_summary">Отключите рекламу, посмотрев короткое видео</string>
     <string name="ad_watch_full_video_to_disable">Досмотрите видео до конца, чтобы отключить рекламу</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Если хочется сказать «спасибо» за приложение</string>
     <string name="watch_video_title">Посмотреть рекламное видео</string>
     <string name="ad_rewarded_summary">Бесплатный способ поддержать проект и помочь его развитию</string>
-    <string name="ad_rewarded_unavailable">Видео сейчас недоступно, попробуйте позже</string>
+    <string name="ad_rewarded_unavailable">Видео сейчас недоступно. Попробуйте позже.</string>
 
     <!-- About -->
     <string name="about">О приложении</string>
@@ -204,7 +204,7 @@
     <string name="help_exact_alarm">Разрешить точные будильники</string>
     <string name="help_explanation_2">2. Отключите экономию энергии для Birdays (Настройки &gt; Birdays &gt; Батарея).</string>
     <string name="help_settings">Открыть настройки</string>
-    <string name="help_explanation_3">3. Если у вас установлены менеджеры задач, приложения для очистки памяти или энергосбережения («Battery Saver», «Clean Master» и подобные), которые блокируют работу приложений в фоновом режиме, добавьте Birdays в исключения.</string>
+    <string name="help_explanation_3">3. Если у вас установлены диспетчеры задач, приложения для очистки памяти или энергосбережения («Battery Saver», «Clean Master» и подобные), которые блокируют фоновую работу приложений, добавьте Birdays в исключения.</string>
     <string name="help_email_description">Если есть вопросы или идеи, напишите мне на birdaysapp@gmail.com</string>
     <string name="send_email">Отправить письмо</string>
 

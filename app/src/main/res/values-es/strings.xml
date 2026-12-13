@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Cargando contactos…</string>
-    <string name="contacts_uploaded">Contactos cargados</string>
-    <string name="loading_contacts_error">No se pudieron importar los contactos: formato de fecha no válido</string>
-    <string name="permission_required">Se necesita permiso para importar contactos</string>
+    <string name="contacts_uploaded">Contactos importados</string>
+    <string name="loading_contacts_error">No se pudieron importar los contactos: formato de fecha no compatible</string>
+    <string name="permission_required">Se necesita permiso de Contactos para importar cumpleaños</string>
     <string name="snackbar_allow_text">Permitir</string>
     <string name="all">Todos</string>
     <string name="famous">Famosos</string>
-    <string name="age">Edad actual:\u0020</string>
+    <string name="age">Edad:\u0020</string>
     <string name="happy_birthday">¡Feliz cumpleaños!</string>
-    <string name="web_search_error">No se puede abrir la búsqueda; instala un navegador web</string>
+    <string name="web_search_error">No se pudo abrir la búsqueda. Instala un navegador web.</string>
     <string name="delete_record_confirm">¿Eliminar a %1$s?</string>
     <string name="record_deleted">Registro eliminado</string>
     <string name="undo">Deshacer</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Notificaciones</string>
     <string name="allow_notification">Recibir notificaciones de próximos cumpleaños</string>
     <string name="notifications_time">Hora de notificación</string>
-    <string name="additional_notification">Aviso adicional</string>
+    <string name="additional_notification">Recordatorio anticipado</string>
 
     <string-array name="additional_notification_entries">
-        <item>Nunca</item>
+        <item>Ninguno</item>
         <item>1 día antes</item>
         <item>2 días antes</item>
         <item>3 días antes</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Tono de notificación</string>
-    <string name="ringtone_summary">Elige un tono de aviso (por defecto se usa el del dispositivo)</string>
+    <string name="ringtone_summary">Elige un sonido o usa el predeterminado del dispositivo</string>
     <string name="silent">Silencio</string>
     <string name="help">Ayuda</string>
     <string name="tap_here">Toca aquí si no recibes notificaciones</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronización y copias de seguridad</string>
-    <string name="contacts_import_title">Importar contactos</string>
-    <string name="contacts_import_summary">Importa los contactos de tu dispositivo (compatible con ISO 8601)</string>
+    <string name="contacts_import_title">Importar desde contactos</string>
+    <string name="contacts_import_summary">Importar cumpleaños desde los contactos del dispositivo (ISO 8601)</string>
     <string name="google_drive_backup">Copia de seguridad en Google Drive</string>
-    <string name="google_drive_backup_summary">Guarda una copia de la base de datos en Google Drive</string>
+    <string name="google_drive_backup_summary">Guardar tu lista de cumpleaños en Google Drive</string>
     <string name="google_drive_backup_progress">Guardando copia en Google Drive…</string>
     <string name="backup_complete">Copia de seguridad completada</string>
     <string name="google_drive_restore">Restaurar desde Google Drive</string>
-    <string name="google_drive_restore_summary">Restaura la base de datos desde Google Drive</string>
+    <string name="google_drive_restore_summary">Restaurar tu lista de cumpleaños desde una copia en Google Drive</string>
     <string name="google_drive_restore_progress">Restaurando desde Google Drive…</string>
     <string name="recover_records_error">No se pudieron recuperar los registros</string>
     <string name="records_recovered">Registros recuperados</string>
-    <string name="restore_confirm_title">Restaurar copia de seguridad</string>
-    <string name="restore_confirm_message">¿Restaurar los registros de %1$s? Registros: %2$s.</string>
+    <string name="restore_confirm_title">¿Restaurar copia de seguridad?</string>
+    <string name="restore_confirm_message">¿Restaurar los cumpleaños de %1$s (%2$s entradas)?</string>
     <string name="restore_button">Restaurar</string>
     <string name="restore_unknown">desconocida</string>
     <string name="upload_error">Error al subir: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Deja una aportación puntual para futuras actualizaciones</string>
     <string name="watch_video_title">Ver un anuncio de vídeo</string>
     <string name="ad_rewarded_summary">Apoya la app gratis viendo un anuncio corto</string>
-    <string name="ad_rewarded_unavailable">El vídeo no está disponible ahora; inténtalo más tarde</string>
+    <string name="ad_rewarded_unavailable">El vídeo no está disponible en este momento. Inténtalo más tarde.</string>
 
     <!-- About -->
     <string name="about">Acerca de</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">Política de privacidad</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">¿Por qué no llegan los avisos?</string>
-    <string name="help_description">Algunos dispositivos Android limitan el segundo plano o el inicio automático para ahorrar batería. Sigue estos pasos para que las notificaciones funcionen bien:</string>
+    <string name="help_header">¿No funcionan los recordatorios?</string>
+    <string name="help_description">Las funciones de ahorro de batería de Android pueden impedir que la app se ejecute en segundo plano o se inicie automáticamente. Prueba estos pasos para solucionar las notificaciones:</string>
     <string name="help_explanation_1">1. Comprueba que las notificaciones estén activadas para Birdays (Ajustes &gt; Birdays &gt; Notificaciones).</string>
     <string name="help_delay_text">En algunos dispositivos las notificaciones pueden llegar con retraso.</string>
     <string name="help_exact_alarm">Permitir alarmas exactas</string>

@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Läser in kontakter…</string>
-    <string name="contacts_uploaded">Kontakter inlästa</string>
-    <string name="loading_contacts_error">Kunde inte importera kontakter: ogiltigt datumformat</string>
-    <string name="permission_required">Behörighet krävs för att importera kontakter</string>
+    <string name="contacts_uploaded">Kontakter importerade</string>
+    <string name="loading_contacts_error">Kunde inte importera kontakter på grund av ett datumformat som inte stöds</string>
+    <string name="permission_required">Behörighet till Kontakter krävs för att importera födelsedagar</string>
     <string name="snackbar_allow_text">Tillåt</string>
     <string name="all">Alla</string>
     <string name="famous">Kända</string>
-    <string name="age">Nuvarande ålder:\u0020</string>
+    <string name="age">Ålder:\u0020</string>
     <string name="happy_birthday">Grattis på födelsedagen!</string>
-    <string name="web_search_error">Kunde inte öppna sökningen – installera en webbläsare</string>
+    <string name="web_search_error">Kunde inte öppna sökningen. Installera en webbläsare.</string>
     <string name="delete_record_confirm">Ta bort %1$s?</string>
     <string name="record_deleted">Posten borttagen</string>
     <string name="undo">Ångra</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Aviseringar</string>
     <string name="allow_notification">Skicka aviseringar om kommande födelsedagar</string>
     <string name="notifications_time">Aviseringstid</string>
-    <string name="additional_notification">Extra påminnelse</string>
+    <string name="additional_notification">Tidig påminnelse</string>
 
     <string-array name="additional_notification_entries">
-        <item>Aldrig</item>
+        <item>Ingen</item>
         <item>1 dag före</item>
         <item>2 dagar före</item>
         <item>3 dagar före</item>
@@ -116,14 +116,14 @@
     </string-array>
 
     <string name="notification_tone">Aviseringsljud</string>
-    <string name="ringtone_summary">Välj aviseringsljud (standard: enhetens ljud)</string>
+    <string name="ringtone_summary">Välj ett ljud eller använd enhetens standardljud</string>
     <string name="silent">Tyst</string>
     <string name="help">Hjälp</string>
     <string name="tap_here">Tryck här om du inte får aviseringar</string>
 
     <!-- General -->
     <string name="general">Allmänt</string>
-    <string name="night_mode">Mörkt läge</string>
+    <string name="night_mode">Mörkt tema</string>
     <string name="start_page">Startskärm</string>
 
     <string-array name="start_page_entries">
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering och säkerhetskopia</string>
-    <string name="contacts_import_title">Importera kontakter</string>
-    <string name="contacts_import_summary">Importera kontakter från enheten (stöder ISO 8601)</string>
+    <string name="contacts_import_title">Importera från kontakter</string>
+    <string name="contacts_import_summary">Importera födelsedagar från enhetens kontakter (ISO 8601)</string>
     <string name="google_drive_backup">Säkerhetskopiera till Google Drive</string>
-    <string name="google_drive_backup_summary">Ladda upp en säkerhetskopia av databasen till Google Drive</string>
+    <string name="google_drive_backup_summary">Spara din födelsedagslista på Google Drive</string>
     <string name="google_drive_backup_progress">Säkerhetskopierar till Google Drive…</string>
     <string name="backup_complete">Säkerhetskopiering klar</string>
     <string name="google_drive_restore">Återställ från Google Drive</string>
-    <string name="google_drive_restore_summary">Återställ databasen från Google Drive</string>
+    <string name="google_drive_restore_summary">Återställ din födelsedagslista från en säkerhetskopia på Google Drive</string>
     <string name="google_drive_restore_progress">Återställer från Google Drive…</string>
     <string name="recover_records_error">Kunde inte återställa poster</string>
     <string name="records_recovered">Poster återställda</string>
-    <string name="restore_confirm_title">Återställ säkerhetskopia</string>
-    <string name="restore_confirm_message">Återställ poster från %1$s? Poster: %2$s.</string>
+    <string name="restore_confirm_title">Återställa säkerhetskopia?</string>
+    <string name="restore_confirm_message">Återställa födelsedagar från %1$s (%2$s poster)?</string>
     <string name="restore_button">Återställ</string>
     <string name="restore_unknown">okänd</string>
     <string name="upload_error">Uppladdningsfel: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Lämna ett engångsbidrag till kommande uppdateringar</string>
     <string name="watch_video_title">Titta på en videoannons</string>
     <string name="ad_rewarded_summary">Stöd appen gratis genom att se en kort annons</string>
-    <string name="ad_rewarded_unavailable">Videon är inte tillgänglig just nu — försök igen senare</string>
+    <string name="ad_rewarded_unavailable">Videon är inte tillgänglig just nu. Försök igen senare.</string>
 
     <!-- About -->
     <string name="about">Om</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Integritetspolicy</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Varför fungerar inte påminnelsen?</string>
-    <string name="help_description">Vissa Android-enheter begränsar bakgrundsaktivitet eller autostart för att spara batteri. Följ dessa steg för att aviseringar ska fungera som de ska:</string>
+    <string name="help_header">Fungerar inte påminnelserna?</string>
+    <string name="help_description">Androids batterisparfunktioner kan hindra appen från att köras i bakgrunden eller starta automatiskt. Prova dessa steg för att åtgärda aviseringar:</string>
     <string name="help_explanation_1">1. Kontrollera att aviseringar är tillåtna för Birdays (Inställningar &gt; Birdays &gt; Aviseringar).</string>
     <string name="help_delay_text">På vissa enheter kan aviseringar bli försenade.</string>
     <string name="help_exact_alarm">Tillåt exakta larm</string>
-    <string name="help_explanation_2">2. Stäng av batterisparläget för Birdays (Inställningar &gt; Birdays &gt; Batteri).</string>
+    <string name="help_explanation_2">2. Inaktivera batteribegränsningar för Birdays (Inställningar &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Öppna inställningar</string>
     <string name="help_explanation_3">3. Om du använder aktivitetshanterare, minnesrensare eller batterisparappar (som ”Battery Saver” eller ”Clean Master”) som blockerar bakgrundsaktivitet, lägger du till Birdays i undantagen.</string>
     <string name="help_email_description">Har du frågor eller förslag? Skicka ett mejl till birdaysapp@gmail.com</string>

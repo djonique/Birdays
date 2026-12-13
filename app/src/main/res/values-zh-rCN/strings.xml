@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">正在加载联系人…</string>
-    <string name="contacts_uploaded">联系人已加载</string>
-    <string name="loading_contacts_error">无法导入联系人：日期格式不支持</string>
-    <string name="permission_required">导入联系人需要相应权限</string>
+    <string name="contacts_uploaded">已导入联系人</string>
+    <string name="loading_contacts_error">日期格式不受支持，无法导入联系人</string>
+    <string name="permission_required">需要通讯录权限才能导入生日</string>
     <string name="snackbar_allow_text">允许</string>
     <string name="all">全部</string>
     <string name="famous">名人</string>
-    <string name="age">当前年龄:\u0020</string>
+    <string name="age">年龄:\u0020</string>
     <string name="happy_birthday">生日快乐！</string>
-    <string name="web_search_error">无法打开搜索，请安装浏览器</string>
+    <string name="web_search_error">无法打开搜索，请安装网页浏览器</string>
     <string name="delete_record_confirm">删除 %1$s 吗？</string>
     <string name="record_deleted">已删除记录</string>
     <string name="undo">撤销</string>
@@ -95,10 +95,10 @@
     <string name="notifications">通知</string>
     <string name="allow_notification">发送即将到来的生日通知</string>
     <string name="notifications_time">通知时间</string>
-    <string name="additional_notification">额外提醒</string>
+    <string name="additional_notification">提前提醒</string>
 
     <string-array name="additional_notification_entries">
-        <item>从不</item>
+        <item>无</item>
         <item>提前 1 天</item>
         <item>提前 2 天</item>
         <item>提前 3 天</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">通知铃声</string>
-    <string name="ringtone_summary">选择通知铃声（默认使用设备铃声）</string>
+    <string name="ringtone_summary">选择提示音或使用设备默认铃声</string>
     <string name="silent">静音</string>
     <string name="help">帮助</string>
     <string name="tap_here">收不到通知？点此查看</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同步与备份</string>
-    <string name="contacts_import_title">导入联系人</string>
-    <string name="contacts_import_summary">从设备导入联系人（支持 ISO 8601）</string>
-    <string name="google_drive_backup">Google Drive 备份</string>
-    <string name="google_drive_backup_summary">将数据库备份上传到 Google Drive</string>
+    <string name="contacts_import_title">从通讯录导入</string>
+    <string name="contacts_import_summary">从设备通讯录导入生日（ISO 8601）</string>
+    <string name="google_drive_backup">备份到 Google Drive</string>
+    <string name="google_drive_backup_summary">将生日列表保存到 Google Drive</string>
     <string name="google_drive_backup_progress">正在备份到 Google Drive…</string>
     <string name="backup_complete">备份完成</string>
     <string name="google_drive_restore">从 Google Drive 恢复</string>
-    <string name="google_drive_restore_summary">从 Google Drive 恢复数据库</string>
+    <string name="google_drive_restore_summary">从 Google Drive 备份恢复生日列表</string>
     <string name="google_drive_restore_progress">正在从 Google Drive 恢复…</string>
     <string name="recover_records_error">无法恢复记录</string>
     <string name="records_recovered">已恢复记录</string>
-    <string name="restore_confirm_title">从备份恢复</string>
-    <string name="restore_confirm_message">要从 %1$s 恢复记录吗？记录数：%2$s。</string>
+    <string name="restore_confirm_title">恢复备份？</string>
+    <string name="restore_confirm_message">要恢复 %1$s 的生日（共 %2$s 条）吗？</string>
     <string name="restore_button">恢复</string>
     <string name="restore_unknown">未知</string>
     <string name="upload_error">上传失败：%s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">一次性支持，助力后续更新</string>
     <string name="watch_video_title">观看视频广告</string>
     <string name="ad_rewarded_summary">观看短广告，免费支持应用</string>
-    <string name="ad_rewarded_unavailable">视频暂时无法播放，请稍后再试</string>
+    <string name="ad_rewarded_unavailable">视频暂时不可用，请稍后再试。</string>
 
     <!-- About -->
     <string name="about">关于</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">隐私政策</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">为什么提醒没有生效？</string>
-    <string name="help_description">部分 Android 设备会通过省电策略限制后台运行或自启动。按以下步骤操作，可确保通知正常送达：</string>
+    <string name="help_header">提醒没有生效？</string>
+    <string name="help_description">Android 省电功能可能会阻止应用在后台运行或开机自启。请尝试以下步骤来修复通知：</string>
     <string name="help_explanation_1">1. 确认已允许 Birdays 发送通知（设置 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">部分设备上的通知可能会有延迟。</string>
     <string name="help_exact_alarm">允许精确闹钟</string>
-    <string name="help_explanation_2">2. 关闭 Birdays 的省电限制（设置 &gt; Birdays &gt; 电池）。</string>
+    <string name="help_explanation_2">2. 关闭 Birdays 的电池限制（设置 &gt; Birdays &gt; 电池）。</string>
     <string name="help_settings">打开设置</string>
     <string name="help_explanation_3">3. 若安装了阻止后台运行的任务管理器、内存清理或省电工具（如“Battery Saver”、“Clean Master”等），请将 Birdays 加入白名单/例外。</string>
     <string name="help_email_description">如有疑问或建议，欢迎发送邮件至 birdaysapp@gmail.com</string>

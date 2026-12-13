@@ -11,16 +11,16 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Névjegyek betöltése…</string>
-    <string name="contacts_uploaded">Névjegyek betöltve</string>
-    <string name="loading_contacts_error">Nem sikerült a névjegyek importálása: nem szabványos dátumformátum</string>
-    <string name="permission_required">Engedély szükséges a névjegyek importálásához</string>
+    <string name="contacts_uploaded">Névjegyek importálva</string>
+    <string name="loading_contacts_error">Nem sikerült a névjegyek importálása: nem támogatott dátumformátum</string>
+    <string name="permission_required">A születésnapok importálásához Névjegyek engedély szükséges</string>
     <string name="snackbar_allow_text">Engedélyezés</string>
     <string name="all">Összes</string>
     <string name="famous">Hírességek</string>
-    <string name="age">Jelenlegi életkor:\u0020</string>
+    <string name="age">Életkor:\u0020</string>
     <string name="happy_birthday">Boldog születésnapot!</string>
-    <string name="web_search_error">A művelet nem hajtható végre, telepítsen webböngészőt</string>
-    <string name="delete_record_confirm">Törli ezt: %1$s?</string>
+    <string name="web_search_error">Nem sikerült megnyitni a keresést. Telepíts egy böngészőt.</string>
+    <string name="delete_record_confirm">%1$s törlése?</string>
     <string name="record_deleted">Bejegyzés törölve</string>
     <string name="undo">Visszavonás</string>
     <string name="add_record">Bejegyzés hozzáadása</string>
@@ -49,7 +49,7 @@
     <string name="add_from_contacts">Hozzáadás a névjegyekből</string>
     <string name="activity_not_found_error">A művelet nem végezhető el ezen az eszközön</string>
     <string name="name">Név</string>
-    <string name="error_hint">Adjon meg egy nevet</string>
+    <string name="error_hint">Adj meg egy nevet</string>
     <string name="phone_number">Telefonszám</string>
     <string name="pick_date">Dátum kiválasztása</string>
     <string name="wrong_date">Érvénytelen dátum</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Értesítések</string>
     <string name="allow_notification">Értesítések küldése a közelgő születésnapokról</string>
     <string name="notifications_time">Értesítés ideje</string>
-    <string name="additional_notification">További értesítés</string>
+    <string name="additional_notification">Előzetes emlékeztető</string>
 
     <string-array name="additional_notification_entries">
-        <item>Soha</item>
+        <item>Nincs</item>
         <item>1 nappal előtte</item>
         <item>2 nappal előtte</item>
         <item>3 nappal előtte</item>
@@ -116,10 +116,10 @@
     </string-array>
 
     <string name="notification_tone">Értesítési hang</string>
-    <string name="ringtone_summary">Értesítési hang kiválasztása (alapértelmezett: az eszköz hangja)</string>
+    <string name="ringtone_summary">Válassz értesítési hangot, vagy használd a készülék alapértelmezett hangját</string>
     <string name="silent">Néma</string>
     <string name="help">Súgó</string>
-    <string name="tap_here">Koppintson ide, ha nem érkeznek értesítések</string>
+    <string name="tap_here">Koppints ide, ha nem érkeznek értesítések</string>
 
     <!-- General -->
     <string name="general">Általános</string>
@@ -139,28 +139,28 @@
         <item>Következő</item>
     </string-array>
 
-    <string name="displayed_age_changes">A módosítások érvénybe lépéséhez indítsa újra az alkalmazást</string>
+    <string name="displayed_age_changes">A módosítás életbe léptetéséhez indítsd újra az alkalmazást</string>
     <string name="restart_now">Újraindítás most</string>
     <string name="later">Később</string>
     <string name="rate_app">Alkalmazás értékelése</string>
     <string name="share_app">Alkalmazás megosztása</string>
-    <string name="share_text">Gyakran elfelejti felköszönteni családtagjait, barátait vagy kollégáit születésnapjukon? A Birdays időben emlékeztet a fontos dátumra!\n</string>
+    <string name="share_text">Gyakran elfelejted felköszönteni családtagjaidat, barátaidat vagy kollégáidat a születésnapjukon? A Birdays időben emlékeztet a fontos dátumra!\n</string>
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Szinkronizálás és biztonsági mentés</string>
-    <string name="contacts_import_title">Névjegyek importálása</string>
-    <string name="contacts_import_summary">Névjegyek importálása az eszközről (ISO 8601 támogatással)</string>
-    <string name="google_drive_backup">Google Drive biztonsági mentés</string>
-    <string name="google_drive_backup_summary">Adatbázis-mentés feltöltése a Google Drive-ra</string>
+    <string name="contacts_import_title">Importálás a névjegyekből</string>
+    <string name="contacts_import_summary">Születésnapok importálása a készülék névjegyeiből (ISO 8601)</string>
+    <string name="google_drive_backup">Biztonsági mentés Google Drive-ra</string>
+    <string name="google_drive_backup_summary">Születésnapi lista mentése a Google Drive-ra</string>
     <string name="google_drive_backup_progress">Biztonsági mentés a Google Drive-ra…</string>
     <string name="backup_complete">Biztonsági mentés kész</string>
-    <string name="google_drive_restore">Visszaállítás a Google Drive-ról</string>
-    <string name="google_drive_restore_summary">Adatbázis visszaállítása a Google Drive-ról</string>
+    <string name="google_drive_restore">Visszaállítás Google Drive-ról</string>
+    <string name="google_drive_restore_summary">Születésnapi lista visszaállítása a Google Drive-ról</string>
     <string name="google_drive_restore_progress">Visszaállítás a Google Drive-ról…</string>
     <string name="recover_records_error">Nem sikerült visszaállítani a bejegyzéseket</string>
     <string name="records_recovered">Bejegyzések visszaállítva</string>
-    <string name="restore_confirm_title">Visszaállítás biztonsági mentésből</string>
-    <string name="restore_confirm_message">Visszaállítja a bejegyzéseket innen: %1$s? Bejegyzések száma: %2$s.</string>
+    <string name="restore_confirm_title">Visszaállítod a biztonsági mentést?</string>
+    <string name="restore_confirm_message">Visszaállítod a bejegyzéseket innen: %1$s (%2$s bejegyzés)?</string>
     <string name="restore_button">Visszaállítás</string>
     <string name="restore_unknown">ismeretlen</string>
     <string name="upload_error">Feltöltési hiba: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Egyszeri támogatás a jövőbeli frissítésekhez</string>
     <string name="watch_video_title">Videóhirdetés megtekintése</string>
     <string name="ad_rewarded_summary">Támogasd az appot ingyen egy rövid hirdetés megnézésével</string>
-    <string name="ad_rewarded_unavailable">A videó most nem érhető el — próbáld újra később</string>
+    <string name="ad_rewarded_unavailable">A videó most nem érhető el. Próbáld újra később.</string>
 
     <!-- About -->
     <string name="about">Névjegy</string>
@@ -197,15 +197,15 @@
     <string name="privacy_policy">Adatvédelmi szabályzat</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Miért nem működik az emlékeztető?</string>
-    <string name="help_description">Egyes Android-eszközök energiatakarékos módban korlátozzák a háttérben futást vagy az automatikus indítást. Az értesítések megfelelő működéséhez kövesse ezeket a lépéseket:</string>
-    <string name="help_explanation_1">1. Győződjön meg arról, hogy a Birdays értesítései engedélyezve vannak (Beállítások &gt; Birdays &gt; Értesítések).</string>
+    <string name="help_header">Nem működnek az emlékeztetők?</string>
+    <string name="help_description">Az Android energiatakarékos funkciói korlátozhatják az alkalmazás háttérben való futását vagy automatikus indulását. Kövesd ezeket a lépéseket az értesítések javításához:</string>
+    <string name="help_explanation_1">1. Ellenőrizd, hogy az értesítések engedélyezve vannak-e a Birdays számára (Beállítások &gt; Birdays &gt; Értesítések).</string>
     <string name="help_delay_text">Egyes eszközökön az értesítések késhetnek.</string>
     <string name="help_exact_alarm">Pontos ébresztések engedélyezése</string>
-    <string name="help_explanation_2">2. Kapcsolja ki az energiatakarékosságot a Birdays esetén (Beállítások &gt; Birdays &gt; Akkumulátor).</string>
+    <string name="help_explanation_2">2. Kapcsold ki az akkumulátorkorlátozást a Birdays esetén (Beállítások &gt; Birdays &gt; Akkumulátor).</string>
     <string name="help_settings">Beállítások megnyitása</string>
-    <string name="help_explanation_3">3. Ha olyan feladatkezelő, memóriatisztító vagy energiatakarékos alkalmazást használ (például „Battery Saver” vagy „Clean Master”), amely blokkolja a háttérműködést, vegye fel a Birdays alkalmazást a kivételek közé.</string>
-    <string name="help_email_description">Kérdése vagy javaslata van? Írjon a birdaysapp@gmail.com címre</string>
+    <string name="help_explanation_3">3. Ha feladatkezelőt, memóriatisztítót vagy akkumulátor-optimalizáló alkalmazást (például „Battery Saver” vagy „Clean Master”) használsz, amely blokkolja a háttértevékenységet, add hozzá a Birdays alkalmazást a kivételekhez.</string>
+    <string name="help_email_description">Kérdésed vagy javaslatod van? Írj a birdaysapp@gmail.com címre</string>
     <string name="send_email">E-mail küldése</string>
 
     <!-- Famous persons -->

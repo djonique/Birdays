@@ -13,13 +13,13 @@
     <string name="loading_contacts">Chargement des contacts…</string>
     <string name="contacts_uploaded">Contacts importés</string>
     <string name="loading_contacts_error">Impossible d\'importer les contacts : format de date non pris en charge</string>
-    <string name="permission_required">L\'autorisation d\'accéder aux contacts est requise pour l\'importation</string>
+    <string name="permission_required">L\'autorisation Contacts est requise pour importer les anniversaires</string>
     <string name="snackbar_allow_text">Autoriser</string>
     <string name="all">Tous</string>
     <string name="famous">Célébrités</string>
-    <string name="age">Âge actuel :\u0020</string>
+    <string name="age">Âge :\u0020</string>
     <string name="happy_birthday">Joyeux anniversaire !</string>
-    <string name="web_search_error">Impossible d\'ouvrir la recherche ; installez un navigateur web</string>
+    <string name="web_search_error">Impossible d\'ouvrir la recherche. Veuillez installer un navigateur web.</string>
     <string name="delete_record_confirm">Supprimer %1$s ?</string>
     <string name="record_deleted">Fiche supprimée</string>
     <string name="undo">Annuler</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Notifications</string>
     <string name="allow_notification">Recevoir des notifications pour les prochains anniversaires</string>
     <string name="notifications_time">Heure de notification</string>
-    <string name="additional_notification">Rappel supplémentaire</string>
+    <string name="additional_notification">Rappel anticipé</string>
 
     <string-array name="additional_notification_entries">
-        <item>Jamais</item>
+        <item>Aucun</item>
         <item>1 jour avant</item>
         <item>2 jours avant</item>
         <item>3 jours avant</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Son de notification</string>
-    <string name="ringtone_summary">Choisir un son pour les notifications (par défaut : celui du téléphone)</string>
+    <string name="ringtone_summary">Choisissez un son ou utilisez celui par défaut de l\'appareil</string>
     <string name="silent">Silencieux</string>
     <string name="help">Aide</string>
     <string name="tap_here">Touchez ici si vous ne recevez pas les notifications</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronisation et sauvegarde</string>
-    <string name="contacts_import_title">Importer les contacts</string>
-    <string name="contacts_import_summary">Importer les contacts depuis l\'appareil (ISO 8601 pris en charge)</string>
-    <string name="google_drive_backup">Sauvegarde Google Drive</string>
-    <string name="google_drive_backup_summary">Envoyer la sauvegarde de la base de données sur Google Drive</string>
+    <string name="contacts_import_title">Importer depuis Contacts</string>
+    <string name="contacts_import_summary">Importer les anniversaires depuis les contacts de l\'appareil (ISO 8601)</string>
+    <string name="google_drive_backup">Sauvegarder sur Google Drive</string>
+    <string name="google_drive_backup_summary">Enregistrer votre liste d\'anniversaires sur Google Drive</string>
     <string name="google_drive_backup_progress">Sauvegarde sur Google Drive…</string>
     <string name="backup_complete">Sauvegarde terminée</string>
     <string name="google_drive_restore">Restaurer depuis Google Drive</string>
-    <string name="google_drive_restore_summary">Restaurer la base de données depuis Google Drive</string>
+    <string name="google_drive_restore_summary">Restaurer votre liste d\'anniversaires depuis une sauvegarde Google Drive</string>
     <string name="google_drive_restore_progress">Restauration depuis Google Drive…</string>
     <string name="recover_records_error">Impossible de récupérer les fiches</string>
     <string name="records_recovered">Fiches récupérées</string>
-    <string name="restore_confirm_title">Restaurer la sauvegarde</string>
-    <string name="restore_confirm_message">Restaurer les fiches du %1$s ? Fiches : %2$s.</string>
+    <string name="restore_confirm_title">Restaurer la sauvegarde ?</string>
+    <string name="restore_confirm_message">Restaurer les anniversaires du %1$s (%2$s entrées) ?</string>
     <string name="restore_button">Restaurer</string>
     <string name="restore_unknown">inconnue</string>
     <string name="upload_error">Erreur d\'envoi : %s</string>
@@ -174,19 +174,19 @@
     <!-- Advertising -->
     <string name="advertising">Publicités</string>
     <string name="about_ad_title">Pourquoi je vois des publicités ?</string>
-    <string name="about_ad_summary">Tous les revenus publicitaires servent au développement de l\'app</string>
+    <string name="about_ad_summary">Tous les revenus publicitaires servent au développement de l\'application</string>
     <string name="show_ads">Afficher les publicités</string>
-    <string name="show_ads_summary">Regarde une courte vidéo pour désactiver les publicités</string>
-    <string name="ad_watch_full_video_to_disable">Regarde la vidéo en entier pour désactiver les publicités</string>
+    <string name="show_ads_summary">Regardez une courte vidéo pour désactiver les publicités</string>
+    <string name="ad_watch_full_video_to_disable">Regardez la vidéo en entier pour désactiver les publicités</string>
     <string name="ad_disabled_success">Publicités désactivées</string>
 
     <!-- Support project -->
-    <string name="support_project_category">Soutenir l\'app</string>
+    <string name="support_project_category">Soutenir l\'application</string>
     <string name="donate_title">Soutenir le développeur</string>
-    <string name="donate_summary">Fais un don ponctuel pour aider aux prochaines mises à jour</string>
+    <string name="donate_summary">Faites un don ponctuel pour soutenir les prochaines mises à jour</string>
     <string name="watch_video_title">Regarder une publicité vidéo</string>
-    <string name="ad_rewarded_summary">Soutiens l\'app gratuitement en regardant une courte pub</string>
-    <string name="ad_rewarded_unavailable">Vidéo indisponible pour le moment — réessaie plus tard</string>
+    <string name="ad_rewarded_summary">Soutenez l\'application gratuitement en regardant une courte publicité</string>
+    <string name="ad_rewarded_unavailable">La vidéo n\'est pas disponible pour le moment. Veuillez réessayer plus tard.</string>
 
     <!-- About -->
     <string name="about">À propos</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">Politique de confidentialité</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Pourquoi le rappel ne s\'affiche-t-il pas ?</string>
-    <string name="help_description">Certains appareils Android limitent l\'exécution en arrière-plan ou le démarrage automatique pour économiser la batterie. Suivez ces étapes pour que les notifications fonctionnent bien :</string>
+    <string name="help_header">Les rappels ne fonctionnent pas ?</string>
+    <string name="help_description">Les fonctionnalités d\'économie d\'énergie d\'Android peuvent empêcher l\'application de fonctionner en arrière-plan ou de démarrer automatiquement. Suivez ces étapes pour rétablir les notifications :</string>
     <string name="help_explanation_1">1. Vérifiez que les notifications sont activées pour Birdays (Paramètres &gt; Birdays &gt; Notifications).</string>
     <string name="help_delay_text">Sur certains appareils, les notifications peuvent arriver avec du retard.</string>
     <string name="help_exact_alarm">Autoriser les alarmes exactes</string>

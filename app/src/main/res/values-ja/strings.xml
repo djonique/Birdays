@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">連絡先を読み込み中…</string>
-    <string name="contacts_uploaded">連絡先を読み込みました</string>
-    <string name="loading_contacts_error">連絡先をインポートできません：日付の形式が正しくありません</string>
-    <string name="permission_required">連絡先をインポートするには権限が必要です</string>
+    <string name="contacts_uploaded">連絡先をインポートしました</string>
+    <string name="loading_contacts_error">サポートされていない日付形式のため、連絡先をインポートできませんでした</string>
+    <string name="permission_required">誕生日をインポートするには連絡先の権限が必要です</string>
     <string name="snackbar_allow_text">許可</string>
     <string name="all">すべて</string>
     <string name="famous">有名人</string>
-    <string name="age">現在の年齢:\u0020</string>
+    <string name="age">年齢:\u0020</string>
     <string name="happy_birthday">お誕生日おめでとう！</string>
-    <string name="web_search_error">検索を開けません。ウェブブラウザをインストールしてください</string>
+    <string name="web_search_error">検索を開けませんでした。ウェブブラウザをインストールしてください。</string>
     <string name="delete_record_confirm">%1$sを削除しますか？</string>
     <string name="record_deleted">削除しました</string>
     <string name="undo">元に戻す</string>
@@ -95,7 +95,7 @@
     <string name="notifications">通知</string>
     <string name="allow_notification">誕生日の通知を受け取る</string>
     <string name="notifications_time">通知の時刻</string>
-    <string name="additional_notification">追加リマインダー</string>
+    <string name="additional_notification">事前リマインダー</string>
 
     <string-array name="additional_notification_entries">
         <item>なし</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">通知音</string>
-    <string name="ringtone_summary">通知音を選択（デフォルトは端末の設定音）</string>
+    <string name="ringtone_summary">通知音を選択するか、端末のデフォルトを使用します</string>
     <string name="silent">サイレント</string>
     <string name="help">ヘルプ</string>
     <string name="tap_here">通知が届かない場合はここをタップ</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同期とバックアップ</string>
-    <string name="contacts_import_title">連絡先をインポート</string>
-    <string name="contacts_import_summary">端末から連絡先をインポート（ISO 8601対応）</string>
+    <string name="contacts_import_title">連絡先からインポート</string>
+    <string name="contacts_import_summary">端末の連絡先から誕生日をインポート（ISO 8601）</string>
     <string name="google_drive_backup">Google Driveにバックアップ</string>
-    <string name="google_drive_backup_summary">データベースのバックアップをGoogle Driveに保存</string>
+    <string name="google_drive_backup_summary">誕生日リストをGoogle Driveに保存</string>
     <string name="google_drive_backup_progress">Google Driveにバックアップ中…</string>
     <string name="backup_complete">バックアップ完了</string>
     <string name="google_drive_restore">Google Driveから復元</string>
-    <string name="google_drive_restore_summary">Google Driveからデータベースを復元</string>
+    <string name="google_drive_restore_summary">Google Driveのバックアップから誕生日リストを復元</string>
     <string name="google_drive_restore_progress">Google Driveから復元中…</string>
     <string name="recover_records_error">復元できませんでした</string>
     <string name="records_recovered">復元しました</string>
-    <string name="restore_confirm_title">バックアップから復元</string>
-    <string name="restore_confirm_message">%1$s からデータを復元しますか？（件数: %2$s）</string>
+    <string name="restore_confirm_title">バックアップを復元しますか？</string>
+    <string name="restore_confirm_message">%1$s の誕生日（%2$s件）を復元しますか？</string>
     <string name="restore_button">復元</string>
     <string name="restore_unknown">不明</string>
     <string name="upload_error">アップロードエラー: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">今後のアップデートの応援に1回限りの支援を送る</string>
     <string name="watch_video_title">動画広告を見る</string>
     <string name="ad_rewarded_summary">短い広告を見て、無料でアプリを応援</string>
-    <string name="ad_rewarded_unavailable">現在動画を再生できません。しばらくしてからお試しください</string>
+    <string name="ad_rewarded_unavailable">現在動画を利用できません。後でもう一度お試しください。</string>
 
     <!-- About -->
     <string name="about">アプリ情報</string>
@@ -197,8 +197,8 @@
     <string name="privacy_policy">プライバシーポリシー</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">リマインダーが届かないのはなぜ？</string>
-    <string name="help_description">一部のAndroid端末では、バッテリー節約のためにバックグラウンド動作や自動起動が制限されます。通知を正しく受け取るには次の手順をお試しください：</string>
+    <string name="help_header">リマインダーが動作しませんか？</string>
+    <string name="help_description">Androidの省電力機能により、アプリのバックグラウンド実行や自動起動が制限される場合があります。通知を修正するには次の手順をお試しください：</string>
     <string name="help_explanation_1">1. Birdaysの通知がオンになっているか確認します（設定 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">端末によっては通知の到着が遅れることがあります。</string>
     <string name="help_exact_alarm">正確なアラームを許可</string>

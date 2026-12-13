@@ -11,13 +11,13 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Asali n inermisen…</string>
-    <string name="contacts_uploaded">Inermisen ulin-d</string>
-    <string name="loading_contacts_error">Ur yezmir ara ad d-ykter inermisen: amasal n wazemz mačči d amagnu</string>
-    <string name="permission_required">Tesriḍ tasiregt i ukter n inermisen</string>
+    <string name="contacts_uploaded">Inermisen ttwaktren-d</string>
+    <string name="loading_contacts_error">Ur yezmir ara ad d-ikter inermisen: amasal n wazemz ur yettusefrak ara</string>
+    <string name="permission_required">Tesriḍ tasiregt n yinermisen i ukter n yimulliyen</string>
     <string name="snackbar_allow_text">Sireg</string>
     <string name="all">Meṛṛa</string>
     <string name="famous">Imdanen yettwassnen</string>
-    <string name="age">Awtay amiran:\u0020</string>
+    <string name="age">Awtay:\u0020</string>
     <string name="happy_birthday">Amulli ameggaz!</string>
     <string name="web_search_error">Ur yezmir ara ad yekemmel tigawt-a — sbedd iminig web</string>
     <string name="delete_record_confirm">Tebɣiḍ ad tekkseḍ %1$s?</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Ilɣa</string>
     <string name="allow_notification">Azen ilɣa i yimulliyen i d-iteddun</string>
     <string name="notifications_time">Akud n wulɣu</string>
-    <string name="additional_notification">Anekcum nniḍen</string>
+    <string name="additional_notification">Asmekti azikan</string>
 
     <string-array name="additional_notification_entries">
-        <item>Werǧin</item>
+        <item>Ulac</item>
         <item>1 n wass uqbel</item>
         <item>2 n wussan uqbel</item>
         <item>3 n wussan uqbel</item>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Amtawi d uḥraz</string>
-    <string name="contacts_import_title">Kter inermisen</string>
-    <string name="contacts_import_summary">Kter inermisen seg yibenk (yettusefrak ISO 8601)</string>
+    <string name="contacts_import_title">Kter-d seg yinermisen</string>
+    <string name="contacts_import_summary">Kter-d imulliyen seg yinermisen n yibenk (ISO 8601)</string>
     <string name="google_drive_backup">Aḥraz ɣer Google Drive</string>
-    <string name="google_drive_backup_summary">Sali aḥraz n taffa n yisefka ɣer Google Drive</string>
+    <string name="google_drive_backup_summary">Sekles tabdart-ik n yimulliyen deg Google Drive</string>
     <string name="google_drive_backup_progress">Aḥraz ɣer Google Drive…</string>
     <string name="backup_complete">Aḥraz yemmed</string>
     <string name="google_drive_restore">Err-d seg Google Drive</string>
-    <string name="google_drive_restore_summary">Err-d taffa n yisefka seg Google Drive</string>
+    <string name="google_drive_restore_summary">Err-d tabdart-ik n yimulliyen seg uḥraz n Google Drive</string>
     <string name="google_drive_restore_progress">Tirra-d seg Google Drive…</string>
     <string name="recover_records_error">Ur yezmir ara ad d-yerr ikalasen</string>
     <string name="records_recovered">Ikalasen uɣalen-d</string>
-    <string name="restore_confirm_title">Err-d seg uḥraz</string>
-    <string name="restore_confirm_message">Err-d ikalasen seg %1$s? Ikalasen: %2$s.</string>
+    <string name="restore_confirm_title">Err-d aḥraz?</string>
+    <string name="restore_confirm_message">Err-d imulliyen seg %1$s (%2$s n yikalasen)?</string>
     <string name="restore_button">Err-d</string>
     <string name="restore_unknown">ur yettwassen ara</string>
     <string name="upload_error">Tuccḍa deg usali: %s</string>
@@ -172,21 +172,21 @@
     <string name="search_error">Tuccḍa deg unadi: %s</string>
 
     <!-- Advertising -->
-    <string name="advertising">Adlis</string>
-    <string name="about_ad_title">Acimi ttwaliɣ adlis?</string>
-    <string name="about_ad_summary">Akk tadrimt n udlis tettṛuḥ i usnefli n usnas</string>
-    <string name="show_ads">Sken adlis</string>
-    <string name="show_ads_summary">Wali tavidyut tawezlant akken ad tessenseḍ adlis</string>
-    <string name="ad_watch_full_video_to_disable">Wali tavidyut armi d taggara akken ad tessenseḍ adlis</string>
-    <string name="ad_disabled_success">Adlis yensa</string>
+    <string name="advertising">Adellel</string>
+    <string name="about_ad_title">Acimi ttwaliɣ adellel?</string>
+    <string name="about_ad_summary">Akk tadrimt n udellel tettṛuḥ i usnefli n usnas</string>
+    <string name="show_ads">Sken adellel</string>
+    <string name="show_ads_summary">Wali tavidyut tawezlant akken ad tessenseḍ adellel</string>
+    <string name="ad_watch_full_video_to_disable">Wali tavidyut armi d taggara akken ad tessenseḍ adellel</string>
+    <string name="ad_disabled_success">Adellel yensa</string>
 
     <!-- Support project -->
     <string name="support_project_category">Snerni asnas</string>
     <string name="donate_title">Mudd tallalt i uneflay</string>
     <string name="donate_summary">Efk tallalt n yiwet n tikkelt i ileqman i d-iteddun</string>
-    <string name="watch_video_title">Wali adlis s uvidyut</string>
-    <string name="ad_rewarded_summary">Snerni asnas baṭel s uselken n udlis awezlan</string>
-    <string name="ad_rewarded_unavailable">Tavidyut ulac-itt tura — ɛreḍ tikelt nniḍen ticki</string>
+    <string name="watch_video_title">Wali adellel s uvidyut</string>
+    <string name="ad_rewarded_summary">Snerni asnas baṭel s tmuɣli n udellel awezlan</string>
+    <string name="ad_rewarded_unavailable">Tavidyut ulac-itt tura. Ɛreḍ tikelt nniḍen ticki.</string>
 
     <!-- About -->
     <string name="about">Ɣef usnas</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Tasertit n tbaḍnit</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Acuɣer ur d-ttawḍen ara yismektiyen?</string>
-    <string name="help_description">Kra n yibenkan n Android ḥebsen amahil deg ugilal neɣ asenker awurman i usenqes n useqdec n tbatri. Ḍfer imecwaṛen-a akken ad leḥḥun yilɣa:</string>
+    <string name="help_header">Ur leḥḥun ara yismektiyen?</string>
+    <string name="help_description">Tiwuriwin n useggam n tbatri n Android zemrent ad ḥebsent asnas deg ugilal neɣ asenker awurman. Ḍfer imecwaṛen-a akken ad leḥḥun yilɣa:</string>
     <string name="help_explanation_1">1. Wali ma yella ilɣa rmed i Birdays (Iɣewwaṛen &gt; Birdays &gt; Ilɣa).</string>
     <string name="help_delay_text">Deg kra n yibenkan, ilɣa zemren ad ɛeṭṭlen.</string>
     <string name="help_exact_alarm">Sireg timsarin s tseddi</string>
-    <string name="help_explanation_2">2. Sens aseggam n tbatri i Birdays (Iɣewwaṛen &gt; Birdays &gt; Tabatri).</string>
+    <string name="help_explanation_2">2. Sens aseggam n tbatri i Birdays (Iɣewwaṛen &gt; Birdays &gt; Tabatrit).</string>
     <string name="help_settings">Ldi iɣewwaṛen</string>
     <string name="help_explanation_3">3. Ma tesseqdaceḍ isnasen n usefrek n twuriwin, asizdeg n tkatut neɣ aseggam n tbatri (am “Battery Saver” neɣ “Clean Master”) i iḥebsen amahil deg ugilal, rnu Birdays ɣer tsuraf.</string>
     <string name="help_email_description">Tesɛiḍ isteqsiyen neɣ isumar? Azen-iyi-d izen ɣer birdaysapp@gmail.com</string>

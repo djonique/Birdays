@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Laster kontakter…</string>
-    <string name="contacts_uploaded">Kontakter lastet inn</string>
-    <string name="loading_contacts_error">Kunne ikke importere kontakter: ugyldig datoformat</string>
-    <string name="permission_required">Tillatelse kreves for å importere kontakter</string>
+    <string name="contacts_uploaded">Kontakter importert</string>
+    <string name="loading_contacts_error">Kunne ikke importere kontakter på grunn av et datoformat som ikke støttes</string>
+    <string name="permission_required">Tilgang til Kontakter kreves for å importere bursdager</string>
     <string name="snackbar_allow_text">Tillat</string>
     <string name="all">Alle</string>
     <string name="famous">Kjente</string>
-    <string name="age">Nåværende alder:\u0020</string>
+    <string name="age">Alder:\u0020</string>
     <string name="happy_birthday">Gratulerer med dagen!</string>
-    <string name="web_search_error">Kan ikke åpne søk – installer en nettleser</string>
+    <string name="web_search_error">Kunne ikke åpne søk. Installer en nettleser.</string>
     <string name="delete_record_confirm">Slette %1$s?</string>
     <string name="record_deleted">Oppføring slettet</string>
     <string name="undo">Angre</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Varsler</string>
     <string name="allow_notification">Send varsler om kommende bursdager</string>
     <string name="notifications_time">Varslingstidspunkt</string>
-    <string name="additional_notification">Ekstra påminnelse</string>
+    <string name="additional_notification">Tidlig påminnelse</string>
 
     <string-array name="additional_notification_entries">
-        <item>Aldri</item>
+        <item>Ingen</item>
         <item>1 dag før</item>
         <item>2 dager før</item>
         <item>3 dager før</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Varsellyd</string>
-    <string name="ringtone_summary">Velg varsellyd (standard: enhetens lyd)</string>
+    <string name="ringtone_summary">Velg en lyd eller bruk enhetens standardlyd</string>
     <string name="silent">Lydløs</string>
     <string name="help">Hjelp</string>
     <string name="tap_here">Trykk her hvis du ikke får varsler</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering og sikkerhetskopi</string>
-    <string name="contacts_import_title">Importer kontakter</string>
-    <string name="contacts_import_summary">Importer kontakter fra enheten (støtter ISO 8601)</string>
+    <string name="contacts_import_title">Importer fra kontakter</string>
+    <string name="contacts_import_summary">Importer bursdager fra enhetens kontakter (ISO 8601)</string>
     <string name="google_drive_backup">Sikkerhetskopier til Google Drive</string>
-    <string name="google_drive_backup_summary">Last opp databasekopi til Google Drive</string>
+    <string name="google_drive_backup_summary">Lagre bursdagslisten din i Google Drive</string>
     <string name="google_drive_backup_progress">Sikkerhetskopierer til Google Drive…</string>
     <string name="backup_complete">Sikkerhetskopi fullført</string>
     <string name="google_drive_restore">Gjenopprett fra Google Drive</string>
-    <string name="google_drive_restore_summary">Gjenopprett database fra Google Drive</string>
+    <string name="google_drive_restore_summary">Gjenopprett bursdagslisten din fra en sikkerhetskopi i Google Drive</string>
     <string name="google_drive_restore_progress">Gjenoppretter fra Google Drive…</string>
     <string name="recover_records_error">Kunne ikke gjenopprette oppføringer</string>
     <string name="records_recovered">Oppføringer gjenopprettet</string>
-    <string name="restore_confirm_title">Gjenopprett sikkerhetskopi</string>
-    <string name="restore_confirm_message">Gjenopprette oppføringer fra %1$s? Oppføringer: %2$s.</string>
+    <string name="restore_confirm_title">Gjenopprette sikkerhetskopi?</string>
+    <string name="restore_confirm_message">Gjenopprette bursdager fra %1$s (%2$s oppføringer)?</string>
     <string name="restore_button">Gjenopprett</string>
     <string name="restore_unknown">ukjent</string>
     <string name="upload_error">Opplastingsfeil: %s</string>
@@ -174,7 +174,7 @@
     <!-- Advertising -->
     <string name="advertising">Annonser</string>
     <string name="about_ad_title">Hvorfor ser jeg annonser?</string>
-    <string name="about_ad_summary">Alle annonceinntekter går til å utvikle appen</string>
+    <string name="about_ad_summary">Alle annonseinntekter går til å utvikle appen</string>
     <string name="show_ads">Vis annonser</string>
     <string name="show_ads_summary">Se en kort video for å slå av annonser</string>
     <string name="ad_watch_full_video_to_disable">Se hele videoen for å slå av annonser</string>
@@ -184,9 +184,9 @@
     <string name="support_project_category">Støtt appen</string>
     <string name="donate_title">Gi et bidrag til utvikleren</string>
     <string name="donate_summary">Gi en engangsstøtte til fremtidige oppdateringer</string>
-    <string name="watch_video_title">Se en videoannonse</string>
+    <string name="watch_video_title">Se en videoannonce</string>
     <string name="ad_rewarded_summary">Støtt appen gratis ved å se en kort annonse</string>
-    <string name="ad_rewarded_unavailable">Videoen er ikke tilgjengelig nå — prøv igjen senere</string>
+    <string name="ad_rewarded_unavailable">Videoen er ikke tilgjengelig akkurat nå. Prøv igjen senere.</string>
 
     <!-- About -->
     <string name="about">Om</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Personvernerklæring</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Hvorfor virker ikke påminnelsen?</string>
-    <string name="help_description">Noen Android-enheter begrenser bakgrunnsaktivitet eller autostart for å spare strøm. Følg disse trinnene for at varsler skal fungere som de skal:</string>
+    <string name="help_header">Fungerer ikke påminnelsene?</string>
+    <string name="help_description">Androids strømsparingsfunksjoner kan hindre appen i å kjøre i bakgrunnen eller starte automatisk. Prøv disse trinnene for å få varsler til å fungere:</string>
     <string name="help_explanation_1">1. Sjekk at varsler er slått på for Birdays (Innstillinger &gt; Birdays &gt; Varsler).</string>
     <string name="help_delay_text">På enkelte enheter kan varsler bli forsinket.</string>
     <string name="help_exact_alarm">Tillat nøyaktige alarmer</string>
-    <string name="help_explanation_2">2. Slå av strømsparing for Birdays (Innstillinger &gt; Birdays &gt; Batteri).</string>
+    <string name="help_explanation_2">2. Slå av batteribegrensninger for Birdays (Innstillinger &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Åpne innstillinger</string>
     <string name="help_explanation_3">3. Hvis du bruker oppgavebehandlere, minnerensere eller strømspareapper (som «Battery Saver» eller «Clean Master») som blokkerer bakgrunnsaktivitet, legger du til Birdays i unntakene.</string>
     <string name="help_email_description">Har du spørsmål eller forslag? Send en e-post til birdaysapp@gmail.com</string>

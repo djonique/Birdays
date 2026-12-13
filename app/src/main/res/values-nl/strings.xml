@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Contacten laden…</string>
-    <string name="contacts_uploaded">Contacten geladen</string>
-    <string name="loading_contacts_error">Kan contacten niet importeren: ongeldig datumformaat</string>
-    <string name="permission_required">Toestemming nodig om contacten te importeren</string>
+    <string name="contacts_uploaded">Contacten geïmporteerd</string>
+    <string name="loading_contacts_error">Kan contacten niet importeren: niet-ondersteunde datumnotatie</string>
+    <string name="permission_required">Toegang tot Contacten is vereist om verjaardagen te importeren</string>
     <string name="snackbar_allow_text">Toestaan</string>
     <string name="all">Alles</string>
     <string name="famous">Bekend</string>
-    <string name="age">Huidige leeftijd:\u0020</string>
+    <string name="age">Leeftijd:\u0020</string>
     <string name="happy_birthday">Gefeliciteerd!</string>
-    <string name="web_search_error">Kan zoeken niet openen — installeer een webbrowser</string>
+    <string name="web_search_error">Kan zoeken niet openen. Installeer een webbrowser.</string>
     <string name="delete_record_confirm">%1$s verwijderen?</string>
     <string name="record_deleted">Vermelding verwijderd</string>
     <string name="undo">Ongedaan maken</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Meldingen</string>
     <string name="allow_notification">Meldingen sturen over aankomende verjaardagen</string>
     <string name="notifications_time">Meldingstijd</string>
-    <string name="additional_notification">Extra herinnering</string>
+    <string name="additional_notification">Vroege herinnering</string>
 
     <string-array name="additional_notification_entries">
-        <item>Nooit</item>
+        <item>Geen</item>
         <item>1 dag van tevoren</item>
         <item>2 dagen van tevoren</item>
         <item>3 dagen van tevoren</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Meldingstoon</string>
-    <string name="ringtone_summary">Kies een meldingstoon (standaard: apparaatgeluid)</string>
+    <string name="ringtone_summary">Kies een geluid of gebruik het standaardgeluid van het apparaat</string>
     <string name="silent">Stil</string>
     <string name="help">Hulp</string>
     <string name="tap_here">Tik hier als je geen meldingen krijgt</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronisatie en back-up</string>
-    <string name="contacts_import_title">Contacten importeren</string>
-    <string name="contacts_import_summary">Contacten van je apparaat importeren (ondersteunt ISO 8601)</string>
+    <string name="contacts_import_title">Importeren uit contacten</string>
+    <string name="contacts_import_summary">Verjaardagen importeren uit apparaatcontacten (ISO 8601)</string>
     <string name="google_drive_backup">Back-up naar Google Drive</string>
-    <string name="google_drive_backup_summary">Upload een back-up van de database naar Google Drive</string>
+    <string name="google_drive_backup_summary">Verjaardagslijst opslaan op Google Drive</string>
     <string name="google_drive_backup_progress">Back-up maken naar Google Drive…</string>
     <string name="backup_complete">Back-up voltooid</string>
     <string name="google_drive_restore">Terugzetten vanaf Google Drive</string>
-    <string name="google_drive_restore_summary">Zet de database terug vanaf Google Drive</string>
+    <string name="google_drive_restore_summary">Verjaardagslijst terugzetten vanuit een back-up op Google Drive</string>
     <string name="google_drive_restore_progress">Terugzetten vanaf Google Drive…</string>
     <string name="recover_records_error">Kan vermeldingen niet terugzetten</string>
     <string name="records_recovered">Vermeldingen teruggezet</string>
-    <string name="restore_confirm_title">Back-up terugzetten</string>
-    <string name="restore_confirm_message">Vermeldingen terugzetten vanaf %1$s? Vermeldingen: %2$s.</string>
+    <string name="restore_confirm_title">Back-up terugzetten?</string>
+    <string name="restore_confirm_message">Verjaardagen terugzetten van %1$s (%2$s vermeldingen)?</string>
     <string name="restore_button">Terugzetten</string>
     <string name="restore_unknown">onbekend</string>
     <string name="upload_error">Uploadfout: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Doe een eenmalige bijdrage voor toekomstige updates</string>
     <string name="watch_video_title">Video-advertentie bekijken</string>
     <string name="ad_rewarded_summary">Steun de app gratis door een korte advertentie te bekijken</string>
-    <string name="ad_rewarded_unavailable">Video is nu niet beschikbaar — probeer het later opnieuw</string>
+    <string name="ad_rewarded_unavailable">De video is momenteel niet beschikbaar. Probeer het later opnieuw.</string>
 
     <!-- About -->
     <string name="about">Over</string>
@@ -197,12 +197,12 @@
     <string name="privacy_policy">Privacybeleid</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Waarom werkt de herinnering niet?</string>
-    <string name="help_description">Sommige Android-apparaten beperken achtergrondactiviteit of automatisch opstarten om batterij te besparen. Volg deze stappen zodat meldingen goed werken:</string>
+    <string name="help_header">Werken de herinneringen niet?</string>
+    <string name="help_description">Energiebesparingsfuncties van Android kunnen voorkomen dat de app op de achtergrond draait of automatisch start. Probeer deze stappen om meldingen te herstellen:</string>
     <string name="help_explanation_1">1. Controleer of meldingen aan staan voor Birdays (Instellingen &gt; Birdays &gt; Meldingen).</string>
     <string name="help_delay_text">Op sommige apparaten kunnen meldingen vertraagd zijn.</string>
     <string name="help_exact_alarm">Exacte wekkers toestaan</string>
-    <string name="help_explanation_2">2. Zet batterijbesparing uit voor Birdays (Instellingen &gt; Birdays &gt; Batterij).</string>
+    <string name="help_explanation_2">2. Schakel batterijbeperkingen uit voor Birdays (Instellingen &gt; Birdays &gt; Batterij).</string>
     <string name="help_settings">Instellingen openen</string>
     <string name="help_explanation_3">3. Gebruik je taakbeheerders, geheugenopruimers of batterijbespaarders (zoals “Battery Saver” of “Clean Master”) die achtergrondactiviteit blokkeren, zet Birdays dan op de uitzonderingenlijst.</string>
     <string name="help_email_description">Vragen of suggesties? Stuur een mail naar birdaysapp@gmail.com</string>

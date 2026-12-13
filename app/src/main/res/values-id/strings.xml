@@ -11,15 +11,15 @@
 
     <!-- MainActivity -->
     <string name="loading_contacts">Memuat kontak…</string>
-    <string name="contacts_uploaded">Kontak dimuat</string>
-    <string name="loading_contacts_error">Gagal mengimpor kontak: format tanggal tidak sesuai</string>
-    <string name="permission_required">Izin diperlukan untuk mengimpor kontak</string>
+    <string name="contacts_uploaded">Kontak diimpor</string>
+    <string name="loading_contacts_error">Gagal mengimpor kontak karena format tanggal tidak didukung</string>
+    <string name="permission_required">Izin Kontak diperlukan untuk mengimpor ulang tahun</string>
     <string name="snackbar_allow_text">Izinkan</string>
     <string name="all">Semua</string>
     <string name="famous">Tokoh</string>
-    <string name="age">Usia saat ini:\u0020</string>
+    <string name="age">Usia:\u0020</string>
     <string name="happy_birthday">Selamat ulang tahun!</string>
-    <string name="web_search_error">Tidak dapat membuka pencarian — pasang peramban web</string>
+    <string name="web_search_error">Tidak dapat membuka pencarian. Pasang browser web.</string>
     <string name="delete_record_confirm">Hapus %1$s?</string>
     <string name="record_deleted">Data dihapus</string>
     <string name="undo">Urungkan</string>
@@ -95,10 +95,10 @@
     <string name="notifications">Notifikasi</string>
     <string name="allow_notification">Kirim notifikasi untuk ulang tahun yang akan datang</string>
     <string name="notifications_time">Waktu notifikasi</string>
-    <string name="additional_notification">Pengingat tambahan</string>
+    <string name="additional_notification">Pengingat awal</string>
 
     <string-array name="additional_notification_entries">
-        <item>Tidak pernah</item>
+        <item>Tidak ada</item>
         <item>1 hari sebelumnya</item>
         <item>2 hari sebelumnya</item>
         <item>3 hari sebelumnya</item>
@@ -116,7 +116,7 @@
     </string-array>
 
     <string name="notification_tone">Nada notifikasi</string>
-    <string name="ringtone_summary">Pilih nada notifikasi (bawaan: nada perangkat)</string>
+    <string name="ringtone_summary">Pilih suara atau gunakan bawaan perangkat</string>
     <string name="silent">Hening</string>
     <string name="help">Bantuan</string>
     <string name="tap_here">Ketuk di sini jika notifikasi tidak masuk</string>
@@ -148,19 +148,19 @@
 
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sinkronisasi dan cadangan</string>
-    <string name="contacts_import_title">Impor kontak</string>
-    <string name="contacts_import_summary">Impor kontak dari perangkat (mendukung ISO 8601)</string>
+    <string name="contacts_import_title">Impor dari kontak</string>
+    <string name="contacts_import_summary">Impor ulang tahun dari kontak perangkat (ISO 8601)</string>
     <string name="google_drive_backup">Cadangkan ke Google Drive</string>
-    <string name="google_drive_backup_summary">Unggah cadangan basis data ke Google Drive</string>
+    <string name="google_drive_backup_summary">Simpan daftar ulang tahun ke Google Drive</string>
     <string name="google_drive_backup_progress">Mencadangkan ke Google Drive…</string>
     <string name="backup_complete">Pencadangan selesai</string>
     <string name="google_drive_restore">Pulihkan dari Google Drive</string>
-    <string name="google_drive_restore_summary">Pulihkan basis data dari Google Drive</string>
+    <string name="google_drive_restore_summary">Pulihkan daftar ulang tahun dari cadangan Google Drive</string>
     <string name="google_drive_restore_progress">Memulihkan dari Google Drive…</string>
     <string name="recover_records_error">Gagal memulihkan data</string>
     <string name="records_recovered">Data dipulihkan</string>
-    <string name="restore_confirm_title">Pulihkan cadangan</string>
-    <string name="restore_confirm_message">Pulihkan data dari %1$s? Jumlah data: %2$s.</string>
+    <string name="restore_confirm_title">Pulihkan cadangan?</string>
+    <string name="restore_confirm_message">Pulihkan ulang tahun dari %1$s (%2$s entri)?</string>
     <string name="restore_button">Pulihkan</string>
     <string name="restore_unknown">tidak diketahui</string>
     <string name="upload_error">Gagal mengunggah: %s</string>
@@ -186,7 +186,7 @@
     <string name="donate_summary">Beri dukungan satu kali untuk membantu pembaruan berikutnya</string>
     <string name="watch_video_title">Tonton iklan video</string>
     <string name="ad_rewarded_summary">Dukung aplikasi secara gratis dengan menonton iklan singkat</string>
-    <string name="ad_rewarded_unavailable">Video belum tersedia saat ini — coba lagi nanti</string>
+    <string name="ad_rewarded_unavailable">Video tidak tersedia saat ini. Silakan coba lagi nanti.</string>
 
     <!-- About -->
     <string name="about">Tentang</string>
@@ -197,14 +197,14 @@
     <string name="privacy_policy">Kebijakan privasi</string>
 
     <!-- HelpActivity -->
-    <string name="help_header">Kenapa pengingat tidak muncul?</string>
-    <string name="help_description">Beberapa perangkat Android membatasi proses latar belakang atau mulai otomatis untuk menghemat baterai. Ikuti langkah berikut agar notifikasi berjalan lancar:</string>
+    <string name="help_header">Pengingat tidak berfungsi?</string>
+    <string name="help_description">Fitur hemat daya Android dapat menghentikan aplikasi berjalan di latar belakang atau mulai otomatis. Coba langkah ini untuk memperbaiki notifikasi:</string>
     <string name="help_explanation_1">1. Pastikan notifikasi diaktifkan untuk Birdays (Setelan &gt; Birdays &gt; Notifikasi).</string>
     <string name="help_delay_text">Di sebagian perangkat, notifikasi bisa datang terlambat.</string>
     <string name="help_exact_alarm">Izinkan alarm tepat waktu</string>
-    <string name="help_explanation_2">2. Matikan penghemat baterai untuk Birdays (Setelan &gt; Birdays &gt; Baterai).</string>
+    <string name="help_explanation_2">2. Nonaktifkan pembatasan baterai untuk Birdays (Setelan &gt; Birdays &gt; Baterai).</string>
     <string name="help_settings">Buka setelan</string>
-    <string name="help_explanation_3">3. Jika Anda memakai aplikasi pengelola tugas, pembersih memori, atau penghemat baterai (seperti “Battery Saver”, “Clean Master”, atau sejenisnya) yang memblokir latar belakang, tambahkan Birdays ke pengecualian.</string>
+    <string name="help_explanation_3">3. Jika menggunakan aplikasi pengelola tugas, pembersih memori, atau penghemat baterai (seperti “Battery Saver” atau “Clean Master”) yang memblokir aktivitas latar belakang, tambahkan Birdays ke daftar pengecualian.</string>
     <string name="help_email_description">Punya pertanyaan atau saran? Hubungi saya di birdaysapp@gmail.com</string>
     <string name="send_email">Kirim email</string>
 
