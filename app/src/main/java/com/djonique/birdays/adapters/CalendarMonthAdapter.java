@@ -39,13 +39,8 @@ import java.util.List;
  */
 public class CalendarMonthAdapter extends RecyclerView.Adapter<CalendarMonthAdapter.MonthViewHolder> {
 
-    public interface OnDayClickListener {
-        void onDayClick(@NonNull LocalDate date);
-    }
-
     private static final String PAYLOAD_BIRTHDAYS = "calendar_birthdays";
     private static final int ROWS = BirthdayCalendar.GRID_SIZE / BirthdayCalendar.DAYS_IN_WEEK;
-
     private final OnDayClickListener listener;
     private final DayOfWeek firstDayOfWeek;
     private final DateTimeFormatter accessibilityDateFormat;
@@ -53,18 +48,15 @@ public class CalendarMonthAdapter extends RecyclerView.Adapter<CalendarMonthAdap
     private final int colorPrimary;
     private final int colorOnPrimary;
     private final int colorOnSurface;
-    private final int colorOnSurfaceVariant;
     private final int colorAdjacentMonth;
     private final int todayStrokeWidth;
     private final ColorStateList primaryStateList;
     private final ColorStateList transparentStateList;
     private final String[] dayLabels = new String[32];
-
+    private final LocalDate today;
     private BirthdayCalendar.BirthdayLookup birthdayLookup =
             new BirthdayCalendar.BirthdayLookup(Collections.emptyList());
     private LocalDate selectedDate;
-    private final LocalDate today;
-
     public CalendarMonthAdapter(@NonNull Context context,
                                 @NonNull DayOfWeek firstDayOfWeek,
                                 @NonNull LocalDate selectedDate,
@@ -80,7 +72,7 @@ public class CalendarMonthAdapter extends RecyclerView.Adapter<CalendarMonthAdap
         this.colorPrimary = ContextCompat.getColor(context, R.color.md_theme_primary);
         this.colorOnPrimary = ContextCompat.getColor(context, R.color.md_theme_on_primary);
         this.colorOnSurface = ContextCompat.getColor(context, R.color.md_theme_on_surface);
-        this.colorOnSurfaceVariant = ContextCompat.getColor(context, R.color.md_theme_on_surface_variant);
+        int colorOnSurfaceVariant = ContextCompat.getColor(context, R.color.md_theme_on_surface_variant);
         this.colorAdjacentMonth = ColorUtils.setAlphaComponent(colorOnSurfaceVariant,
                 Math.round(255 * 0.45f));
         this.primaryStateList = ColorStateList.valueOf(colorPrimary);
@@ -90,6 +82,17 @@ public class CalendarMonthAdapter extends RecyclerView.Adapter<CalendarMonthAdap
         for (int day = 1; day <= 31; day++) {
             dayLabels[day] = String.valueOf(day);
         }
+    }
+
+    private static int supportedPosition(LocalDate date) {
+        if (date == null || !BirthdayCalendar.isSupported(date)) {
+            return -1;
+        }
+        int position = BirthdayCalendar.positionFor(date);
+        if (position < 0 || position >= BirthdayCalendar.TOTAL_MONTHS) {
+            return -1;
+        }
+        return position;
     }
 
     @Override
@@ -241,15 +244,8 @@ public class CalendarMonthAdapter extends RecyclerView.Adapter<CalendarMonthAdap
         notifyItemRangeChanged(0, getItemCount(), PAYLOAD_BIRTHDAYS);
     }
 
-    private static int supportedPosition(LocalDate date) {
-        if (date == null || !BirthdayCalendar.isSupported(date)) {
-            return -1;
-        }
-        int position = BirthdayCalendar.positionFor(date);
-        if (position < 0 || position >= BirthdayCalendar.TOTAL_MONTHS) {
-            return -1;
-        }
-        return position;
+    public interface OnDayClickListener {
+        void onDayClick(@NonNull LocalDate date);
     }
 
     static class MonthViewHolder extends RecyclerView.ViewHolder {
