@@ -44,6 +44,14 @@
     <string name="action_settings">設定</string>
     <string name="action_delete">削除</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%2$d年%1$s</string>
+    <string name="calendar_previous_month">前の月</string>
+    <string name="calendar_next_month">次の月</string>
+    <string name="calendar_has_birthdays">誕生日があります</string>
+    <string name="calendar_no_birthdays">この日の誕生日はありません</string>
+    <string name="calendar_load_error">誕生日リストを読み込めませんでした</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">新規追加</string>
     <string name="add_from_contacts">連絡先から選択</string>

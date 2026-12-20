@@ -44,6 +44,14 @@
     <string name="action_settings">Configurações</string>
     <string name="action_delete">Excluir</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s de %2$d</string>
+    <string name="calendar_previous_month">Mês anterior</string>
+    <string name="calendar_next_month">Próximo mês</string>
+    <string name="calendar_has_birthdays">tem aniversários</string>
+    <string name="calendar_no_birthdays">Nenhum aniversário nesta data</string>
+    <string name="calendar_load_error">Não foi possível carregar a lista de aniversários</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Novo registro</string>
     <string name="add_from_contacts">Escolher dos contatos</string>

@@ -191,6 +191,27 @@ public class UtilsTest {
         assertEquals("0", Utils.daysSinceBirthday(System.currentTimeMillis()));
     }
 
+    @Test
+    public void getDisplayedAge_currentMode_returnsCurrentAge() {
+        assertEquals(29, Utils.getDisplayedAge(shiftedToday(30, 1), "0"));
+        assertEquals(30, Utils.getDisplayedAge(shiftedToday(30, -1), "0"));
+        assertEquals(29, Utils.getDisplayedAge(shiftedToday(30, 1), null));
+    }
+
+    @Test
+    public void getDisplayedAge_turningMode_returnsFutureAge() {
+        assertEquals(30, Utils.getDisplayedAge(shiftedToday(30, 1), "1"));
+        assertEquals(31, Utils.getDisplayedAge(shiftedToday(30, -1), "1"));
+    }
+
+    @Test
+    public void getDisplayedAge_yearUnknown_returnsMinusOne() {
+        Person unknown = new Person("Unknown", System.currentTimeMillis(), true, null, null);
+
+        assertEquals(-1, Utils.getDisplayedAge(unknown, "0"));
+        assertEquals(-1, Utils.getDisplayedAge(unknown, "1"));
+    }
+
     // ------------------------------------------------------------------ dates
 
     @Test

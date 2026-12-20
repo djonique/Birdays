@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Copyright 2017-2026 Evgenii Timofeev
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/container_calendar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.djonique.birdays.activities.CalendarActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appbar_calendar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/app_bar"
+        android:theme="@style/AppTheme.AppBarOverlay">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar_calendar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/app_bar"
+            app:popupTheme="@style/AppTheme.PopupOverlay"
+            app:titleTextAppearance="@style/TextAppearance.Birdays.ToolbarTitle" />
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_calendar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        android:fillViewport="true"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:id="@+id/layout_calendar_content"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <com.google.android.material.card.MaterialCardView style="@style/cardViewStyle">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal"
+                        android:paddingTop="8dp"
+                        android:paddingBottom="4dp">
+
+                        <ImageButton
+                            android:id="@+id/imagebutton_calendar_previous"
+                            android:layout_width="@dimen/min_touch_target_size"
+                            android:layout_height="@dimen/min_touch_target_size"
+                            android:layout_marginStart="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="@string/calendar_previous_month"
+                            android:src="@drawable/ic_chevron_left_24dp"
+                            app:tint="@color/secondary_text" />
+
+                        <TextView
+                            android:id="@+id/textview_calendar_month"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:textAppearance="@style/TextAppearance.Birdays.ToolbarTitle"
+                            android:textColor="@color/primary_text"
+                            tools:text="December 2026" />
+
+                        <ImageButton
+                            android:id="@+id/imagebutton_calendar_next"
+                            android:layout_width="@dimen/min_touch_target_size"
+                            android:layout_height="@dimen/min_touch_target_size"
+                            android:layout_marginEnd="8dp"
+                            android:background="?attr/selectableItemBackgroundBorderless"
+                            android:contentDescription="@string/calendar_next_month"
+                            android:src="@drawable/ic_chevron_right_24dp"
+                            app:tint="@color/secondary_text" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layout_calendar_weekdays"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp" />
+
+                    <FrameLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:paddingBottom="8dp">
+
+                        <androidx.viewpager2.widget.ViewPager2
+                            android:id="@+id/viewpager_calendar"
+                            android:layout_width="match_parent"
+                            android:layout_height="@dimen/calendar_grid_height"
+                            tools:ignore="SpeakableTextPresentCheck" />
+                    </FrameLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardview_calendar_persons"
+                style="@style/cardViewStyle">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/textview_calendar_selected_date"
+                        style="@style/SectionHeader.TextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingStart="@dimen/default_padding"
+                        android:paddingTop="@dimen/default_padding"
+                        android:paddingEnd="@dimen/default_padding"
+                        android:paddingBottom="8dp"
+                        android:textColor="@color/color_accent"
+                        tools:text="Saturday, December 19, 2026" />
+
+                    <FrameLayout
+                        android:id="@+id/framelayout_calendar_list"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <androidx.recyclerview.widget.RecyclerView
+                            android:id="@+id/recyclerview_calendar_persons"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:clipToPadding="false"
+                            android:nestedScrollingEnabled="false" />
+
+                        <LinearLayout
+                            android:id="@+id/layout_calendar_empty"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:orientation="vertical"
+                            android:paddingStart="@dimen/default_padding"
+                            android:paddingTop="24dp"
+                            android:paddingEnd="@dimen/default_padding"
+                            android:paddingBottom="32dp"
+                            android:visibility="gone">
+
+                            <ImageView
+                                android:layout_width="48dp"
+                                android:layout_height="48dp"
+                                android:contentDescription="@null"
+                                android:importantForAccessibility="no"
+                                android:src="@drawable/ic_calendar_24dp" />
+
+                            <TextView
+                                android:id="@+id/textview_calendar_empty_title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="16dp"
+                                android:gravity="center"
+                                android:text="@string/calendar_no_birthdays"
+                                android:textAppearance="@style/TextAppearance.Birdays.TitleMedium"
+                                android:textColor="@color/primary_text" />
+                        </LinearLayout>
+                    </FrameLayout>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <include
+                android:id="@+id/native_ad_card"
+                layout="@layout/card_view_native_ad"
+                android:visibility="gone" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardview_calendar_famous"
+                style="@style/cardViewStyle">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/SectionHeader.TextView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="@dimen/detail_textview_famous_padding"
+                        android:layout_marginTop="@dimen/detail_textview_famous_padding"
+                        android:layout_marginEnd="@dimen/detail_textview_famous_padding"
+                        android:layout_marginBottom="8dp"
+                        android:text="@string/born_on_this_day"
+                        android:textColor="@color/color_accent" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recyclerview_calendar_famous"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:nestedScrollingEnabled="false" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

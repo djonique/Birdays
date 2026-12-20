@@ -44,6 +44,14 @@
     <string name="action_settings">Cài đặt</string>
     <string name="action_delete">Xóa</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s năm %2$d</string>
+    <string name="calendar_previous_month">Tháng trước</string>
+    <string name="calendar_next_month">Tháng sau</string>
+    <string name="calendar_has_birthdays">có sinh nhật</string>
+    <string name="calendar_no_birthdays">Không có sinh nhật vào ngày này</string>
+    <string name="calendar_load_error">Không thể tải danh sách sinh nhật</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Bản ghi mới</string>
     <string name="add_from_contacts">Chọn từ danh bạ</string>

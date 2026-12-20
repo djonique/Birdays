@@ -44,6 +44,14 @@
     <string name="action_settings">Paramètres</string>
     <string name="action_delete">Supprimer</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Mois précédent</string>
+    <string name="calendar_next_month">Mois suivant</string>
+    <string name="calendar_has_birthdays">a des anniversaires</string>
+    <string name="calendar_no_birthdays">Aucun anniversaire à cette date</string>
+    <string name="calendar_load_error">Impossible de charger la liste des anniversaires</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Nouvelle fiche</string>
     <string name="add_from_contacts">Importer depuis Contacts</string>

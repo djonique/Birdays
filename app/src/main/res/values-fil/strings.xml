@@ -44,6 +44,14 @@
     <string name="action_settings">Mga setting</string>
     <string name="action_delete">Burahin</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Nakaraang buwan</string>
+    <string name="calendar_next_month">Susunod na buwan</string>
+    <string name="calendar_has_birthdays">may kaarawan</string>
+    <string name="calendar_no_birthdays">Walang kaarawan sa araw na ito</string>
+    <string name="calendar_load_error">Hindi ma-load ang listahan ng kaarawan</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Bagong tala</string>
     <string name="add_from_contacts">Piliin sa Mga Contact</string>

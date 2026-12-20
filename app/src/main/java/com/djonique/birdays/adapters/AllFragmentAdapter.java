@@ -195,7 +195,7 @@ public class AllFragmentAdapter extends RecyclerView.Adapter<RecyclerView.ViewHo
                 listViewHolder.tvDate.setText(Utils.getDateWithoutYear(date));
             } else {
                 listViewHolder.tvAge.setVisibility(View.VISIBLE);
-                final int age = (displayedAge.equals("0") ? Utils.getCurrentAge(date) : Utils.getFutureAge(date));
+                final int age = Utils.getDisplayedAge(date, displayedAge);
                 listViewHolder.tvDate.setText(Utils.getDate(date));
                 GradientDrawable ageCircle = (GradientDrawable) listViewHolder.tvAge.getBackground();
                 if (ageCircle != null) {

@@ -44,6 +44,14 @@
     <string name="action_settings">Instellingen</string>
     <string name="action_delete">Verwijderen</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Vorige maand</string>
+    <string name="calendar_next_month">Volgende maand</string>
+    <string name="calendar_has_birthdays">heeft verjaardagen</string>
+    <string name="calendar_no_birthdays">Geen verjaardagen op deze dag</string>
+    <string name="calendar_load_error">Kan de verjaardagslijst niet laden</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Nieuwe vermelding</string>
     <string name="add_from_contacts">Kiezen uit contacten</string>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+    Copyright 2017-2026 Evgenii Timofeev
+
+    SPDX-License-Identifier: Apache-2.0
+-->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_weight="1"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackgroundBorderless"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:paddingTop="2dp">
+
+    <TextView
+        android:id="@+id/textview_calendar_day"
+        android:layout_width="@dimen/calendar_day_bubble_size"
+        android:layout_height="@dimen/calendar_day_bubble_size"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:includeFontPadding="false"
+        android:textAppearance="@style/TextAppearance.Birdays.BodyMedium" />
+
+    <View
+        android:id="@+id/view_calendar_day_dot"
+        android:layout_width="@dimen/calendar_day_dot_size"
+        android:layout_height="@dimen/calendar_day_dot_size"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/calendar_day_dot"
+        android:visibility="invisible" />
+</LinearLayout>

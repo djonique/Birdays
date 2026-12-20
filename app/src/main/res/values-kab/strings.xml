@@ -44,6 +44,14 @@
     <string name="action_settings">Iɣewwaṛen</string>
     <string name="action_delete">Kkes</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Aggur yezrin</string>
+    <string name="calendar_next_month">Aggur i d-iteddun</string>
+    <string name="calendar_has_birthdays">ɣur-s imulliyen</string>
+    <string name="calendar_no_birthdays">Ulac imulliyen deg wass-a</string>
+    <string name="calendar_load_error">Ur yezmir ara ad d-yali wumuɣ n imulliyen</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Akalas amaynut</string>
     <string name="add_from_contacts">Rnu seg inermisen</string>

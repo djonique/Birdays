@@ -24,6 +24,7 @@
 
     <!-- Neutrals -->
     <color name="md_theme_surface">#FFFBFF</color>
+    <color name="md_theme_surface_container_low">#F7F0F3</color>
     <color name="md_theme_on_surface">#201A1B</color>
     <color name="md_theme_surface_variant">#F5DDE2</color>
     <color name="md_theme_on_surface_variant">#524346</color>
@@ -62,7 +63,7 @@
     <color name="ripple">@color/md_theme_ripple</color>
 
     <!-- Containers -->
-    <color name="cardview_background">@color/md_theme_surface</color>
+    <color name="cardview_background">@color/md_theme_surface_container_low</color>
     <color name="cardview_birthday">@color/md_theme_primary_container</color>
     <color name="divider_color">@color/md_theme_outline_variant</color>
 

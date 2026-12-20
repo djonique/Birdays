@@ -44,6 +44,14 @@
     <string name="action_settings">الإعدادات</string>
     <string name="action_delete">حذف</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">الشهر السابق</string>
+    <string name="calendar_next_month">الشهر التالي</string>
+    <string name="calendar_has_birthdays">به أعياد ميلاد</string>
+    <string name="calendar_no_birthdays">لا توجد أعياد ميلاد في هذا اليوم</string>
+    <string name="calendar_load_error">تعذر تحميل قائمة أعياد الميلاد</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">سجل جديد</string>
     <string name="add_from_contacts">إضافة من جهات الاتصال</string>

@@ -44,6 +44,14 @@
     <string name="action_settings">Beállítások</string>
     <string name="action_delete">Törlés</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%2$d. %1$s</string>
+    <string name="calendar_previous_month">Előző hónap</string>
+    <string name="calendar_next_month">Következő hónap</string>
+    <string name="calendar_has_birthdays">van születésnap</string>
+    <string name="calendar_no_birthdays">Ezen a napon nincs születésnap</string>
+    <string name="calendar_load_error">Nem sikerült betölteni a születésnapok listáját</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Új bejegyzés</string>
     <string name="add_from_contacts">Hozzáadás a névjegyekből</string>

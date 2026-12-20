@@ -27,6 +27,7 @@ import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.Toast;
 
+import androidx.annotation.NonNull;
 import androidx.appcompat.app.AppCompatDelegate;
 import androidx.core.os.LocaleListCompat;
 import androidx.core.graphics.Insets;
@@ -214,6 +215,27 @@ public class Utils {
             age--;
         }
         return age + 1;
+    }
+
+    /**
+     * Resolves the age badge according to the "Age display" preference: {@code "0"} shows the
+     * current age, any other value shows the age the person is turning.
+     */
+    public static int getDisplayedAge(long date, String displayedAge) {
+        return displayedAge == null || "0".equals(displayedAge)
+                ? getCurrentAge(date)
+                : getFutureAge(date);
+    }
+
+    /**
+     * Like {@link #getDisplayedAge(long, String)}, but returns {@code -1} when the birth year is
+     * unknown because an age cannot be calculated in that case.
+     */
+    public static int getDisplayedAge(@NonNull Person person, String displayedAge) {
+        if (person.isYearUnknown()) {
+            return -1;
+        }
+        return getDisplayedAge(person.getDate(), displayedAge);
     }
 
     public static String daysLeft(Context context, long date) {

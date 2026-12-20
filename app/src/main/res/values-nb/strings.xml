@@ -44,6 +44,14 @@
     <string name="action_settings">Innstillinger</string>
     <string name="action_delete">Slett</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Forrige måned</string>
+    <string name="calendar_next_month">Neste måned</string>
+    <string name="calendar_has_birthdays">har bursdager</string>
+    <string name="calendar_no_birthdays">Ingen bursdager på denne dagen</string>
+    <string name="calendar_load_error">Kunne ikke laste inn bursdagslisten</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Ny oppføring</string>
     <string name="add_from_contacts">Velg fra kontakter</string>

@@ -79,8 +79,8 @@ android {
         applicationId = "com.djonique.birdays"
         minSdk = 26
         targetSdk = 36
-        versionCode = 30
-        versionName = "2.0.10"
+        versionCode = 31
+        versionName = "2.0.11"
         vectorDrawables.useSupportLibrary = true
         resValue "string", "version_name", versionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
@@ -160,7 +160,7 @@ dependencies {
     implementation 'androidx.preference:preference:1.2.1'
 
     // Ads
-    implementation 'com.yandex.android:mobileads:8.8.0'
+    implementation 'com.yandex.android:mobileads:8.8.1'
 
     // Google Sign-In & Drive API & Play Review
     implementation 'com.google.android.gms:play-services-auth:21.2.0'

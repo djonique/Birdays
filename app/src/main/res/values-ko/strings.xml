@@ -44,6 +44,14 @@
     <string name="action_settings">설정</string>
     <string name="action_delete">삭제</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%2$d년 %1$s</string>
+    <string name="calendar_previous_month">이전 달</string>
+    <string name="calendar_next_month">다음 달</string>
+    <string name="calendar_has_birthdays">생일이 있습니다</string>
+    <string name="calendar_no_birthdays">이 날에는 생일이 없습니다</string>
+    <string name="calendar_load_error">생일 목록을 불러오지 못했습니다</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">새 기록</string>
     <string name="add_from_contacts">연락처에서 선택</string>

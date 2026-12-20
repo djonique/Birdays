@@ -44,6 +44,14 @@
     <string name="action_settings">सेटिंग्स</string>
     <string name="action_delete">हटाएं</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">पिछला महीना</string>
+    <string name="calendar_next_month">अगला महीना</string>
+    <string name="calendar_has_birthdays">जन्मदिन हैं</string>
+    <string name="calendar_no_birthdays">इस दिन कोई जन्मदिन नहीं है</string>
+    <string name="calendar_load_error">जन्मदिन सूची लोड नहीं हो सकी</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">नया जन्मदिन</string>
     <string name="add_from_contacts">संपर्कों से जोड़ें</string>

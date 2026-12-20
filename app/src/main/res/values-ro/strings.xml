@@ -44,6 +44,14 @@
     <string name="action_settings">Setări</string>
     <string name="action_delete">Șterge</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%1$s %2$d</string>
+    <string name="calendar_previous_month">Luna anterioară</string>
+    <string name="calendar_next_month">Luna următoare</string>
+    <string name="calendar_has_birthdays">are zile de naștere</string>
+    <string name="calendar_no_birthdays">Nicio zi de naștere în această zi</string>
+    <string name="calendar_load_error">Nu s-a putut încărca lista zilelor de naștere</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">Înregistrare nouă</string>
     <string name="add_from_contacts">Alege din contacte</string>

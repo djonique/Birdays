@@ -243,6 +243,11 @@ public class MainActivity extends AppCompatActivity implements
         if (item.getItemId() == R.id.action_settings) {
             startActivity(new Intent(this, SettingsActivity.class));
             Utils.overrideOpenTransition(this, R.anim.activity_secondary_in, R.anim.activity_primary_out);
+            return true;
+        } else if (item.getItemId() == R.id.action_calendar) {
+            startActivity(new Intent(this, CalendarActivity.class));
+            Utils.overrideOpenTransition(this, R.anim.activity_secondary_in, R.anim.activity_primary_out);
+            return true;
         }
         return super.onOptionsItemSelected(item);
     }

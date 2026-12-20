@@ -44,6 +44,14 @@
     <string name="action_settings">設定</string>
     <string name="action_delete">刪除</string>
 
+    <!-- CalendarActivity -->
+    <string name="calendar_month_year">%2$d年%1$s</string>
+    <string name="calendar_previous_month">上個月</string>
+    <string name="calendar_next_month">下個月</string>
+    <string name="calendar_has_birthdays">有生日</string>
+    <string name="calendar_no_birthdays">當天沒有生日</string>
+    <string name="calendar_load_error">無法載入生日清單</string>
+
     <!-- NewPersonActivity -->
     <string name="new_record">新增記錄</string>
     <string name="add_from_contacts">從聯絡人選擇</string>
