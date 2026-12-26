@@ -5,8 +5,7 @@
 
 *Simple, elegant birthday tracking app with a home screen widget and famous people's birthdays.*
 
-<a href="https://play.google.com/store/apps/details?id=com.djonique.birdays"><img alt="Get it on Google Play" src="docs/google-play-badge.svg" height="72" width="243" align="middle"></a>
-<a href="https://www.rustore.ru/catalog/app/com.djonique.birdays"><img alt="Get it on RuStore" src="docs/rustore-badge.svg" height="72" width="216" align="middle"></a>
+<a href="https://play.google.com/store/apps/details?id=com.djonique.birdays"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 
 ---
 
@@ -18,20 +17,10 @@
 
 ---
 
-## 🚀 What's New in the Latest Update
-
-Birdays has been completely modernized after nearly 10 years of inactivity to meet modern Android standards:
-* **Material Design 3 (M3):** Refreshed UI, color palette, modern typography, and updated components.
-* **AndroidX & Modern Architecture:** Fully migrated to AndroidX, Jetpack libraries, and API 36 support.
-* **Google Drive Backup & Restore:** Securely back up and restore your birthday database to your personal Google Drive.
-* **Yandex SDK Integration:** Upgraded ad SDK and analytics.
-* **Codebase Cleanup:** Removal of legacy deprecated APIs and dead code for optimal performance and battery efficiency.
-
----
-
 ## 🌟 Key Features
 
 * 🎂 **Birthday Tracking & Reminders:** Never miss a birthday with customizable notification times and advance alerts.
+* 📅 **Birthday Calendar:** Browse birthdays month by month in a calendar view and tap any day to see who celebrates.
 * 📲 **Home Screen Widget:** View upcoming birthdays directly from your home screen at a glance.
 * 🌟 **Famous Birthdays:** Explore births of famous historical figures and celebrities.
 * 📇 **Contacts Import:** Seamlessly import contact birthdays from your device's address book.
