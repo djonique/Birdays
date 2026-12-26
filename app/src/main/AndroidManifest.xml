@@ -51,10 +51,9 @@
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:enableOnBackInvokedCallback="true"
         android:fullBackupContent="@xml/backup_scheme"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/birdays_launcher"
         android:label="@string/app_name"
         android:localeConfig="@xml/locales_config"
-        android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
         android:theme="@style/BirdaysTheme"
         tools:targetApi="33">
@@ -68,7 +67,7 @@
         <!-- Firebase Cloud Messaging icon -->
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_icon"
-            android:resource="@drawable/ic_notification" />
+            android:resource="@drawable/birdays_notification" />
 
         <!-- Google Mobile Ads Application ID (for mediation) -->
         <meta-data

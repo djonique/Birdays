@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronisierung und Backup</string>
     <string name="contacts_import_title">Aus Kontakten importieren</string>
-    <string name="contacts_import_summary">Geburtstage aus den Gerätekontakten importieren (ISO 8601)</string>
+    <string name="contacts_import_summary">Geburtstage aus den Gerätekontakten importieren</string>
     <string name="google_drive_backup">In Google Drive sichern</string>
     <string name="google_drive_backup_summary">Geburtstagsliste in Google Drive speichern</string>
     <string name="google_drive_backup_progress">Sicherung in Google Drive läuft…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Energiesparfunktionen von Android können verhindern, dass die App im Hintergrund läuft oder beim Booten startet. Probiere diese Schritte aus, um Benachrichtigungen zu beheben:</string>
     <string name="help_explanation_1">1. Stelle sicher, dass Benachrichtigungen für Birdays erlaubt sind (Einstellungen &gt; Birdays &gt; Benachrichtigungen).</string>
     <string name="help_delay_text">Auf einigen Geräten können Benachrichtigungen verzögert ankommen.</string>
-    <string name="help_exact_alarm">Genaue Wecker erlauben</string>
+    <string name="help_exact_alarm">Pünktliche Erinnerungen erlauben</string>
     <string name="help_explanation_2">2. Deaktiviere die Akkubeschränkungen für Birdays (Einstellungen &gt; Birdays &gt; Akku).</string>
     <string name="help_settings">Einstellungen öffnen</string>
     <string name="help_explanation_3">3. Wenn du Task-Manager oder Apps zur Speicherbereinigung und Energieeinsparung installiert hast (z. B. „Battery Saver“, „Clean Master“ und ähnliche Apps), die die Hintergrundaktivität blockieren, füge Birdays zu den Ausnahmen hinzu.</string>

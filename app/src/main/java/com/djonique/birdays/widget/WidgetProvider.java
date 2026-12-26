@@ -41,6 +41,12 @@ public class WidgetProvider extends AppWidgetProvider {
         for (int i : appWidgetIds) {
 
             RemoteViews remoteViews = new RemoteViews(context.getPackageName(), R.layout.widget_layout);
+            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                // Android 12+ launchers force their own large corner radius on widgets.
+                // Tell them to use the widget's own subtle radius instead.
+                remoteViews.setViewOutlinePreferredRadiusDimen(android.R.id.background,
+                        R.dimen.widget_corner_radius);
+            }
             Intent serviceIntent = new Intent(context, WidgetService.class);
             serviceIntent.setData(Uri.parse(serviceIntent.toUri(Intent.URI_INTENT_SCHEME)));
             //noinspection deprecation

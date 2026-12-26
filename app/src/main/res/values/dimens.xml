@@ -63,6 +63,7 @@
     <dimen name="button_add_from_contacts_bottom_margin">8dp</dimen>
 
     <!-- widget -->
+    <dimen name="widget_corner_radius">12dp</dimen>
     <dimen name="widget_text_size">16sp</dimen>
     <dimen name="widget_header_text_size">14sp</dimen>
 

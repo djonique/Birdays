@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">बैकअप और सिंक</string>
     <string name="contacts_import_title">संपर्कों से आयात करें</string>
-    <string name="contacts_import_summary">डिवाइस संपर्कों से जन्मदिन आयात करें (ISO 8601)</string>
+    <string name="contacts_import_summary">डिवाइस संपर्कों से जन्मदिन आयात करें</string>
     <string name="google_drive_backup">Google Drive पर बैकअप लें</string>
     <string name="google_drive_backup_summary">अपनी जन्मदिन सूची Google Drive पर सहेजें</string>
     <string name="google_drive_backup_progress">Google Drive पर बैकअप लिया जा रहा है…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Android की पावर-सेविंग सुविधाएं ऐप को बैकग्राउंड में चलने या बूट होने पर शुरू होने से रोक सकती हैं। नोटिफिकेशन ठीक करने के लिए ये उपाय आजमाएं:</string>
     <string name="help_explanation_1">1. सुनिश्चित करें कि Birdays के लिए नोटिफिकेशन चालू हैं (सेटिंग्स &gt; Birdays &gt; नोटिफिकेशन)।</string>
     <string name="help_delay_text">कुछ डिवाइसों पर नोटिफिकेशन आने में देरी हो सकती है।</string>
-    <string name="help_exact_alarm">सटीक अलार्म की अनुमति दें</string>
+    <string name="help_exact_alarm">सटीक रिमाइंडर की अनुमति दें</string>
     <string name="help_explanation_2">2. Birdays के लिए बैटरी प्रतिबंध हटाएं (सेटिंग्स &gt; Birdays &gt; बैटरी)।</string>
     <string name="help_settings">सेटिंग्स खोलें</string>
     <string name="help_explanation_3">3. यदि आप बैकग्राउंड गतिविधि को रोकने वाले टास्क किलर, क्लीनर ऐप या बैटरी ऑप्टिमाइज़र (जैसे बैटरी सेवर या क्लीन मास्टर) का उपयोग करते हैं, तो Birdays को अपवाद सूची में जोड़ें।</string>

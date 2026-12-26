@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Сінхранізацыя і рэзервовае капіраванне</string>
     <string name="contacts_import_title">Імпарт з кантактаў</string>
-    <string name="contacts_import_summary">Імпартаваць дні нараджэння з кантактаў прылады (ISO 8601)</string>
+    <string name="contacts_import_summary">Імпартаваць дні нараджэння з кантактаў прылады</string>
     <string name="google_drive_backup">Рэзервовая копія на Google Дыску</string>
     <string name="google_drive_backup_summary">Захаваць спіс дзён нараджэння на Google Дыск</string>
     <string name="google_drive_backup_progress">Рэзервовае капіраванне на Google Дыск…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">На Android ёсць рэжым энергазберажэння, які абмяжоўвае працу праграм у фоне або перашкаджае аўтазапуску. Каб апавяшчэнні прыходзілі своечасова, выканайце простыя крокі:</string>
     <string name="help_explanation_1">1. Пераканайцеся, што для Birdays дазволены апавяшчэнні (Налады &gt; Birdays &gt; Апавяшчэнні).</string>
     <string name="help_delay_text">На некаторых прыладах апавяшчэнні могуць прыходзіць з затрымкай.</string>
-    <string name="help_exact_alarm">Дазволіць дакладныя будзільнікі</string>
+    <string name="help_exact_alarm">Дазволіць дакладныя напаміны</string>
     <string name="help_explanation_2">2. Адключыце эканомію энергіі для Birdays (Налады &gt; Birdays &gt; Батарэя).</string>
     <string name="help_settings">Адкрыць налады</string>
     <string name="help_explanation_3">3. Калі ў вас устаноўлены дыспетчары задач, праграмы для ачысткі памяці або энергазберажэння («Battery Saver», «Clean Master» і падобныя), якія блакіруюць працу праграм у фонавым рэжыме, дадайце Birdays у выключэнні.</string>

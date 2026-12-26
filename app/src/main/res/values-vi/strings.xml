@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Đồng bộ và sao lưu</string>
     <string name="contacts_import_title">Nhập từ danh bạ</string>
-    <string name="contacts_import_summary">Nhập sinh nhật từ danh bạ thiết bị (ISO 8601)</string>
+    <string name="contacts_import_summary">Nhập sinh nhật từ danh bạ thiết bị</string>
     <string name="google_drive_backup">Sao lưu lên Google Drive</string>
     <string name="google_drive_backup_summary">Lưu danh sách sinh nhật của bạn lên Google Drive</string>
     <string name="google_drive_backup_progress">Đang sao lưu lên Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Các tính năng tiết kiệm pin của Android có thể ngăn ứng dụng chạy nền hoặc tự khởi động. Hãy thử các bước sau để sửa thông báo:</string>
     <string name="help_explanation_1">1. Kiểm tra xem thông báo đã được bật cho Birdays chưa (Cài đặt &gt; Birdays &gt; Thông báo).</string>
     <string name="help_delay_text">Trên một số thiết bị, thông báo có thể đến muộn hơn.</string>
-    <string name="help_exact_alarm">Cho phép báo thức chính xác</string>
+    <string name="help_exact_alarm">Cho phép lời nhắc chính xác</string>
     <string name="help_explanation_2">2. Tắt hạn chế pin cho Birdays (Cài đặt &gt; Birdays &gt; Pin).</string>
     <string name="help_settings">Mở cài đặt</string>
     <string name="help_explanation_3">3. Nếu bạn dùng trình quản lý tác vụ, trình dọn bộ nhớ hoặc ứng dụng tiết kiệm pin (như “Battery Saver”, “Clean Master”) chặn chạy ngầm, hãy thêm Birdays vào danh sách loại trừ.</string>

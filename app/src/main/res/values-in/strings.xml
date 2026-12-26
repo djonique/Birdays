@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sinkronisasi dan cadangan</string>
     <string name="contacts_import_title">Impor dari kontak</string>
-    <string name="contacts_import_summary">Impor ulang tahun dari kontak perangkat (ISO 8601)</string>
+    <string name="contacts_import_summary">Impor ulang tahun dari kontak perangkat</string>
     <string name="google_drive_backup">Cadangkan ke Google Drive</string>
     <string name="google_drive_backup_summary">Simpan daftar ulang tahun ke Google Drive</string>
     <string name="google_drive_backup_progress">Mencadangkan ke Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Fitur hemat daya Android dapat menghentikan aplikasi berjalan di latar belakang atau mulai otomatis. Coba langkah ini untuk memperbaiki notifikasi:</string>
     <string name="help_explanation_1">1. Pastikan notifikasi diaktifkan untuk Birdays (Setelan &gt; Birdays &gt; Notifikasi).</string>
     <string name="help_delay_text">Di sebagian perangkat, notifikasi bisa datang terlambat.</string>
-    <string name="help_exact_alarm">Izinkan alarm tepat waktu</string>
+    <string name="help_exact_alarm">Izinkan pengingat tepat waktu</string>
     <string name="help_explanation_2">2. Nonaktifkan pembatasan baterai untuk Birdays (Setelan &gt; Birdays &gt; Baterai).</string>
     <string name="help_settings">Buka setelan</string>
     <string name="help_explanation_3">3. Jika menggunakan aplikasi pengelola tugas, pembersih memori, atau penghemat baterai (seperti “Battery Saver” atau “Clean Master”) yang memblokir aktivitas latar belakang, tambahkan Birdays ke daftar pengecualian.</string>

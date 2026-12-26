@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхрондау және резервтік көшірме</string>
     <string name="contacts_import_title">Контактілерден импорттау</string>
-    <string name="contacts_import_summary">Құрылғы контактілерінен туған күндерді импорттау (ISO 8601)</string>
+    <string name="contacts_import_summary">Құрылғы контактілерінен туған күндерді импорттау</string>
     <string name="google_drive_backup">Google Дискіге резервтік көшірме</string>
     <string name="google_drive_backup_summary">Туған күндер тізімін Google Дискіге сақтау</string>
     <string name="google_drive_backup_progress">Google Дискіге сақталуда…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Android жүйесінің қуат үнемдеу функциялары қолданбаның фондық режимде жұмыс істеуін немесе автоіске қосылуын шектеуі мүмкін. Хабарландырулар уақытылы келуі үшін мына қадамдарды орындаңыз:</string>
     <string name="help_explanation_1">1. Birdays үшін хабарландырулар рұқсат етілгенін тексеріңіз (Параметрлер &gt; Birdays &gt; Хабарландырулар).</string>
     <string name="help_delay_text">Кейбір құрылғыларда хабарландыру кешігіп келуі мүмкін.</string>
-    <string name="help_exact_alarm">Нақты дабылдарға рұқсат беру</string>
+    <string name="help_exact_alarm">Нақты еске салғыштарға рұқсат беру</string>
     <string name="help_explanation_2">2. Birdays үшін қуат үнемдеуді өшіріңіз (Параметрлер &gt; Birdays &gt; Батарея).</string>
     <string name="help_settings">Параметрлерді ашу</string>
     <string name="help_explanation_3">3. Фондық жұмысты бұғаттайтын тапсырма менеджері, тазалағыш немесе батарея үнемдегіш қолданбалар (мысалы, «Battery Saver», «Clean Master») болса, Birdays қолданбасын ерекшеліктер тізіміне қосыңыз.</string>

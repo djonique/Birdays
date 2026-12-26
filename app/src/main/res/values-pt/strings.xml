@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronização e backup</string>
     <string name="contacts_import_title">Importar dos contatos</string>
-    <string name="contacts_import_summary">Importar aniversários dos contatos do aparelho (ISO 8601)</string>
+    <string name="contacts_import_summary">Importar aniversários dos contatos do aparelho</string>
     <string name="google_drive_backup">Fazer backup no Google Drive</string>
     <string name="google_drive_backup_summary">Salvar sua lista de aniversários no Google Drive</string>
     <string name="google_drive_backup_progress">Fazendo backup no Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Os recursos de economia de bateria do Android podem impedir que o app funcione em segundo plano ou inicie automaticamente. Siga estes passos para corrigir as notificações:</string>
     <string name="help_explanation_1">1. Confira se as notificações estão ativadas para o Birdays (Configurações &gt; Birdays &gt; Notificações).</string>
     <string name="help_delay_text">Em alguns aparelhos, as notificações podem atrasar.</string>
-    <string name="help_exact_alarm">Permitir alarmes exatos</string>
+    <string name="help_exact_alarm">Permitir lembretes exatos</string>
     <string name="help_explanation_2">2. Desative a economia de bateria para o Birdays (Configurações &gt; Birdays &gt; Bateria).</string>
     <string name="help_settings">Abrir configurações</string>
     <string name="help_explanation_3">3. Se você usa gerenciadores de tarefas, limpadores de memória ou apps de economia de bateria (como “Battery Saver” ou “Clean Master”) que bloqueiam a atividade em segundo plano, adicione o Birdays às exceções.</string>

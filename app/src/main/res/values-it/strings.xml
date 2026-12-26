@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronizzazione e backup</string>
     <string name="contacts_import_title">Importa dai contatti</string>
-    <string name="contacts_import_summary">Importa i compleanni dai contatti del dispositivo (ISO 8601)</string>
+    <string name="contacts_import_summary">Importa i compleanni dai contatti del dispositivo</string>
     <string name="google_drive_backup">Backup su Google Drive</string>
     <string name="google_drive_backup_summary">Salva l\'elenco dei compleanni su Google Drive</string>
     <string name="google_drive_backup_progress">Backup su Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Le funzioni di risparmio energetico di Android possono impedire all\'app di funzionare in background o di avviarsi automaticamente. Prova questi passaggi per risolvere:</string>
     <string name="help_explanation_1">1. Controlla che le notifiche siano attive per Birdays (Impostazioni &gt; Birdays &gt; Notifiche).</string>
     <string name="help_delay_text">Su alcuni dispositivi le notifiche possono arrivare in ritardo.</string>
-    <string name="help_exact_alarm">Consenti sveglie e promemoria</string>
+    <string name="help_exact_alarm">Consenti promemoria precisi</string>
     <string name="help_explanation_2">2. Disattiva il risparmio energetico per Birdays (Impostazioni &gt; Birdays &gt; Batteria).</string>
     <string name="help_settings">Apri impostazioni</string>
     <string name="help_explanation_3">3. Se usi app per la gestione attività, la pulizia memoria o il risparmio energetico (come “Battery Saver” o “Clean Master”) che bloccano il background, aggiungi Birdays alle eccezioni.</string>

@@ -79,8 +79,8 @@ android {
         applicationId = "com.djonique.birdays"
         minSdk = 26
         targetSdk = 36
-        versionCode = 31
-        versionName = "2.0.11"
+        versionCode = 32
+        versionName = "2.0.12"
         vectorDrawables.useSupportLibrary = true
         resValue "string", "version_name", versionName
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"

@@ -8,9 +8,11 @@
 
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@android:id/background"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/widget_background"
+    android:clipToOutline="true"
     android:orientation="vertical">
 
     <RelativeLayout
@@ -24,7 +26,7 @@
             android:layout_height="16dp"
             android:layout_centerVertical="true"
             android:contentDescription="@string/app_name"
-            android:src="@drawable/ic_notification"
+            android:src="@drawable/birdays_notification"
             android:tint="@color/widget_header_color"
             tools:ignore="UseAppTint" />
 

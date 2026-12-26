@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Συγχρονισμός και αντίγραφα ασφαλείας</string>
     <string name="contacts_import_title">Εισαγωγή από επαφές</string>
-    <string name="contacts_import_summary">Εισαγωγή γενεθλίων από τις επαφές της συσκευής (ISO 8601)</string>
+    <string name="contacts_import_summary">Εισαγωγή γενεθλίων από τις επαφές της συσκευής</string>
     <string name="google_drive_backup">Αντίγραφο ασφαλείας στο Google Drive</string>
     <string name="google_drive_backup_summary">Αποθήκευση της λίστας γενεθλίων στο Google Drive</string>
     <string name="google_drive_backup_progress">Δημιουργία αντιγράφου ασφαλείας στο Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Οι λειτουργίες εξοικονόμησης ενέργειας του Android ενδέχεται να διακόψουν τη λειτουργία της εφαρμογής στο παρασκήνιο ή την αυτόματη εκκίνηση. Δοκιμάστε αυτά τα βήματα για να λειτουργούν σωστά οι ειδοποιήσεις:</string>
     <string name="help_explanation_1">1. Βεβαιωθείτε ότι οι ειδοποιήσεις για το Birdays είναι ενεργές (Ρυθμίσεις &gt; Birdays &gt; Ειδοποιήσεις).</string>
     <string name="help_delay_text">Σε ορισμένες συσκευές οι ειδοποιήσεις ενδέχεται να φτάνουν με καθυστέρηση.</string>
-    <string name="help_exact_alarm">Να επιτρέπονται τα ακριβή ξυπνητήρια</string>
+    <string name="help_exact_alarm">Να επιτρέπονται ακριβείς υπενθυμίσεις</string>
     <string name="help_explanation_2">2. Απενεργοποιήστε τον περιορισμό μπαταρίας για το Birdays (Ρυθμίσεις &gt; Birdays &gt; Μπαταρία).</string>
     <string name="help_settings">Άνοιγμα ρυθμίσεων</string>
     <string name="help_explanation_3">3. Αν χρησιμοποιείτε εφαρμογές καθαρισμού ή εξοικονόμησης μπαταρίας (π.χ. Battery Saver, Clean Master), προσθέστε το Birdays στις εξαιρέσεις.</string>

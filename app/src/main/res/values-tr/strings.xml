@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Senkronizasyon ve yedekleme</string>
     <string name="contacts_import_title">Kişilerden içe aktar</string>
-    <string name="contacts_import_summary">Cihaz kişilerinden doğum günlerini içe aktarın (ISO 8601)</string>
+    <string name="contacts_import_summary">Cihaz kişilerinden doğum günlerini içe aktarın</string>
     <string name="google_drive_backup">Google Drive\'a yedekle</string>
     <string name="google_drive_backup_summary">Doğum günü listenizi Google Drive\'a kaydedin</string>
     <string name="google_drive_backup_progress">Google Drive\'a yedekleniyor…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Android güç tasarrufu özellikleri uygulamanın arka planda çalışmasını veya başlangıçta açılmasını engelleyebilir. Bildirimlerin düzgün çalışması için şu adımları izleyin:</string>
     <string name="help_explanation_1">1. Birdays için bildirimlerin açık olduğundan emin olun (Ayarlar &gt; Birdays &gt; Bildirimler).</string>
     <string name="help_delay_text">Bazı cihazlarda bildirimler gecikebilir.</string>
-    <string name="help_exact_alarm">Tam zamanlı alarmlara izin ver</string>
+    <string name="help_exact_alarm">Kesin hatırlatıcılara izin ver</string>
     <string name="help_explanation_2">2. Birdays için pil tasarrufunu kapatın (Ayarlar &gt; Birdays &gt; Pil).</string>
     <string name="help_settings">Ayarları aç</string>
     <string name="help_explanation_3">3. Arka plan etkinliğini engelleyen görev yöneticileri, bellek temizleyiciler veya pil tasarruf uygulamaları (“Battery Saver”, “Clean Master” vb.) kullanıyorsanız Birdays\'i istisnalara ekleyin.</string>

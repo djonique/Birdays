@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Szinkronizálás és biztonsági mentés</string>
     <string name="contacts_import_title">Importálás a névjegyekből</string>
-    <string name="contacts_import_summary">Születésnapok importálása a készülék névjegyeiből (ISO 8601)</string>
+    <string name="contacts_import_summary">Születésnapok importálása a készülék névjegyeiből</string>
     <string name="google_drive_backup">Biztonsági mentés Google Drive-ra</string>
     <string name="google_drive_backup_summary">Születésnapi lista mentése a Google Drive-ra</string>
     <string name="google_drive_backup_progress">Biztonsági mentés a Google Drive-ra…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Az Android energiatakarékos funkciói korlátozhatják az alkalmazás háttérben való futását vagy automatikus indulását. Kövesd ezeket a lépéseket az értesítések javításához:</string>
     <string name="help_explanation_1">1. Ellenőrizd, hogy az értesítések engedélyezve vannak-e a Birdays számára (Beállítások &gt; Birdays &gt; Értesítések).</string>
     <string name="help_delay_text">Egyes eszközökön az értesítések késhetnek.</string>
-    <string name="help_exact_alarm">Pontos ébresztések engedélyezése</string>
+    <string name="help_exact_alarm">Pontos emlékeztetők engedélyezése</string>
     <string name="help_explanation_2">2. Kapcsold ki az akkumulátorkorlátozást a Birdays esetén (Beállítások &gt; Birdays &gt; Akkumulátor).</string>
     <string name="help_settings">Beállítások megnyitása</string>
     <string name="help_explanation_3">3. Ha feladatkezelőt, memóriatisztítót vagy akkumulátor-optimalizáló alkalmazást (például „Battery Saver” vagy „Clean Master”) használsz, amely blokkolja a háttértevékenységet, add hozzá a Birdays alkalmazást a kivételekhez.</string>

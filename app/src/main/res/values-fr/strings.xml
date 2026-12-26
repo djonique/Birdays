@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronisation et sauvegarde</string>
     <string name="contacts_import_title">Importer depuis Contacts</string>
-    <string name="contacts_import_summary">Importer les anniversaires depuis les contacts de l\'appareil (ISO 8601)</string>
+    <string name="contacts_import_summary">Importer les anniversaires depuis les contacts de l\'appareil</string>
     <string name="google_drive_backup">Sauvegarder sur Google Drive</string>
     <string name="google_drive_backup_summary">Enregistrer votre liste d\'anniversaires sur Google Drive</string>
     <string name="google_drive_backup_progress">Sauvegarde sur Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Les fonctionnalités d\'économie d\'énergie d\'Android peuvent empêcher l\'application de fonctionner en arrière-plan ou de démarrer automatiquement. Suivez ces étapes pour rétablir les notifications :</string>
     <string name="help_explanation_1">1. Vérifiez que les notifications sont activées pour Birdays (Paramètres &gt; Birdays &gt; Notifications).</string>
     <string name="help_delay_text">Sur certains appareils, les notifications peuvent arriver avec du retard.</string>
-    <string name="help_exact_alarm">Autoriser les alarmes exactes</string>
+    <string name="help_exact_alarm">Autoriser les rappels exacts</string>
     <string name="help_explanation_2">2. Désactivez l\'économie d\'énergie pour Birdays (Paramètres &gt; Birdays &gt; Batterie).</string>
     <string name="help_settings">Ouvrir les paramètres</string>
     <string name="help_explanation_3">3. Si vous utilisez un gestionnaire de tâches, un nettoyeur ou une application d\'économie d\'énergie (comme « Battery Saver » ou « Clean Master ») qui bloque l\'arrière-plan, ajoutez Birdays aux exceptions.</string>

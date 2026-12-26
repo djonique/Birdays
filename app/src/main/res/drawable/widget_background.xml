@@ -12,5 +12,5 @@
     <size
         android:width="250dp"
         android:height="40dp" />
-    <corners android:radius="4dp" />
+    <corners android:radius="@dimen/widget_corner_radius" />
 </shape>

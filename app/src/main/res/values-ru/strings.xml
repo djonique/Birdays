@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхронизация и резервное копирование</string>
     <string name="contacts_import_title">Импорт из контактов</string>
-    <string name="contacts_import_summary">Импортировать дни рождения из контактов устройства (ISO 8601)</string>
+    <string name="contacts_import_summary">Импортировать дни рождения из контактов устройства</string>
     <string name="google_drive_backup">Резервная копия на Google Диске</string>
     <string name="google_drive_backup_summary">Сохранить список дней рождения на Google Диск</string>
     <string name="google_drive_backup_progress">Резервное копирование на Google Диск…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">На Android есть режим энергосбережения, который ограничивает работу приложений в фоне или мешает автозапуску. Чтобы уведомления приходили вовремя, выполните простые шаги:</string>
     <string name="help_explanation_1">1. Проверьте, что для Birdays разрешены уведомления (Настройки &gt; Birdays &gt; Уведомления).</string>
     <string name="help_delay_text">На некоторых устройствах уведомления могут приходить с задержкой.</string>
-    <string name="help_exact_alarm">Разрешить точные будильники</string>
+    <string name="help_exact_alarm">Разрешить точные напоминания</string>
     <string name="help_explanation_2">2. Отключите экономию энергии для Birdays (Настройки &gt; Birdays &gt; Батарея).</string>
     <string name="help_settings">Открыть настройки</string>
     <string name="help_explanation_3">3. Если у вас установлены диспетчеры задач, приложения для очистки памяти или энергосбережения («Battery Saver», «Clean Master» и подобные), которые блокируют фоновую работу приложений, добавьте Birdays в исключения.</string>

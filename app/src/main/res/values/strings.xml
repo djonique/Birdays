@@ -204,7 +204,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Backup &amp; sync</string>
     <string name="contacts_import_title">Import from contacts</string>
-    <string name="contacts_import_summary">Import birthdays from device contacts (ISO 8601)</string>
+    <string name="contacts_import_summary">Import birthdays from device contacts</string>
     <string name="google_drive_backup">Back up to Google Drive</string>
     <string name="google_drive_backup_summary">Save your birthday list to Google Drive</string>
     <string name="google_drive_backup_progress">Backing up to Google Drive…</string>
@@ -259,7 +259,7 @@
     <string name="help_description">Android power-saving features can stop the app from running in the background or starting at boot. Try these steps to fix notifications:</string>
     <string name="help_explanation_1">1. Make sure notifications are enabled for Birdays (Settings &gt; Birdays &gt; Notifications).</string>
     <string name="help_delay_text">Notifications may be delayed on some devices.</string>
-    <string name="help_exact_alarm">Allow exact alarms</string>
+    <string name="help_exact_alarm">Allow exact reminders</string>
     <string name="help_explanation_2">2. Disable battery restrictions for Birdays (Settings &gt; Birdays &gt; Battery).</string>
     <string name="help_settings">Open settings</string>
     <string name="help_explanation_3">3. If you use task killers, cleaner apps, or battery optimizers (like Battery Saver or Clean Master) that block background activity, add Birdays to the allowlist or exceptions.</string>

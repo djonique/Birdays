@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">المزامنة والنسخ الاحتياطي</string>
     <string name="contacts_import_title">الاستيراد من جهات الاتصال</string>
-    <string name="contacts_import_summary">استيراد أعياد الميلاد من جهات اتصال الجهاز (ISO 8601)</string>
+    <string name="contacts_import_summary">استيراد أعياد الميلاد من جهات اتصال الجهاز</string>
     <string name="google_drive_backup">نسخ احتياطي إلى Google Drive</string>
     <string name="google_drive_backup_summary">حفظ قائمة أعياد الميلاد على Google Drive</string>
     <string name="google_drive_backup_progress">جارٍ النسخ الاحتياطي إلى Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">قد تمنع ميزات توفير الطاقة في Android التطبيق من العمل في الخلفية أو البدء تلقائيًا. جرّب هذه الخطوات لإصلاح الإشعارات:</string>
     <string name="help_explanation_1">1. فعّل الإشعارات لتطبيق Birdays (الإعدادات &gt; Birdays &gt; الإشعارات).</string>
     <string name="help_delay_text">قد تتأخر الإشعارات أحيانًا على بعض الأجهزة.</string>
-    <string name="help_exact_alarm">السماح بالمنبهات الدقيقة</string>
+    <string name="help_exact_alarm">السماح بالتذكيرات الدقيقة</string>
     <string name="help_explanation_2">2. أوقف تحسين البطارية أو توفير الطاقة لـ Birdays (الإعدادات &gt; Birdays &gt; البطارية).</string>
     <string name="help_settings">فتح الإعدادات</string>
     <string name="help_explanation_3">3. إذا كنت تستخدم تطبيقات لتنظيف الذاكرة أو إدارة المهام أو توفير الطاقة (مثل «Battery Saver» أو «Clean Master» وغيرها) تحظر العمل في الخلفية، فأضف Birdays إلى قائمة الاستثناءات.</string>

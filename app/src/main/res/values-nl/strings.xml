@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronisatie en back-up</string>
     <string name="contacts_import_title">Importeren uit contacten</string>
-    <string name="contacts_import_summary">Verjaardagen importeren uit apparaatcontacten (ISO 8601)</string>
+    <string name="contacts_import_summary">Verjaardagen importeren uit apparaatcontacten</string>
     <string name="google_drive_backup">Back-up naar Google Drive</string>
     <string name="google_drive_backup_summary">Verjaardagslijst opslaan op Google Drive</string>
     <string name="google_drive_backup_progress">Back-up maken naar Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Energiebesparingsfuncties van Android kunnen voorkomen dat de app op de achtergrond draait of automatisch start. Probeer deze stappen om meldingen te herstellen:</string>
     <string name="help_explanation_1">1. Controleer of meldingen aan staan voor Birdays (Instellingen &gt; Birdays &gt; Meldingen).</string>
     <string name="help_delay_text">Op sommige apparaten kunnen meldingen vertraagd zijn.</string>
-    <string name="help_exact_alarm">Exacte wekkers toestaan</string>
+    <string name="help_exact_alarm">Exacte herinneringen toestaan</string>
     <string name="help_explanation_2">2. Schakel batterijbeperkingen uit voor Birdays (Instellingen &gt; Birdays &gt; Batterij).</string>
     <string name="help_settings">Instellingen openen</string>
     <string name="help_explanation_3">3. Gebruik je taakbeheerders, geheugenopruimers of batterijbespaarders (zoals “Battery Saver” of “Clean Master”) die achtergrondactiviteit blokkeren, zet Birdays dan op de uitzonderingenlijst.</string>

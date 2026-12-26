@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sincronizare și backup</string>
     <string name="contacts_import_title">Importă din contacte</string>
-    <string name="contacts_import_summary">Importă zilele de naștere din contactele dispozitivului (ISO 8601)</string>
+    <string name="contacts_import_summary">Importă zilele de naștere din contactele dispozitivului</string>
     <string name="google_drive_backup">Backup în Google Drive</string>
     <string name="google_drive_backup_summary">Salvează lista zilelor de naștere în Google Drive</string>
     <string name="google_drive_backup_progress">Se face backup în Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Funcțiile de economisire a bateriei din Android pot opri rularea aplicației în fundal sau pornirea automată. Urmează acești pași pentru a primi notificările:</string>
     <string name="help_explanation_1">1. Verifică dacă notificările sunt activate pentru Birdays (Setări &gt; Birdays &gt; Notificări).</string>
     <string name="help_delay_text">Pe unele dispozitive notificările pot apărea cu întârziere.</string>
-    <string name="help_exact_alarm">Permite alarme exacte</string>
+    <string name="help_exact_alarm">Permite memento-uri exacte</string>
     <string name="help_explanation_2">2. Dezactivează economisirea bateriei pentru Birdays (Setări &gt; Birdays &gt; Baterie).</string>
     <string name="help_settings">Deschide setările</string>
     <string name="help_explanation_3">3. Dacă folosești aplicații de administrare a sarcinilor, curățare a memoriei sau economisire a bateriei (precum „Battery Saver” sau „Clean Master”) care blochează rularea în fundal, adaugă Birdays la excepții.</string>

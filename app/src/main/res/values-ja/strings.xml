@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同期とバックアップ</string>
     <string name="contacts_import_title">連絡先からインポート</string>
-    <string name="contacts_import_summary">端末の連絡先から誕生日をインポート（ISO 8601）</string>
+    <string name="contacts_import_summary">端末の連絡先から誕生日をインポート</string>
     <string name="google_drive_backup">Google Driveにバックアップ</string>
     <string name="google_drive_backup_summary">誕生日リストをGoogle Driveに保存</string>
     <string name="google_drive_backup_progress">Google Driveにバックアップ中…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Androidの省電力機能により、アプリのバックグラウンド実行や自動起動が制限される場合があります。通知を修正するには次の手順をお試しください：</string>
     <string name="help_explanation_1">1. Birdaysの通知がオンになっているか確認します（設定 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">端末によっては通知の到着が遅れることがあります。</string>
-    <string name="help_exact_alarm">正確なアラームを許可</string>
+    <string name="help_exact_alarm">正確なリマインダーを許可</string>
     <string name="help_explanation_2">2. Birdaysのバッテリー制限をオフにします（設定 &gt; Birdays &gt; バッテリー）。</string>
     <string name="help_settings">設定を開く</string>
     <string name="help_explanation_3">3. バックグラウンド動作を止めるタスク管理・クリーナー・省電力アプリ（Battery SaverやClean Masterなど）をお使いの場合は、Birdaysを除外リストに追加してください。</string>

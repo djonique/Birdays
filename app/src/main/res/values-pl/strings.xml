@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synchronizacja i kopia zapasowa</string>
     <string name="contacts_import_title">Importuj z kontaktów</string>
-    <string name="contacts_import_summary">Importuj urodziny z kontaktów na urządzeniu (ISO 8601)</string>
+    <string name="contacts_import_summary">Importuj urodziny z kontaktów na urządzeniu</string>
     <string name="google_drive_backup">Kopia zapasowa na Dysku Google</string>
     <string name="google_drive_backup_summary">Zapisz listę urodzin na Dysku Google</string>
     <string name="google_drive_backup_progress">Tworzenie kopii na Dysku Google…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Funkcje oszczędzania energii w systemie Android mogą ograniczać działanie aplikacji w tle lub jej automatyczne uruchamianie. Wykonaj poniższe kroki, aby powiadomienia działały poprawnie:</string>
     <string name="help_explanation_1">1. Upewnij się, że powiadomienia dla Birdays są włączone (Ustawienia &gt; Birdays &gt; Powiadomienia).</string>
     <string name="help_delay_text">Na niektórych urządzeniach powiadomienia mogą przychodzić z opóźnieniem.</string>
-    <string name="help_exact_alarm">Zezwalaj na dokładne alarmy</string>
+    <string name="help_exact_alarm">Zezwalaj na dokładne przypomnienia</string>
     <string name="help_explanation_2">2. Wyłącz oszczędzanie baterii dla Birdays (Ustawienia &gt; Birdays &gt; Bateria).</string>
     <string name="help_settings">Otwórz ustawienia</string>
     <string name="help_explanation_3">3. Jeśli używasz menedżerów zadań, aplikacji do czyszczenia pamięci lub oszczędzania baterii (np. „Battery Saver”, „Clean Master”), które blokują działanie w tle, dodaj Birdays do wyjątków.</string>

@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Sync at backup</string>
     <string name="contacts_import_title">I-import mula sa mga contact</string>
-    <string name="contacts_import_summary">Mag-import ng mga kaarawan mula sa mga contact sa device (ISO 8601)</string>
+    <string name="contacts_import_summary">Mag-import ng mga kaarawan mula sa mga contact sa device</string>
     <string name="google_drive_backup">Backup sa Google Drive</string>
     <string name="google_drive_backup_summary">I-save ang listahan ng kaarawan mo sa Google Drive</string>
     <string name="google_drive_backup_progress">Nagba-backup sa Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Maaaring pigilan ng mga feature sa pagtitipid ng baterya ng Android ang app na tumakbo sa background o magsimula sa pag-boot. Subukan ang mga hakbang na ito para maayos ang mga notification:</string>
     <string name="help_explanation_1">1. Tiyaking naka-on ang mga notification para sa Birdays (Mga setting &gt; Birdays &gt; Mga notification).</string>
     <string name="help_delay_text">Puwedeng maantala ang mga notification sa ilang device.</string>
-    <string name="help_exact_alarm">Payagan ang mga eksaktong alarm</string>
+    <string name="help_exact_alarm">Payagan ang mga eksaktong paalala</string>
     <string name="help_explanation_2">2. I-off ang mga paghihigpit sa baterya para sa Birdays (Mga setting &gt; Birdays &gt; Baterya).</string>
     <string name="help_settings">Buksan ang mga setting</string>
     <string name="help_explanation_3">3. Kung gumagamit ka ng task manager, cleaner, o battery saver app (tulad ng “Battery Saver” o “Clean Master”) na humaharang sa background, idagdag ang Birdays sa mga exception.</string>

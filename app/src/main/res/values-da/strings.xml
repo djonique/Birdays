@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering og sikkerhedskopiering</string>
     <string name="contacts_import_title">Importér fra kontakter</string>
-    <string name="contacts_import_summary">Importér fødselsdage fra enhedens kontakter (ISO 8601)</string>
+    <string name="contacts_import_summary">Importér fødselsdage fra enhedens kontakter</string>
     <string name="google_drive_backup">Sikkerhedskopiér til Google Drev</string>
     <string name="google_drive_backup_summary">Gem din fødselsdagsliste på Google Drev</string>
     <string name="google_drive_backup_progress">Sikkerhedskopierer til Google Drev…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Androids strømsparefunktioner kan forhindre appen i at køre i baggrunden eller starte ved opstart. Prøv disse trin for at få notifikationer til at virke:</string>
     <string name="help_explanation_1">1. Sørg for, at notifikationer er tilladt for Birdays (Indstillinger &gt; Birdays &gt; Notifikationer).</string>
     <string name="help_delay_text">Notifikationer kan være forsinkede på nogle enheder.</string>
-    <string name="help_exact_alarm">Tillad nøjagtige alarmer</string>
+    <string name="help_exact_alarm">Tillad nøjagtige påmindelser</string>
     <string name="help_explanation_2">2. Deaktiver batteribegrænsninger for Birdays (Indstillinger &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Åbn indstillinger</string>
     <string name="help_explanation_3">3. Hvis du har installeret opgavehåndteringer eller apps til hukommelsesrensning og strømbesparelse (såsom “Battery Saver”, “Clean Master” og lignende apps), der blokerer baggrundsaktivitet, skal du føje Birdays til undtagelserne.</string>

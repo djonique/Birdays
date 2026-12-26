@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同步與備份</string>
     <string name="contacts_import_title">從聯絡人匯入</string>
-    <string name="contacts_import_summary">從裝置聯絡人匯入生日（ISO 8601）</string>
+    <string name="contacts_import_summary">從裝置聯絡人匯入生日</string>
     <string name="google_drive_backup">備份至 Google Drive</string>
     <string name="google_drive_backup_summary">將生日清單儲存至 Google Drive</string>
     <string name="google_drive_backup_progress">正在備份至 Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Android 省電功能可能會阻止應用程式在背景執行或開機時啟動。請嘗試以下步驟以修復通知：</string>
     <string name="help_explanation_1">1. 請確認已允許 Birdays 傳送通知（設定 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">部分裝置上的通知可能會延遲。</string>
-    <string name="help_exact_alarm">允許設定精準鬧鐘</string>
+    <string name="help_exact_alarm">允許精確提醒</string>
     <string name="help_explanation_2">2. 關閉 Birdays 的電池限制（設定 &gt; Birdays &gt; 電池）。</string>
     <string name="help_settings">開啟設定</string>
     <string name="help_explanation_3">3. 若您安裝了會封鎖背景運作的工作管理員、記憶體清理或省電應用程式（例如「Battery Saver」、「Clean Master」等），請將 Birdays 加入例外清單。</string>

@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering og sikkerhetskopi</string>
     <string name="contacts_import_title">Importer fra kontakter</string>
-    <string name="contacts_import_summary">Importer bursdager fra enhetens kontakter (ISO 8601)</string>
+    <string name="contacts_import_summary">Importer bursdager fra enhetens kontakter</string>
     <string name="google_drive_backup">Sikkerhetskopier til Google Drive</string>
     <string name="google_drive_backup_summary">Lagre bursdagslisten din i Google Drive</string>
     <string name="google_drive_backup_progress">Sikkerhetskopierer til Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Androids strømsparingsfunksjoner kan hindre appen i å kjøre i bakgrunnen eller starte automatisk. Prøv disse trinnene for å få varsler til å fungere:</string>
     <string name="help_explanation_1">1. Sjekk at varsler er slått på for Birdays (Innstillinger &gt; Birdays &gt; Varsler).</string>
     <string name="help_delay_text">På enkelte enheter kan varsler bli forsinket.</string>
-    <string name="help_exact_alarm">Tillat nøyaktige alarmer</string>
+    <string name="help_exact_alarm">Tillat nøyaktige påminnelser</string>
     <string name="help_explanation_2">2. Slå av batteribegrensninger for Birdays (Innstillinger &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Åpne innstillinger</string>
     <string name="help_explanation_3">3. Hvis du bruker oppgavebehandlere, minnerensere eller strømspareapper (som «Battery Saver» eller «Clean Master») som blokkerer bakgrunnsaktivitet, legger du til Birdays i unntakene.</string>

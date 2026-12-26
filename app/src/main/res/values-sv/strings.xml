@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Synkronisering och säkerhetskopia</string>
     <string name="contacts_import_title">Importera från kontakter</string>
-    <string name="contacts_import_summary">Importera födelsedagar från enhetens kontakter (ISO 8601)</string>
+    <string name="contacts_import_summary">Importera födelsedagar från enhetens kontakter</string>
     <string name="google_drive_backup">Säkerhetskopiera till Google Drive</string>
     <string name="google_drive_backup_summary">Spara din födelsedagslista på Google Drive</string>
     <string name="google_drive_backup_progress">Säkerhetskopierar till Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Androids batterisparfunktioner kan hindra appen från att köras i bakgrunden eller starta automatiskt. Prova dessa steg för att åtgärda aviseringar:</string>
     <string name="help_explanation_1">1. Kontrollera att aviseringar är tillåtna för Birdays (Inställningar &gt; Birdays &gt; Aviseringar).</string>
     <string name="help_delay_text">På vissa enheter kan aviseringar bli försenade.</string>
-    <string name="help_exact_alarm">Tillåt exakta larm</string>
+    <string name="help_exact_alarm">Tillåt exakta påminnelser</string>
     <string name="help_explanation_2">2. Inaktivera batteribegränsningar för Birdays (Inställningar &gt; Birdays &gt; Batteri).</string>
     <string name="help_settings">Öppna inställningar</string>
     <string name="help_explanation_3">3. Om du använder aktivitetshanterare, minnesrensare eller batterisparappar (som ”Battery Saver” eller ”Clean Master”) som blockerar bakgrundsaktivitet, lägger du till Birdays i undantagen.</string>

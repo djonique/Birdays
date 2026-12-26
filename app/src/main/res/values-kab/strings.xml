@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Amtawi d uḥraz</string>
     <string name="contacts_import_title">Kter-d seg yinermisen</string>
-    <string name="contacts_import_summary">Kter-d imulliyen seg yinermisen n yibenk (ISO 8601)</string>
+    <string name="contacts_import_summary">Kter-d imulliyen seg yinermisen n yibenk</string>
     <string name="google_drive_backup">Aḥraz ɣer Google Drive</string>
     <string name="google_drive_backup_summary">Sekles tabdart-ik n yimulliyen deg Google Drive</string>
     <string name="google_drive_backup_progress">Aḥraz ɣer Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Tiwuriwin n useggam n tbatri n Android zemrent ad ḥebsent asnas deg ugilal neɣ asenker awurman. Ḍfer imecwaṛen-a akken ad leḥḥun yilɣa:</string>
     <string name="help_explanation_1">1. Wali ma yella ilɣa rmed i Birdays (Iɣewwaṛen &gt; Birdays &gt; Ilɣa).</string>
     <string name="help_delay_text">Deg kra n yibenkan, ilɣa zemren ad ɛeṭṭlen.</string>
-    <string name="help_exact_alarm">Sireg timsarin s tseddi</string>
+    <string name="help_exact_alarm">Sireg yismektiyen s tseddi</string>
     <string name="help_explanation_2">2. Sens aseggam n tbatri i Birdays (Iɣewwaṛen &gt; Birdays &gt; Tabatrit).</string>
     <string name="help_settings">Ldi iɣewwaṛen</string>
     <string name="help_explanation_3">3. Ma tesseqdaceḍ isnasen n usefrek n twuriwin, asizdeg n tkatut neɣ aseggam n tbatri (am “Battery Saver” neɣ “Clean Master”) i iḥebsen amahil deg ugilal, rnu Birdays ɣer tsuraf.</string>

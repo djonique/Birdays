@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">Синхронізація та резервне копіювання</string>
     <string name="contacts_import_title">Імпорт із контактів</string>
-    <string name="contacts_import_summary">Імпортувати дні народження з контактів пристрою (ISO 8601)</string>
+    <string name="contacts_import_summary">Імпортувати дні народження з контактів пристрою</string>
     <string name="google_drive_backup">Резервна копія на Google Диску</string>
     <string name="google_drive_backup_summary">Зберегти список днів народження на Google Диск</string>
     <string name="google_drive_backup_progress">Збереження на Google Диск…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">На Android є режим енергоощадження, який обмежує роботу застосунків у фоні або заважає автозапуску. Щоб сповіщення надходили вчасно, виконайте прості кроки:</string>
     <string name="help_explanation_1">1. Перевірте, чи дозволено сповіщення для Birdays (Налаштування &gt; Birdays &gt; Сповіщення).</string>
     <string name="help_delay_text">На деяких пристроях сповіщення можуть надходити із затримкою.</string>
-    <string name="help_exact_alarm">Дозволити точні будильники</string>
+    <string name="help_exact_alarm">Дозволити точні нагадування</string>
     <string name="help_explanation_2">2. Вимкніть обмеження батареї для Birdays (Налаштування &gt; Birdays &gt; Акумулятор).</string>
     <string name="help_settings">Відкрити налаштування</string>
     <string name="help_explanation_3">3. Якщо у вас встановлені диспетчери завдань, програми для очищення пам’яті чи енергоощадження («Battery Saver», «Clean Master» та подібні), які блокують роботу у фоні, додайте Birdays до винятків.</string>

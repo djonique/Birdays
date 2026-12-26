@@ -157,7 +157,7 @@
     <!-- Synchronization and backup -->
     <string name="sync_and_backup">同步与备份</string>
     <string name="contacts_import_title">从通讯录导入</string>
-    <string name="contacts_import_summary">从设备通讯录导入生日（ISO 8601）</string>
+    <string name="contacts_import_summary">从设备通讯录导入生日</string>
     <string name="google_drive_backup">备份到 Google Drive</string>
     <string name="google_drive_backup_summary">将生日列表保存到 Google Drive</string>
     <string name="google_drive_backup_progress">正在备份到 Google Drive…</string>
@@ -209,7 +209,7 @@
     <string name="help_description">Android 省电功能可能会阻止应用在后台运行或开机自启。请尝试以下步骤来修复通知：</string>
     <string name="help_explanation_1">1. 确认已允许 Birdays 发送通知（设置 &gt; Birdays &gt; 通知）。</string>
     <string name="help_delay_text">部分设备上的通知可能会有延迟。</string>
-    <string name="help_exact_alarm">允许精确闹钟</string>
+    <string name="help_exact_alarm">允许精确提醒</string>
     <string name="help_explanation_2">2. 关闭 Birdays 的电池限制（设置 &gt; Birdays &gt; 电池）。</string>
     <string name="help_settings">打开设置</string>
     <string name="help_explanation_3">3. 若安装了阻止后台运行的任务管理器、内存清理或省电工具（如“Battery Saver”、“Clean Master”等），请将 Birdays 加入白名单/例外。</string>

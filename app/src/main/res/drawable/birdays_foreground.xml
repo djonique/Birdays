@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:name="swallow" android:fillColor="#00201B"
+        android:pathData="M 31.67 38.435 C 40.855 30.24 57.905 27.215 68.3 37.995 C 70.39 34.915 72.975 33.43 75.725 34.035 L 78.86 32.77 L 77.65 35.41 C 76.825 37.72 78.805 40.305 77.595 46.135 C 76.605 51.085 74.515 52.955 73.91 57.025 C 72.205 68.465 64.12 76.99 53.89 80.18 C 58.565 74.515 61.48 67.2 60.27 60.325 C 48.06 58.73 37.28 63.735 28.37 70.06 C 31.835 65.99 37.995 61.425 43.11 58.07 C 36.565 57.575 30.075 58.455 24.96 57.19 C 37.335 55.1 54.88 53.725 54.385 45.75 C 54 39.59 43.715 34.365 31.67 38.435 Z" />
+</vector>

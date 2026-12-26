@@ -163,7 +163,7 @@ public class AlarmReceiver extends BroadcastReceiver {
         NotificationCompat.Builder builder = new NotificationCompat.Builder(context, CHANNEL_ID);
         builder.setContentTitle(title);
         builder.setContentText(text);
-        builder.setSmallIcon(R.drawable.ic_notification);
+        builder.setSmallIcon(R.drawable.birdays_notification);
         builder.setColor(ContextCompat.getColor(context, R.color.md_theme_secondary));
         builder.setCategory(NotificationCompat.CATEGORY_EVENT);
         builder.setPriority(NotificationCompat.PRIORITY_HIGH);
